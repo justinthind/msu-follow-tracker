@@ -1,0 +1,79 @@
+name: Track follows
+
+on:
+  schedule:
+    # Times are UTC. Detroit is UTC-5 in winter (UTC-4 in summer, so runs shift 1 hour later then).
+    - cron: "23 12 * * *"   # ~7:23am ET  - ALL 18 accounts
+    - cron: "23 18 * * *"   # ~1:23pm ET  - high tier only (team + Fitzgerald)
+    - cron: "23 0 * * *"    # ~7:23pm ET  - high tier only (team + Fitzgerald)
+  workflow_dispatch:
+    inputs:
+      tier:
+        description: "Which accounts to check"
+        type: choice
+        options: [all, high, order-test]
+        default: all
+      test_handle:
+        description: "For order-test only: the X handle you followed 3 accounts from"
+        required: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pick tier
+        id: tier
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "tier=${{ inputs.tier }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event.schedule }}" = "23 12 * * *" ]; then
+            echo "tier=all" >> "$GITHUB_OUTPUT"
+          else
+            echo "tier=high" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Order test
+        if: steps.tier.outputs.tier == 'order-test'
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+        run: python order_test.py "${{ inputs.test_handle }}"
+
+      - name: Run tracker
+        if: steps.tier.outputs.tier != 'order-test'
+        id: run
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python tracker.py --tier "${{ steps.tier.outputs.tier }}"
+
+      - name: Save snapshot and log
+        if: steps.tier.outputs.tier != 'order-test'
+        run: |
+          git config user.name  "follow-tracker"
+          git config user.email "follow-tracker@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Tracker run $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git push
+
+      - name: Open an issue for new follows (GitHub emails you)
+        if: steps.run.outputs.alert == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "New follows: ${{ steps.run.outputs.new_follows }} ($(TZ=America/Detroit date +'%b %d %-I:%M%p'))" \
+            --body-file data/last_run_summary.md

@@ -1,0 +1,22 @@
+{
+  "_note": "tier 'high' = checked 3x/day; tier 'daily' = checked 1x/day. Handles without @.",
+  "accounts": [
+    {"handle": "MSU_Football",    "label": "Team account",                          "tier": "high"},
+    {"handle": "coachfitz51",     "label": "Pat Fitzgerald (HC)",                   "tier": "high"},
+    {"handle": "CoachBGasser",    "label": "Bryan Gasser (GM)",                     "tier": "daily"},
+    {"handle": "MalikGill5",      "label": "Malik Gill (Dir. Recruiting Comms)",    "tier": "daily"},
+    {"handle": "MotownKurtis",    "label": "Kurt Richardson (Dir. Player Engagement)", "tier": "daily"},
+    {"handle": "LeVarWoods",      "label": "LeVar Woods (AHC/ST)",                  "tier": "daily"},
+    {"handle": "JoeS_Rossi",      "label": "Joe Rossi (DC)",                        "tier": "daily"},
+    {"handle": "Bullough40",      "label": "Max Bullough (Co-DC/LB)",               "tier": "daily"},
+    {"handle": "JA_Adams06",      "label": "James Adams (S)",                       "tier": "daily"},
+    {"handle": "Coach_Bindel",    "label": "Andrew Bindelglass (Rush Ends)",        "tier": "daily"},
+    {"handle": "Coach_DeBo46",    "label": "Winston DeLattiboudere III (DL)",       "tier": "daily"},
+    {"handle": "CoachHawk_5",     "label": "Courtney Hawkins (WR)",                 "tier": "daily"},
+    {"handle": "CoachJ_Mc",       "label": "John McNulty (QB)",                     "tier": "daily"},
+    {"handle": "PoteatCoach",     "label": "Hank Poteat (CB)",                      "tier": "daily"},
+    {"handle": "CoachSpalding_",  "label": "Devon Spalding (RB)",                   "tier": "daily"},
+    {"handle": "CoachTabacca",    "label": "Nick Tabacca (OL)",                     "tier": "daily"},
+    {"handle": "CoachWozniakTE",  "label": "Brian Wozniak (TE)",                    "tier": "daily"}
+  ]
+}
