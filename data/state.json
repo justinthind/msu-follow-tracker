@@ -3,459 +3,2839 @@
     "following_count": 1212,
     "id": "384125928",
     "snapshot": [
-      "1638801860952817664",
-      "146089805",
-      "1501351012304445440",
-      "1923899389061345281",
-      "992879837848178689",
-      "1217595739926401024",
-      "1762203133449785344",
-      "1169770672207355904",
-      "1321453892136275969",
-      "1952460922213269504",
-      "1844933165808336896",
-      "1472800131753803777",
-      "1450948732363546629",
-      "1899252387530821632",
-      "1833924170175938560",
-      "1861632062018424833",
-      "1802741945246134272",
-      "1709713138319306752",
-      "1527051628590903296",
-      "1748562709715513344"
+      {
+        "bio": "Michigan State Beat Writer on SI | Just here to write and talk about sports. DMs open.",
+        "followers": 2547,
+        "id": "1638801860952817664",
+        "location": "East Lansing, MI",
+        "name": "Jacob Cotsonika",
+        "username": "jacobcotsonika"
+      },
+      {
+        "bio": "Find something special for your loved ones with fast and reliable shipping at great price",
+        "followers": 1364,
+        "id": "146089805",
+        "location": "Naperville, IL",
+        "name": "Funny Noise",
+        "username": "Funny_noize"
+      },
+      {
+        "bio": "\u201cZo\u201d Ranked #29 DE/DL IN MICHIGAN @prepredzone /6,3/235/3.5GPA /phone 5173585189  C/o28 Jackson mi || HC Antonio Parker-517-416-2596 |alonzoharden47@gmail.com",
+        "followers": 192,
+        "id": "1501351012304445440",
+        "location": "Jackson michigan ",
+        "name": "Alonzo harden \u201cZo\u201d\ud83e\uddd1\ud83c\udfff\u200d\ud83e\udeef\u200d\ud83e\uddd1\ud83c\udffd",
+        "username": "Alonzoharden10"
+      },
+      {
+        "bio": "C/O 2028 | DE/OLB | 6\u20190 214LB  (804) 296-7821 | HC: @ballcoach98 Trinity Episcopal School @tesfootball NCAA ID: 2606960866 kieranmaloney11@gmail.com",
+        "followers": 138,
+        "id": "1923899389061345281",
+        "location": "Mechanicsville, VA",
+        "name": "Kieran Maloney",
+        "username": "kieranmaloney24"
+      },
+      {
+        "bio": "The practice automation system trusted by 18 of the last 24 CFP teams, the last 3 national champions, and over 60% of Power 4 programs.  info@monarcsport.com",
+        "followers": 3945,
+        "id": "992879837848178689",
+        "location": "Chicago, IL",
+        "name": "Monarc",
+        "username": "MonarcSport"
+      },
+      {
+        "bio": "6\u20193 215 ATH 4\u2b50\ufe0f C/O \u201824 ATH contact @caseygunn0 @setvisionmgmt for any business inquiries VA 540",
+        "followers": 5669,
+        "id": "1217595739926401024",
+        "location": "College Park, MD",
+        "name": "Mekhai White",
+        "username": "mekhai_white"
+      },
+      {
+        "bio": "4\u2b50\ufe0fAth De La Salle HS 2028 LB/TE/ATH #1 LB In Cali/4.58 40/KT Prep 7on7 6\u20192.5 215lb Maxpreps Freshman All American/All State 25\u2019/Nike TheOpeningFinalist26\u2019",
+        "followers": 1032,
+        "id": "1762203133449785344",
+        "location": "@athletesfirst @JAferrari44",
+        "name": "LandonMiller4\u2b50\ufe0f",
+        "username": "LMiller2028"
+      },
+      {
+        "bio": "DB for @msu_football",
+        "followers": 405,
+        "id": "1169770672207355904",
+        "location": "East Lansing, MI",
+        "name": "Caleb Gash",
+        "username": "gash_caleb"
+      },
+      {
+        "bio": "RB x @MSU_Football Tx\ud83d\udccdBusiness Inquiries:@itsjakenorris_",
+        "followers": 1778,
+        "id": "1321453892136275969",
+        "location": "Texas, USA",
+        "name": "Brandon Tullis",
+        "username": "Brandont_28"
+      },
+      {
+        "bio": "Product of Christ \ud83c\udde6\ud83c\uddf8\ud83c\uddfc\ud83c\uddf8 | Punahou C/O 29\u2019 | 6\u20190 | 210 lbs | LINEBACKER | 3.7 GPA | IG - @dkilisi29 | \ud83d\udce7 dkilisi29@punahou.edu | NCAA ID: 2601805762",
+        "followers": 137,
+        "id": "1952460922213269504",
+        "location": "Honolulu, HI",
+        "name": "Donovan Kilisi",
+        "username": "donovankilisi"
+      },
+      {
+        "bio": "|6\u20194 185| Co27 |Wr/cb|4.00 shuttle| 4.5 40 yrd dash|Rancocas Valley| Hc:@coachlucas74",
+        "followers": 448,
+        "id": "1844933165808336896",
+        "location": "New Jersey, USA",
+        "name": "Michael McQueen 3\u2b50\ufe0fATH",
+        "username": "8kmikey_"
+      },
+      {
+        "bio": "ILB Class of 28 6\u20191\u201d 220 Garces Memorial High School isaiahlefotu8@gmail.com (661) 431-6184 https://t.co/WTbHwzv6hd NCAA ID# 2602816512 . @raisingchamps",
+        "followers": 274,
+        "id": "1472800131753803777",
+        "location": "Bakersfield, CA",
+        "name": "Isaiah M. Lefotu",
+        "username": "lefotuisaiah"
+      },
+      {
+        "bio": "CEO of One Body Sports MGT. Founder of 501c3 Non Profit-One Body Youth Foundation, Owner of One Body Strength & Conditioning @1bodysnc on IG",
+        "followers": 1497,
+        "id": "1450948732363546629",
+        "location": "",
+        "name": "Ortege Jenkins",
+        "username": "OrtegeJenkins16"
+      },
+      {
+        "bio": "4\u2b50\ufe0f Phs C/O 2028 6\u20192 205 EDGE/LB B/315 S/500 Number: (224) 349-2202 Email: Eliazegbe80@gmail.com",
+        "followers": 586,
+        "id": "1899252387530821632",
+        "location": "Palatine, IL",
+        "name": "EliazEgbe 4\u2b50\ufe0f",
+        "username": "EliazEgbe"
+      },
+      {
+        "bio": "3 \u2b50\ufe0f Rivals #2 LB in OH | State Qualifier 4x100m 6\u20192\u201d | 220lb | 3.9 GPA | Piqua High School 2029",
+        "followers": 365,
+        "id": "1833924170175938560",
+        "location": "Piqua, Ohio",
+        "name": "Landon Sullenberger",
+        "username": "LJSullenberger"
+      },
+      {
+        "bio": "C/O 2028 || East Central (IN) || 6\u20193\u201d 227 LB/Edge || 5A ALL STATE || 10\u201d hands || 6\u20197.5\u201d wingspan|| 3.3 GPA || Cell 812.290.5795 || https://t.co/jPsplg4Rq9",
+        "followers": 539,
+        "id": "1861632062018424833",
+        "location": "Lawrenceburg, IN",
+        "name": "Chase McCracken\ud83c\udf1f",
+        "username": "_ChaseMcCracken"
+      },
+      {
+        "bio": "28\u2019| Richland high school |MLB/OLB \u2605\u2605\u2605\u2606\u2606 | 4.04 Weighted GPA Honors student | 6\u20192 | 213 | (5-10-5:4.39) Mobile #:817-727-2862 @Royals_FB #C365\u2b55\ufe0f",
+        "followers": 547,
+        "id": "1802741945246134272",
+        "location": "North Richland Hills, TX",
+        "name": "Hunter Yost",
+        "username": "HunterYost24"
+      },
+      {
+        "bio": "6\u20192| 210lbs |c/o 2029 | LB/ATH| Saline Varsity | Rising stars 7v7 | 3.6 GPA | : 734- 356-0914 | #1 LB Mi #6 in Country | 20mph | Multiple D1 offers| 3 sport ath",
+        "followers": 683,
+        "id": "1709713138319306752",
+        "location": "Saline, MI",
+        "name": "Caleb Harris 4\u2b50\ufe0f LB \u201829",
+        "username": "calebharris1290"
+      },
+      {
+        "bio": "Teacher/Coach",
+        "followers": 13261,
+        "id": "1527051628590903296",
+        "location": "Texas, USA",
+        "name": "Coach O\u2019Malley",
+        "username": "Coach__OMalley"
+      },
+      {
+        "bio": "Bishop McDevitt HS ~ ATH/LB/Edge ~ C/O 2028 6\u20190 210 HC: @CoachWeachter | 330 bench, 445 squat | Harrisburg, PA miltsch4k2@gmail.com ~717-893-3200",
+        "followers": 210,
+        "id": "1748562709715513344",
+        "location": "Harrisburg, PA",
+        "name": "Creighton Miltsch 2028 LB",
+        "username": "cre1ghton_"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coach_bindel": {
     "following_count": 2155,
     "id": "826500938315739138",
     "snapshot": [
-      "1279928107265339394",
-      "1256822840407601153",
-      "1740176820299874304",
-      "729724677732585472",
-      "1405948050930122754",
-      "2069464283675512832",
-      "33327784",
-      "1969772897703960576",
-      "1861632062018424833",
-      "1968716724167143424",
-      "1671162294582267910",
-      "1816981728025874432",
-      "1883703296210214912",
-      "1516570059161931787",
-      "1843049065141145600",
-      "1748474058423865344",
-      "2014576473135263744",
-      "3303327879",
-      "1752431757385773056",
-      "1914736059335733248"
+      {
+        "bio": "\ud835\udd04\u2111 \u212d\ud835\udd2f\ud835\udd22\ud835\udd1e\ud835\udd31\ud835\udd2c\ud835\udd2f | \ud835\udd08\ud835\udd2b\ud835\udd31\ud835\udd22\ud835\udd2f\ud835\udd31\ud835\udd1e\ud835\udd26\ud835\udd2b\ud835\udd2a\ud835\udd22\ud835\udd2b\ud835\udd31 \ud835\udd1e\ud835\udd2b\ud835\udd21 \ud835\udd13\ud835\udd2c\ud835\udd2d \u212d\ud835\udd32\ud835\udd29\ud835\udd31\ud835\udd32\ud835\udd2f\ud835\udd22 | \ud835\udd7e\ud835\udd9a\ud835\udd87\ud835\udd98\ud835\udd88\ud835\udd97\ud835\udd8e\ud835\udd87\ud835\udd8a \ud835\udd8b\ud835\udd94\ud835\udd97 \ud835\udd7b\ud835\udd7d",
+        "followers": 32248,
+        "id": "1279928107265339394",
+        "location": "Africa",
+        "name": "\ud835\udcd0\ud835\udce4\ud835\udcd3\ud835\udce4",
+        "username": "CineAudu"
+      },
+      {
+        "bio": "@GWUfootball.     business inquiries: @bdnluu",
+        "followers": 849,
+        "id": "1256822840407601153",
+        "location": "Durham, NC",
+        "name": "Anthony Mebane jr.",
+        "username": "anthony_mebane"
+      },
+      {
+        "bio": "2028 6\u20196 240 | 33 inch standing vert | Rivals 4\u2b50\ufe0fDE/TE | \ud83c\udfc0F email: merrickham72@gmail.com power clean:295 bench:305 4.32 GPA 2025 All State",
+        "followers": 910,
+        "id": "1740176820299874304",
+        "location": "",
+        "name": "4\u2b50\ufe0f Merrick Ham",
+        "username": "MerrickHam72"
+      },
+      {
+        "bio": "Blessed to have Marianne, Alaina, Annabelle, Liam, and Emmy to make my \ud83d\udc9a smile. \u201cChampions are built on a thousand invisible mornings!\u201d SD4L",
+        "followers": 8492,
+        "id": "729724677732585472",
+        "location": "",
+        "name": "Ken Mannie",
+        "username": "SpartanEarned1"
+      },
+      {
+        "bio": "\ud83c\uddec\ud83c\udded\ud83c\uddf8\ud83c\uddf16\u20197 Edge C/O 2027 Business inquiries:Teamjbc@6pointsgroup.com",
+        "followers": 896,
+        "id": "1405948050930122754",
+        "location": "New Jersey, USA",
+        "name": "Joshua Benka-Coker",
+        "username": "jbenkacoker1"
+      },
+      {
+        "bio": "https://t.co/q1AuRgNKCk",
+        "followers": 377,
+        "id": "2069464283675512832",
+        "location": "Virginia, USA",
+        "name": "Keir Wenham-Flatt",
+        "username": "learntotackle"
+      },
+      {
+        "bio": "30 years \ud83c\udfc9, 20 years professional S&C \ud83c\udfc9 \ud83c\udfc8 , 10 years \ud83e\udd3c \ud83e\udd4b  Helping FB coaches and athletes change how they tackle.  Business: @learntotackle",
+        "followers": 35253,
+        "id": "33327784",
+        "location": "Richmond, VA",
+        "name": "Call me Keir",
+        "username": "RUGBY_STR_COACH"
+      },
+      {
+        "bio": "Portage Central HS C/O 2028 - Ht 6\u20194\u201d - Wt 210 - LB/QB/P - broad 9\u201911\u201d - Shuttle 4.34 - Vert 34\u201d - GPA 4.36 - Personal (269-567-0308)",
+        "followers": 259,
+        "id": "1969772897703960576",
+        "location": "Portage, MI",
+        "name": "Brady Putnam 2028 LB",
+        "username": "bradyputnam10"
+      },
+      {
+        "bio": "C/O 2028 || East Central (IN) || 6\u20193\u201d 227 LB/Edge || 5A ALL STATE || 10\u201d hands || 6\u20197.5\u201d wingspan|| 3.3 GPA || Cell 812.290.5795 || https://t.co/jPsplg4Rq9",
+        "followers": 539,
+        "id": "1861632062018424833",
+        "location": "Lawrenceburg, IN",
+        "name": "Chase McCracken\ud83c\udf1f",
+        "username": "_ChaseMcCracken"
+      },
+      {
+        "bio": "6\u20196 | 245lbs | Saint Louis School Hawaii | GPA:3.56 | Head Coach:Leonard Lau | C/O 28 | My#808-761-5296 | POS:Defensive End/Outside linebacker",
+        "followers": 390,
+        "id": "1968716724167143424",
+        "location": "United States",
+        "name": "Ricky Liilii",
+        "username": "RickyLiilii40"
+      },
+      {
+        "bio": "C/O 2028 I Carmel Catholic HS (IL) I 6\u20195\u201d 230 lbs I 81\" Wingspan I Defensive End I Phone: 224-571-6568 | 10 Division 1 Offers",
+        "followers": 718,
+        "id": "1671162294582267910",
+        "location": "Lindenhurst, IL",
+        "name": "Kristian Chadick",
+        "username": "KristianChadick"
+      },
+      {
+        "bio": "2028 | 6'4\" 220 | Rivals 3\u2605 | 1st Team All-CCL |\ud83c\udfc8ATH/TE/LB |\ud83c\udfc0F |\ud83e\udd4dMID | FCA\u271e | 4.0 GPA |\ud83d\udcf1630-777-5924 | https://t.co/Asznh8v8W9",
+        "followers": 706,
+        "id": "1816981728025874432",
+        "location": "Chicago, IL, USA",
+        "name": "Ty Kennedy",
+        "username": "TyKennedy777"
+      },
+      {
+        "bio": "6\u20195\u201d | 220 lbs | 81.5\u201d wing | 11.5\u201d hand | 3\u2b50\ufe0f | #5 IL recruit | 4.0 GPA | DE |Bradley-Bourbonnais HS | NCAA ID#2601796676 lincolnmiddlebrook@gmail.com",
+        "followers": 469,
+        "id": "1883703296210214912",
+        "location": "Bourbonnais, IL",
+        "name": "Lincoln Middlebrook \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f 2029",
+        "username": "lincmiddlebrook"
+      },
+      {
+        "bio": "Prosper Walnut Grove High School | C/O 28 | \ud83c\udfc8 -LB/TE | \ud83c\udfc0 | 6\u20195 225lbs | 3.96 GPA | NCAA ID #2601795471 | # 469-215-4842| 19 D1\ud83c\udd7e\ufe0f",
+        "followers": 703,
+        "id": "1516570059161931787",
+        "location": "Prosper, TX",
+        "name": "Jack Folkerts",
+        "username": "JackFolkerts"
+      },
+      {
+        "bio": "WVHS 2028 | Basketball/Football | 6\u20197 F | TE/DE | 3.5 gpa | kylerpayne2@icloud.com | Illinois Wolves UAA",
+        "followers": 476,
+        "id": "1843049065141145600",
+        "location": "",
+        "name": "Kyler payne",
+        "username": "Kylerpayne32"
+      },
+      {
+        "bio": "3\u2b50\ufe0f South Fayette HS \u201828 \u26be\ufe0f\ud83c\udfc8|#5 TE/DE|6\u20194 235|3.4GPA. |4.7 40 yard dash|NCAA ID# 2605915418",
+        "followers": 668,
+        "id": "1748474058423865344",
+        "location": "Pittsburgh, PA",
+        "name": "Jacob Bostian 3\u2b50\ufe0f",
+        "username": "JacobB79040"
+      },
+      {
+        "bio": "| C/O 2028 | 16Y/O | 6\u20193 230 | DCC | DE | 11in hands | 37.5in single arm reach | 82in reach | 4.45 40 |",
+        "followers": 329,
+        "id": "2014576473135263744",
+        "location": "Canton, MI",
+        "name": "Josiah Neal",
+        "username": "nealjosiah"
+      },
+      {
+        "bio": "Husband. Dad. Assistant Director @DePaulPrepAdmis, Head Ball Coach @DePaulPrepFB State Champion \ud83d\udc8d #DOTO \ud83d\udc0f",
+        "followers": 537,
+        "id": "3303327879",
+        "location": "Chicago, IL",
+        "name": "Nick Bizzieri",
+        "username": "CoachBizz"
+      },
+      {
+        "bio": "DePaul CP \u201928 | EDGE/LS 6\u20195\u201d | 215 lbs | 77\u201d Wingspan \u2b50 3.5 Long Snapper | NCAA ID: 2502506588 Chicago, IL halstedbell@gmail.com 1 FBS Offer",
+        "followers": 335,
+        "id": "1752431757385773056",
+        "location": "Chicago, IL",
+        "name": "Halsted Bell 2028 #7 DE in IL",
+        "username": "HalstedB3ll"
+      },
+      {
+        "bio": "Upper Arlington 2028 | Football | Captain | 6\u20192 200 | LB/Saf | 10 D1 Offers | 3.9 gpa | Cell- 614-702-0963 | nolanmiller.2302@gmail.com",
+        "followers": 731,
+        "id": "1914736059335733248",
+        "location": "Upper Arlington, OH",
+        "name": "Nolan Miller",
+        "username": "nolanmiller02"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coach_debo46": {
     "following_count": 6937,
     "id": "2323125874",
     "snapshot": [
-      "1661925733357240320",
-      "1866594477017796609",
-      "1750359323002183680",
-      "1775747184866017280",
-      "1534980894821433353",
-      "2030839283771129856",
-      "235696776",
-      "1021808393403678721",
-      "1830989210297192448",
-      "316543814",
-      "1466475269942874114",
-      "1598715953893736450",
-      "331772881",
-      "214543348",
-      "715261361404518400",
-      "1582192827756384257",
-      "460462616",
-      "2091295216061812736",
-      "594917347",
-      "1537823734463184898"
+      {
+        "bio": "Xavier Melvin | Calvert Hall College High School | Class of \u201827 | DL/DE | #3, #8, #26 | 6\u20192\u201d \u2022 245 lbs https://t.co/yfbbqfaWfP",
+        "followers": 308,
+        "id": "1661925733357240320",
+        "location": "Towson, MD",
+        "name": "Xavier Melvin",
+        "username": "xaviermelvinfb"
+      },
+      {
+        "bio": "DGN \u201828 | TE/DE | 6\u20195| 225 lbs | 4.68 40 yd |7declandavies@gmail.com | 630-337-4642",
+        "followers": 126,
+        "id": "1866594477017796609",
+        "location": "Downers Grove, IL",
+        "name": "Declan Davies",
+        "username": "declandavies01"
+      },
+      {
+        "bio": "| NFL Draft Analyst | Founder of 0-TECH Draft | Contributor for CheeseheadTV | OG Draft Professor | #GoPackGo",
+        "followers": 3926,
+        "id": "1750359323002183680",
+        "location": "Milwaukee, WI",
+        "name": "Newt Westen",
+        "username": "NFLDraft_Westen"
+      },
+      {
+        "bio": "|6\u20198 235lbs c/o 2028 \ud83c\udfc0PF/C \ud83c\udfc8WR/DE | Northschuylkill hs Ashland PA | \ud83c\udfc8HC @jTomtishen41 \ud83d\udcf22722242022 https://t.co/4LqvsEEwo0",
+        "followers": 283,
+        "id": "1775747184866017280",
+        "location": "",
+        "name": "Xavier mcnally",
+        "username": "xmcnally0"
+      },
+      {
+        "bio": "EDGE 6\u20193 250 | 80\u201d wingspan | NCAA ID# 2304887674 |  Business inquiries: ESilver@winsg.com @WinSportsGroup",
+        "followers": 558,
+        "id": "1534980894821433353",
+        "location": "Silver Spring, MD",
+        "name": "Donovan Moyer",
+        "username": "DonovanMoyer_"
+      },
+      {
+        "bio": "Every coach has connections. Find out how they all tie together. Created by @MikeBbent",
+        "followers": 1350,
+        "id": "2030839283771129856",
+        "location": "",
+        "name": "Coaching Ties",
+        "username": "CoachingTies"
+      },
+      {
+        "bio": "Father of Anthony, Bella, & Nicky; Husband; Son; Brother; Physical Therapist; retired HS Football Coach; & Terp 4 Life!",
+        "followers": 774,
+        "id": "235696776",
+        "location": "Ellicott City, MD",
+        "name": "Tooch43",
+        "username": "Tooch43"
+      },
+      {
+        "bio": "Recruiting Reporter @Auundercover  2018-26: @SacHornetsFB @FSUfootball, @cusefootball & @oregonfootball  2005-17: @247Sports & @rivals",
+        "followers": 37783,
+        "id": "1021808393403678721",
+        "location": "Auburn, AL",
+        "name": "RyanBartow",
+        "username": "RyanBartow"
+      },
+      {
+        "bio": "Blogging the Blue and Gold! Subscribe for free to receive blog posts directly to your inbox a few times a week.",
+        "followers": 481,
+        "id": "1830989210297192448",
+        "location": "Akron, OH",
+        "name": "Akron Zipped Up",
+        "username": "UAZippedUp"
+      },
+      {
+        "bio": "Emmy Award Winning Sports Anchor/Reporter at FOX 8 in Cleveland, OH |Follow me on Instagram: @fox8sports",
+        "followers": 6510,
+        "id": "316543814",
+        "location": "Cleveland, OH",
+        "name": "P.J. ZIEGLER",
+        "username": "PJFOX8"
+      },
+      {
+        "bio": "College Football Analyst \u2022 Cohost @Preferred_WO \u2022 On-Camera Talent @PFN365 \u2022 @BoomOrBustDraft @NewhouseSU @SaintJoesMedia Alum \u2022 I definitely hate your school",
+        "followers": 8737,
+        "id": "1466475269942874114",
+        "location": "Cincinnati, OH",
+        "name": "Max Chadwick",
+        "username": "CFBMaxChadwick"
+      },
+      {
+        "bio": "3 \u2b50\ufe0fVersatile DB(SS/FS/NICKEL) / 3.0GPA/ 6\u20191 195 /St. Johns College High School/ Class of 2027/ Cell: 3015496513 Agent: @kinslerlatish(470-305-9666)",
+        "followers": 558,
+        "id": "1598715953893736450",
+        "location": "",
+        "name": "Tyler Butler-Simpson\ud83d\ude43",
+        "username": "TylerButlerSim_"
+      },
+      {
+        "bio": "15 Year NFL Nose Tackle. Faith Family Culture Defensive Line Coach for the Pittsburgh Steelers.",
+        "followers": 58523,
+        "id": "331772881",
+        "location": "Boulder CO",
+        "name": "domatapeko",
+        "username": "DomataPeko"
+      },
+      {
+        "bio": "Husband | Father | Vice President & Director of Athletics @IndStAthletics @IndianaState #MarchOn",
+        "followers": 2466,
+        "id": "214543348",
+        "location": "Terre Haute, IN",
+        "name": "Nathan Christensen",
+        "username": "NathanC_AD"
+      },
+      {
+        "bio": "Wide Receivers Coach @BSUBeaversFB",
+        "followers": 65050,
+        "id": "715261361404518400",
+        "location": "Bemidji, MN",
+        "name": "Trevor Munson",
+        "username": "CoachTMunsonBSU"
+      },
+      {
+        "bio": "Regina Catholic HS | C/O 2028 |OL/DL |6'4 265| 4.05GPA |Cell - 319-325-0301 | HC - @Regals_Football |",
+        "followers": 129,
+        "id": "1582192827756384257",
+        "location": "Iowa, USA",
+        "name": "Nathan Parizek",
+        "username": "Nate1350"
+      },
+      {
+        "bio": "\u201cSwing Your Sword.\u201d -Mike Leach Head Football Coach/Athletic Coordinator Creekbend Middle #TalonsUp",
+        "followers": 398,
+        "id": "460462616",
+        "location": "Dville ",
+        "name": "_Bennett_To_Win_It",
+        "username": "Coach_Bennett18"
+      },
+      {
+        "bio": "Class of '30 | 6'5\" 260lbs | Varsity OL-DL | \u271d\ufe0f St. Francis DeSales HS | Columbus, OH | HC #: (614)507-0535",
+        "followers": 214,
+        "id": "2091295216061812736",
+        "location": "Columbus, OH",
+        "name": "Micah Cassell",
+        "username": "Mcassell2030"
+      },
+      {
+        "bio": "Director of Baseball Operations for @Vandyboys \u26be\ufe0f\u2693\ufe0f",
+        "followers": 1890,
+        "id": "594917347",
+        "location": "",
+        "name": "Amy Elkus",
+        "username": "amyelk10"
+      },
+      {
+        "bio": "|6\u20197| 280|DE| @thebizofathlete",
+        "followers": 572,
+        "id": "1537823734463184898",
+        "location": "Mesquite, TX",
+        "name": "Geoffrey Ojeh",
+        "username": "3amgeo"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coachbgasser": {
     "following_count": 2204,
     "id": "37493847",
     "snapshot": [
-      "722783208",
-      "1296951038",
-      "3305024745",
-      "1680727862079377408",
-      "97125439",
-      "1485013731297796096",
-      "915405192966926336",
-      "1884009254249443328",
-      "2059975715177541633",
-      "1638801860952817664",
-      "839511074122649603",
-      "867514285152509953",
-      "1428782598596202503",
-      "788815159137542144",
-      "1337082020241928192",
-      "1678810590695784455",
-      "1643208140253536259",
-      "277523734",
-      "1296213738777989121",
-      "815806242"
+      {
+        "bio": "Big men run the game. We run their business. Trench specialists. 28+ yrs in the room. Better Play = Better Pay. | https://t.co/AU6nfMDphm",
+        "followers": 18315,
+        "id": "722783208",
+        "location": "Tampa, FL",
+        "name": "Greg Frey",
+        "username": "Coach_G_Frey"
+      },
+      {
+        "bio": "Agent @athletesfirst | Fort Worth All Saints OC/QB | Former ACU/LA Tech/Baylor QB",
+        "followers": 2038,
+        "id": "1296951038",
+        "location": "",
+        "name": "Luke Anthony",
+        "username": "Luke_Anthony_9"
+      },
+      {
+        "bio": "NIL Agent & Brand Manager @ShieldsAthMgmt | UF Alum",
+        "followers": 411,
+        "id": "3305024745",
+        "location": "",
+        "name": "John Harrison",
+        "username": "johnharrison460"
+      },
+      {
+        "bio": "The G5 Hive with your G6 Fix! A show dedicated to the G6 College Football Landscape!  G6 Top 25 Voter @HEROSportsNews, Hosts @Justice_2318 & @ProbascoLuke",
+        "followers": 3509,
+        "id": "1680727862079377408",
+        "location": "Honeycomb Hideout",
+        "name": "The G5 Hive \ud83c\udf99\ufe0f",
+        "username": "G5Hive"
+      },
+      {
+        "bio": "Sports Management | @athletesfirst",
+        "followers": 6235,
+        "id": "97125439",
+        "location": "Baton Rouge, LA",
+        "name": "Ken Anio",
+        "username": "KenAnioJr"
+      },
+      {
+        "bio": "203| Former @oregonfootball Recruiting & Player Personnel | Director of NIL Management Representation @Clarity_JB",
+        "followers": 4371,
+        "id": "1485013731297796096",
+        "location": "",
+        "name": "Brian Sternberg",
+        "username": "bsternberg226"
+      },
+      {
+        "bio": "Future NFL Player Agent | Former Recruiting @HokiesFB | Resourceful in connecting talent to opportunities | E: omcook40@gmail.com | COO @CookAthleteM",
+        "followers": 280,
+        "id": "915405192966926336",
+        "location": "New Jersey, USA",
+        "name": "Owen Cook",
+        "username": "OwenCook22"
+      },
+      {
+        "bio": "2028|OL/DL|SAHS|6\u20193 285|4.0 GPA",
+        "followers": 72,
+        "id": "1884009254249443328",
+        "location": "Port Vue, PA",
+        "name": "Mason Hanson",
+        "username": "MasonHanson_50"
+      },
+      {
+        "bio": "#1 college football app - Iron Sharpens Iron  we also built @diamondbbstats + @meshvolleyball + @paintbasketball",
+        "followers": 12388,
+        "id": "2059975715177541633",
+        "location": "",
+        "name": "Iron - College Football Stats App",
+        "username": "ironfbstats"
+      },
+      {
+        "bio": "Michigan State Beat Writer on SI | Just here to write and talk about sports. DMs open.",
+        "followers": 2547,
+        "id": "1638801860952817664",
+        "location": "East Lansing, MI",
+        "name": "Jacob Cotsonika",
+        "username": "jacobcotsonika"
+      },
+      {
+        "bio": "Daily TV grids for CBB & CFB, Bracketology, Bowl Projections, & other college sports content. Affiliated - @HomefieldApparl @SeatGeek code projsports",
+        "followers": 220643,
+        "id": "839511074122649603",
+        "location": "Indiana/Birmingham, AL",
+        "name": "Projection Sports by Tyler Markley",
+        "username": "ProjSports"
+      },
+      {
+        "bio": "@MSU_Football Director of Recruiting Communications \ud83d\udfe2\u26aa\ufe0f MSU Alum",
+        "followers": 15901,
+        "id": "867514285152509953",
+        "location": "Ecorse, MI",
+        "name": "Malik Gill",
+        "username": "MalikGill5"
+      },
+      {
+        "bio": "Super Bowl-winning NFL Coach + Director of Analytics | Former @Eagles @Jaguars @Raiders | CBS Analytics Consultant | Follow for football research + hidden edges",
+        "followers": 111359,
+        "id": "1428782598596202503",
+        "location": "paganettiryan@gmail.com",
+        "name": "Ryan Paganetti",
+        "username": "RyanPaganetti"
+      },
+      {
+        "bio": "Real-time, rich sports data for betting & media. Provides trusted analytics to ESPN, NFL, NBA, MLB, & Sportsbooks.  \u26be\ufe0f@sis_baseball \ud83c\udfc8@football_SIS \ud83c\udfc0@sis_hoops",
+        "followers": 23056,
+        "id": "788815159137542144",
+        "location": "Bethlehem, PA",
+        "name": "SIS",
+        "username": "SportsInfo_SIS"
+      },
+      {
+        "bio": "Director of Sport Management (@LoyolaChicago) Editor & Publisher (@CollegeFrontO) St. Joes Golf \u201820 & UIUC Law \u201823",
+        "followers": 2205,
+        "id": "1337082020241928192",
+        "location": "Chicago, IL",
+        "name": "Noah Henderson",
+        "username": "NoahImgLikeness"
+      },
+      {
+        "bio": "Noblesville HS |4 \u2b50\ufe0f | 2027 OT/C| 6\u20195 275| Captain| 1st Team All Conference HCC|Junior All State Team|#(614)-398-6369 | HC John Hebert (317) 372-8797",
+        "followers": 1405,
+        "id": "1678810590695784455",
+        "location": "Noblesville, IN",
+        "name": "Caleb Johnson 4 \u2b50\ufe0f",
+        "username": "CTJohnson27"
+      },
+      {
+        "bio": "OAKHILLS HIGH SCHOOL CLASS OF 28\u2019 WR 513-953-3224 @28cordellball@ohlsd.org 6\u20192\u201d 190| 80 inch wingspan |9.5 size hands \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
+        "followers": 1156,
+        "id": "1643208140253536259",
+        "location": "Cincinnati, OH",
+        "name": "Cordell Ball| 28\u2019 WR",
+        "username": "cordell_ball2"
+      },
+      {
+        "bio": "Michigan State reporter: @247Sports Real Estate: @WoodwardEquity MSU \u201821 - Mechanical Engineering | UW \u201825 - MBA | \u262c",
+        "followers": 28804,
+        "id": "277523734",
+        "location": "Metro Detroit",
+        "name": "Justin Thind",
+        "username": "JustinThind"
+      },
+      {
+        "bio": "Hilliard Bradley OH \u201828 | 3 \u2b50\ufe0f Safety/Nickel | 5\u201910 190| GPA-3.4 | 10.75 100m https://t.co/7dE2qPn5Sm | 14 D1 Offers | All State | Cell-380-799-0412",
+        "followers": 529,
+        "id": "1296213738777989121",
+        "location": "",
+        "name": "Micah Fisher 3\u2b50\ufe0f DB",
+        "username": "MicahFisher_"
+      },
+      {
+        "bio": "Assistant Linebackers Coach @ KU #JWEGSTRONG\ud83d\udc9c #RockChalk\ud83c\udf3e\u2764\ufe0f\ud83d\udc99",
+        "followers": 13684,
+        "id": "815806242",
+        "location": "",
+        "name": "Bobby McMillen",
+        "username": "Coach_MacKU"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coachfitz51": {
     "following_count": 1161,
     "id": "37666026",
     "snapshot": [
-      "33970626",
-      "958217615545049090",
-      "80239819",
-      "863534214",
-      "1811901287232897025",
-      "1843049065141145600",
-      "1617608598011449359",
-      "1671162294582267910",
-      "1422660397115576322",
-      "29153006",
-      "1828820688435585024",
-      "2093926034307534848",
-      "1405948050930122754",
-      "1731542749571174400",
-      "1865500662622048257",
-      "1774474584969842688",
-      "1788372696843108352",
-      "1861632062018424833",
-      "1782393670269870080",
-      "1819874130692644864"
+      {
+        "bio": "Our Name has Changed. Our Purpose Remains Constant.  A Championship Experience for nearly 600 Student-Athletes.",
+        "followers": 2236,
+        "id": "33970626",
+        "location": "East Lansing, MI",
+        "name": "Spartan Athletic Foundation",
+        "username": "SpartanATHFDN"
+      },
+      {
+        "bio": "Daily Stock Market Commentary & Charts. Both Long & Short Ideas. Options Writer. Stats, Data, Trends, Streaks, Patterns Recognizer. All Technical Analysis. NFA.",
+        "followers": 636802,
+        "id": "958217615545049090",
+        "location": "",
+        "name": "Heisenberg",
+        "username": "Mr_Derivatives"
+      },
+      {
+        "bio": "Fascinated by cool stories and the impact of heart posture, linguistic intentionality, and mindset on human flourishing.  My books https://t.co/6y4jqIRzqR",
+        "followers": 22563,
+        "id": "80239819",
+        "location": "",
+        "name": "Joshua Medcalf",
+        "username": "JoshuaMedcalf"
+      },
+      {
+        "bio": "NFL with @nyjets and CFB on @bigtennetwork \u2022 Proud @umichrowing alum \u2022 Reeses shapes enthusiast",
+        "followers": 5542,
+        "id": "863534214",
+        "location": "NYC",
+        "name": "Caroline Hendershot",
+        "username": "cghendy"
+      },
+      {
+        "bio": "class of 27 ATH safety/qb 6\u20192 180 GPA:3.2 dual sport athlete 1x state qualifying mae c Jemison highschool Huntsville al #2569445874 @TcalBip coach cal",
+        "followers": 710,
+        "id": "1811901287232897025",
+        "location": "Huntsville, AL",
+        "name": "3\u2b50\ufe0f Xavier teague",
+        "username": "xavierteague27"
+      },
+      {
+        "bio": "WVHS 2028 | Basketball/Football | 6\u20197 F | TE/DE | 3.5 gpa | kylerpayne2@icloud.com | Illinois Wolves UAA",
+        "followers": 476,
+        "id": "1843049065141145600",
+        "location": "",
+        "name": "Kyler payne",
+        "username": "Kylerpayne32"
+      },
+      {
+        "bio": "HT: 6\u20191\u201d | WS: 6\u20197\u201d | 186 lbs | CB | C/O 2028 | Lift for Life Academy | Head Coach: @tony_woolfolk | NCAA ID: 2603855413 | Cell: (314) 598 - 5353",
+        "followers": 695,
+        "id": "1617608598011449359",
+        "location": "St Louis, MO",
+        "name": "Tyrell Johnson Jr.",
+        "username": "TyrellJohnsonJr"
+      },
+      {
+        "bio": "C/O 2028 I Carmel Catholic HS (IL) I 6\u20195\u201d 230 lbs I 81\" Wingspan I Defensive End I Phone: 224-571-6568 | 10 Division 1 Offers",
+        "followers": 718,
+        "id": "1671162294582267910",
+        "location": "Lindenhurst, IL",
+        "name": "Kristian Chadick",
+        "username": "KristianChadick"
+      },
+      {
+        "bio": "Graphic + Logo Designer / Visit https://t.co/vxfVfdGmKF for a free estimate for your project! / Christian / Midwesterner / Map Creator / Triathlete",
+        "followers": 477464,
+        "id": "1422660397115576322",
+        "location": "Des Moines, IA",
+        "name": "Josh Barzon",
+        "username": "JoshuaBarzon"
+      },
+      {
+        "bio": "Former RB at Michigan State, 5 year NFL FB/RB, NY Jets, 49'ers & Buffalo Bills. Now public speaker Broadcast analyst and Event Host. jcspeaks30@gmail.com",
+        "followers": 3105,
+        "id": "29153006",
+        "location": "",
+        "name": "Jehuu Caulcrick",
+        "username": "JehuuCaulcrick"
+      },
+      {
+        "bio": "RB, C/O 2028/ 5\u201911\u201d & 195lb Roman Catholic HS Email: tremontgomery33@gmail.com \ud83d\udcf2- 267-328-0608",
+        "followers": 377,
+        "id": "1828820688435585024",
+        "location": "Philadelphia, PA",
+        "name": "Tre Montgomery",
+        "username": "1Tre_Montgomery"
+      },
+      {
+        "bio": "6\u20194 280 | OL | C/O 2028| Dowling Catholic HS| Head Coach- @coachtwils| D.O.B 10/20/2009 | Right tackle |",
+        "followers": 427,
+        "id": "2093926034307534848",
+        "location": "West Des Moines, IA",
+        "name": "Finn Day",
+        "username": "FinnDay09"
+      },
+      {
+        "bio": "\ud83c\uddec\ud83c\udded\ud83c\uddf8\ud83c\uddf16\u20197 Edge C/O 2027 Business inquiries:Teamjbc@6pointsgroup.com",
+        "followers": 896,
+        "id": "1405948050930122754",
+        "location": "New Jersey, USA",
+        "name": "Joshua Benka-Coker",
+        "username": "jbenkacoker1"
+      },
+      {
+        "bio": "3\u2b50\ufe0f | Class of 2028 DB | 4.3 GPA | 6\u20193 180lbs | Contact phone: 954-461-6596 | @Carrollton_High",
+        "followers": 488,
+        "id": "1731542749571174400",
+        "location": "",
+        "name": "Jeremiah Arnoux",
+        "username": "JeremiahArnoux"
+      },
+      {
+        "bio": "Lawrence Diggs III Bishop McNamara High School Class of 2028 6\u20193 185 DB Instagram: boogie7kk Cell: 240 305 1961 Email: lawrence.diggs@student.bmhs.org 3\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
+        "followers": 548,
+        "id": "1865500662622048257",
+        "location": "Clinton, MD",
+        "name": "Lawrence Diggs \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
+        "username": "lawrence_diggs4"
+      },
+      {
+        "bio": "LHS\ud83d\udc68\u200d\ud83c\udf3e | c/o 28 | 3.5 gpa | 5\u201911 | 180 | RB | 4.38 | 706-881-3756 |",
+        "followers": 410,
+        "id": "1774474584969842688",
+        "location": "LaGrange, GA",
+        "name": "Peyton Davis",
+        "username": "peytonndavis_"
+      },
+      {
+        "bio": "4\u2b50\ufe0fDB||CO 28' ||6'0 160|| Imhotep Charter High School II (PA) || kalebwose@gmail.com ||",
+        "followers": 894,
+        "id": "1788372696843108352",
+        "location": "",
+        "name": "4\u2b50\ufe0f \ud835\udcda\ud835\udcea\ud835\udcf5\ud835\udcee\ud835\udceb \ud835\udce6\ud835\udcf8\ud835\udcfc\ud835\udcee\ud835\udcf5\ud835\udcee\ud835\udd02",
+        "username": "kwoseley1"
+      },
+      {
+        "bio": "C/O 2028 || East Central (IN) || 6\u20193\u201d 227 LB/Edge || 5A ALL STATE || 10\u201d hands || 6\u20197.5\u201d wingspan|| 3.3 GPA || Cell 812.290.5795 || https://t.co/jPsplg4Rq9",
+        "followers": 539,
+        "id": "1861632062018424833",
+        "location": "Lawrenceburg, IN",
+        "name": "Chase McCracken\ud83c\udf1f",
+        "username": "_ChaseMcCracken"
+      },
+      {
+        "bio": "Cardinal Ritter College Prep High School 4\u2b50\ufe0f2028 SlideOut Proverbs 18:16",
+        "followers": 1182,
+        "id": "1782393670269870080",
+        "location": "St. Louis, MO",
+        "name": "Ryan Richmond-McDavis",
+        "username": "RyanDMcDavis"
+      },
+      {
+        "bio": "4\u2b50\ufe0f| C/O 2028 | Top 25 OT in the Nation | Des Moines Christian HS | 6\u20196\u201d 285lbs | OT | GPA:3.5 | 23 P4 offers",
+        "followers": 1454,
+        "id": "1819874130692644864",
+        "location": "Urbandale, IA",
+        "name": "Declan Heying",
+        "username": "DeclanH2028"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coachhawk_5": {
     "following_count": 1183,
     "id": "1219078643001020417",
     "snapshot": [
-      "1918210237",
-      "632027832",
-      "1368700523063427073",
-      "2329235031",
-      "606483251",
-      "1485808337556246529",
-      "1936175792209248256",
-      "16906785",
-      "1659306847701008387",
-      "384125928",
-      "1640410648256364565",
-      "1769941754478788608",
-      "1867260617343578112",
-      "1544985970914754560",
-      "1801523335915884544",
-      "15613033",
-      "1828150298617012224",
-      "1537960045098303495",
-      "1672795884487147523",
-      "1751717284861849600"
+      {
+        "bio": "RB Coach @MSU_Football",
+        "followers": 16621,
+        "id": "1918210237",
+        "location": "",
+        "name": "Devon Spalding",
+        "username": "CoachSpalding_"
+      },
+      {
+        "bio": "Offensive Line Coach Michigan State University",
+        "followers": 30496,
+        "id": "632027832",
+        "location": "East Lansing, MI",
+        "name": "Nick Tabacca",
+        "username": "CoachTabacca"
+      },
+      {
+        "bio": "C/O 2028 || Blue Valley Northwest || 6\u20193/190lbs || \ud83c\udfc8 WR || \ud83c\udfc0 Guard",
+        "followers": 1946,
+        "id": "1368700523063427073",
+        "location": "",
+        "name": "Baron Marshall",
+        "username": "baron_marshall"
+      },
+      {
+        "bio": "BGSU \u201823 | @MSU_Football Player Personnel Analyst",
+        "followers": 8035,
+        "id": "2329235031",
+        "location": "Cleveland, OH",
+        "name": "Frank Herzog",
+        "username": "Frank_herzog55"
+      },
+      {
+        "bio": "Football Coach",
+        "followers": 17900,
+        "id": "606483251",
+        "location": "",
+        "name": "Nick Sheridan",
+        "username": "FBCoachSheridan"
+      },
+      {
+        "bio": "\ud83c\uddee\ud83c\uddf3 Indian | Politics & Society \ud83c\udf3f Nature Lover \ud83d\udc3e Animal Lover \ud83d\udd25 Opinions with a Voice \u2764\ufe0f Proudly Indian",
+        "followers": 34398,
+        "id": "1485808337556246529",
+        "location": "",
+        "name": "NATURE LOVE \ud83d\ude18 \u2764\ufe0f\u2764\ufe0f",
+        "username": "yashrajbravo40"
+      },
+      {
+        "bio": "WR.CO2029.6\u20191FT. 3.3gpa.160lbs.40yard-4.7. gavin.bach23@gmail.com",
+        "followers": 52,
+        "id": "1936175792209248256",
+        "location": "",
+        "name": "Gavin Bach",
+        "username": "g_bach13"
+      },
+      {
+        "bio": "The official X account for the latest @NCAA news and updates.",
+        "followers": 68424,
+        "id": "16906785",
+        "location": "Indianapolis, IN",
+        "name": "NCAA News",
+        "username": "NCAA_PR"
+      },
+      {
+        "bio": "NCAA ID:2507666486 3.8 GPA C/O 2027 WR Football Liberty Christian Hs 6\u20195 185 21.5 MPH\ud83d\udcde:325-665-7912 https://t.co/18IrMoNpAU",
+        "followers": 562,
+        "id": "1659306847701008387",
+        "location": "Argyle, TX",
+        "name": "Jace Johnson",
+        "username": "jacej_11"
+      },
+      {
+        "bio": "Co-Dc / LBs Michigan State University #GreenMafia",
+        "followers": 25863,
+        "id": "384125928",
+        "location": "East Lansing, MI",
+        "name": "Max Bullough",
+        "username": "Bullough40"
+      },
+      {
+        "bio": "C/O \u201828 | ATH |\ud83c\udfc8\ud83c\udfc0 |6\u20192|190l 3.2gpa IG: jcross6__ jerrimiahcross6@gmail.com /313-459-3296 River Rouge High School #6",
+        "followers": 986,
+        "id": "1640410648256364565",
+        "location": "River Rouge, MI",
+        "name": "Jerrimiah Cross 3\u2b50\ufe0f WR",
+        "username": "cross_jerrimiah"
+      },
+      {
+        "bio": "",
+        "followers": 1268,
+        "id": "1769941754478788608",
+        "location": "Detroit, MI",
+        "name": "DEANDRE BIDDEN HARPER WOODS HS C\u201928 ATH",
+        "username": "DeandreBidden4"
+      },
+      {
+        "bio": "'29 | wr/tight end 6'5 205 Ibs | 4.0 gpa | 15 years old | freshman at De La Salle | email dbatts29@dlspilots.net|Phone number 313-501-3852|",
+        "followers": 292,
+        "id": "1867260617343578112",
+        "location": "",
+        "name": "Daton Batts jr",
+        "username": "dbatts9__"
+      },
+      {
+        "bio": "6\u20192 185lb WR c/o \u201828\ud83c\udf93@BaylorSchoolFB| HC: @ErikKimrey | RC: @Coach_DMeyer |3.94 GPA| cell: 615-970-2389 |",
+        "followers": 911,
+        "id": "1544985970914754560",
+        "location": "Brentwood, TN",
+        "name": "Hank DeGennaro",
+        "username": "HankDegennaro"
+      },
+      {
+        "bio": "6\u20193 180 Class of 2028 Ladue Horton Watkins High school 2028 MO\ud83d\udccd. 4.43 40time 38.5 vert. #314-482-7634 (3 D1 Offers)",
+        "followers": 251,
+        "id": "1801523335915884544",
+        "location": "Missouri, USA",
+        "name": "Trevor Walker",
+        "username": "walk77800"
+      },
+      {
+        "bio": "On the banks of the Red Cedar, There's a school that's known to all; Its specialty is winning, And those Spartans play good ball;",
+        "followers": 18261,
+        "id": "15613033",
+        "location": "",
+        "name": "Spartan Sports Page",
+        "username": "SpartanSports"
+      },
+      {
+        "bio": "28\u2019 | Lakeview Highschool | WR/DB/KR | 5\u201911 150lbs | 6\u20191/2 Wingspan | 40YD: 4.59 | HC: @ThreetThreet",
+        "followers": 211,
+        "id": "1828150298617012224",
+        "location": "Detroit, MI",
+        "name": "SETH BERNOCK 28\u2019 | WR/DB",
+        "username": "sethbernock"
+      },
+      {
+        "bio": "IAM 2ND \u2764\ufe0f| 6\u20191 170 C/O 2028 WR/ATH \ud83c\udf1f|Saginaw Heritage HS | 4.40 40 Yard Dash\ud83c\udfc1|44 IN Vert \ud83d\udc07|LUKE 6:28|#AGTG| (989) 598-1632 \ud83d\udcf2",
+        "followers": 541,
+        "id": "1537960045098303495",
+        "location": "Saginaw, MI",
+        "name": "\ud835\ude60\ud835\ude5e\ud835\ude63\ud835\ude5c\ud835\ude68\ud835\ude69\ud835\ude64\ud835\ude63 \u201cK2\u201d \ud835\ude6c\ud835\ude67\ud835\ude5e\ud835\ude5c\ud835\ude5d\ud835\ude69 3\u2b50\ufe0f 2028",
+        "username": "wrightkingston_"
+      },
+      {
+        "bio": "class: \u201829 ATH| Hs: tampa bay technical (FL) | Ht : 5\u201910 | 165 | head coach: @tech813coach #FTF\ud83d\udcaf",
+        "followers": 213,
+        "id": "1672795884487147523",
+        "location": "Tampa, FL",
+        "name": "\ud835\ude45\ud835\ude56\ud835\ude68\ud835\ude5e\ud835\ude56\ud835\ude5d \ud835\ude4e\ud835\ude58\ud835\ude56\ud835\ude67\ud835\ude57\ud835\ude64\ud835\ude67\ud835\ude64\ud835\ude6a\ud835\ude5c\ud835\ude5d",
+        "username": "jasiahscar2"
+      },
+      {
+        "bio": "C/O \u201827 | 3.72 GPA | 32 ACT | Three Sport Athlete \ud83c\udfc8 \ud83c\udfc0 \ud83c\udfc3\ud83c\udffe\u200d\u2642\ufe0f | 3\u2b50\ufe0f WR / ATH | 5\u201911 | 180lbs | NCAA ID# 2507679548 | FIRST TEAM - ALL TRINITY LEAGUE",
+        "followers": 2417,
+        "id": "1751717284861849600",
+        "location": "California, USA",
+        "name": "ClarkCokley 3 \u2b50\ufe0f",
+        "username": "ClarkCokley"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coachj_mc": {
     "following_count": 337,
     "id": "1242925263484260353",
     "snapshot": [
-      "1501196726291484672",
-      "1362085101102800896",
-      "28109666",
-      "82887748",
-      "994407404875014149",
-      "1631093385590177792",
-      "1841146058350436353",
-      "1773382019684188160",
-      "30223211",
-      "381009331",
-      "632027832",
-      "43793603",
-      "1752129280631341056",
-      "1816858041972850688",
-      "3072104473",
-      "1678810590695784455",
-      "1923513672514797568",
-      "1562998519493197832",
-      "1621894145043202051",
-      "199446521"
+      {
+        "bio": "6\u20192| 195lbs| 2027| \ud83c\udf934.2 GPA| QB | 3 \u2b50\ufe0f | Basha High School| NCAA ID: 2601797627",
+        "followers": 779,
+        "id": "1501196726291484672",
+        "location": "Chandler, AZ",
+        "name": "Jake Rogers 2027 QB",
+        "username": "JakeRogers2027"
+      },
+      {
+        "bio": "#1 QB in the Nation 2027 | Mission Hills High School | 6\u20193.5\u201d 215 lbs.| Phone 808-561-7363 | 4.4GPA | 247sports All Combine Team | 2x National Champion",
+        "followers": 2535,
+        "id": "1362085101102800896",
+        "location": "San Diego, CA",
+        "name": "Furian Inferrera",
+        "username": "FurianInferrera"
+      },
+      {
+        "bio": "Lauren's personal chef. Dylan and Lily's Dad... Athletic Director at Michigan State University. Loving the adventure ahead \u2026 \ud83d\udeeb\u2026 Life is good!",
+        "followers": 7260,
+        "id": "28109666",
+        "location": "East Lansing, MI",
+        "name": "Dan Bartholomae",
+        "username": "danbart3"
+      },
+      {
+        "bio": "All the sports talk, interviews, game coverage and podcasts from the top personalities in sports. Always live on the free @Audacy app. \ud83d\udcde 215-592-9494",
+        "followers": 260226,
+        "id": "82887748",
+        "location": "Philadelphia, PA",
+        "name": "SPORTSRADIO 94WIP",
+        "username": "SportsRadioWIP"
+      },
+      {
+        "bio": "3x Ohio State Champions\ud83c\udfc6\ud83c\udfc6 \ud83c\udfc6\u2022 15 Regional Championships \u2022 41 State Play-Off Appearances #1 ALL-TIME \u2022 #StandOnBu4iness #ALLIN #BuiltByIRONton\ud83d\udc05",
+        "followers": 5391,
+        "id": "994407404875014149",
+        "location": "Ironton, OH",
+        "name": "Ironton Football",
+        "username": "FootballIronton"
+      },
+      {
+        "bio": "QB | Sarasota High School @Sarasota_FB | C/O 28 6\u20195 195 | @next_level_z 7v7 | 4\u2b50\ufe0f|",
+        "followers": 1227,
+        "id": "1631093385590177792",
+        "location": "Bradenton, FL",
+        "name": "Hudson West",
+        "username": "HudsonWest10"
+      },
+      {
+        "bio": "Ironton High School class 2029 #9 6\u20194\u201d190 QB/LS ATH \ud83c\udfc8\ud83c\udfc0email-wyattiwolfe13@gmail.com HC Trevon.pendleton@tigertown.com",
+        "followers": 558,
+        "id": "1841146058350436353",
+        "location": "Ironton, OH",
+        "name": "Wyatt Wolfe",
+        "username": "wiwolfe13"
+      },
+      {
+        "bio": "Colerain Highschool | Class of 2028 | Position:QB | Height: 6\u20194 | 740-589-2508 | HC:@CoachJMStevens | GPA: 3.8",
+        "followers": 508,
+        "id": "1773382019684188160",
+        "location": "",
+        "name": "Roman Garr",
+        "username": "RomanGarr1"
+      },
+      {
+        "bio": "In New Jersey, our fans are just louder \ud83d\udd0a #GoRU | #JerseyPride l #ShowYourR l \u2694\ufe0f\ud83d\udee1",
+        "followers": 75914,
+        "id": "30223211",
+        "location": "The Birthplace of College Football",
+        "name": "Rutgers Scarlet Knights",
+        "username": "RUAthletics"
+      },
+      {
+        "bio": "Tight Ends Coach at Michigan State University #GoGreen",
+        "followers": 24906,
+        "id": "381009331",
+        "location": "East Lansing, MI",
+        "name": "Brian Wozniak",
+        "username": "CoachWozniakTE"
+      },
+      {
+        "bio": "Offensive Line Coach Michigan State University",
+        "followers": 30496,
+        "id": "632027832",
+        "location": "East Lansing, MI",
+        "name": "Nick Tabacca",
+        "username": "CoachTabacca"
+      },
+      {
+        "bio": "Shaping leaders on & off the field \ud83c\udfc6  Public speaking that sparks action and drives change\ud83d\udd25 I Am the Reignmaker\ud83d\udca7  TJD@iamTheReignmaker.com",
+        "followers": 7802,
+        "id": "43793603",
+        "location": "The Heart",
+        "name": "T.J. Duckett",
+        "username": "ToddJDuckett"
+      },
+      {
+        "bio": "#AGTG | 3 sport athlete | QB/ATH\ud83c\udfc8/guard\ud83c\udfc0/sprinter\ud83d\udc5f | 2028 \ud83d\udcda| 3.5 gpa | 6\u20190 | 175 pounds | 4.5s 40 | 40\u201d vert | 6 D1 offers |",
+        "followers": 488,
+        "id": "1752129280631341056",
+        "location": "Indianapolis, Indiana ",
+        "name": "Darian Prather",
+        "username": "darianpratherr"
+      },
+      {
+        "bio": "Seton Lasalle High School | 3 star \u2b50\ufe0f | 6\u201d2, 200| GPA 3.2 | Sophomore year 2028 | LB, OLB, TE | 13 D1 offers | https://t.co/c6mPrn4k6I",
+        "followers": 690,
+        "id": "1816858041972850688",
+        "location": "Pittsburgh, PA",
+        "name": "Elijah Hickman 3 star \u2b50\ufe0f",
+        "username": "elijah_2119"
+      },
+      {
+        "bio": "Your home for Rutgers Football, Basketball & Recruiting coverage on On3. Breaking news, recruiting updates, interviews, analysis, podcasts and more \u2694\ufe0f",
+        "followers": 21364,
+        "id": "3072104473",
+        "location": "New Brunswick, NJ",
+        "name": "Rutgers Scarlet Knights | The Knight Report",
+        "username": "RutgersOn3"
+      },
+      {
+        "bio": "Noblesville HS |4 \u2b50\ufe0f | 2027 OT/C| 6\u20195 275| Captain| 1st Team All Conference HCC|Junior All State Team|#(614)-398-6369 | HC John Hebert (317) 372-8797",
+        "followers": 1405,
+        "id": "1678810590695784455",
+        "location": "Noblesville, IN",
+        "name": "Caleb Johnson 4 \u2b50\ufe0f",
+        "username": "CTJohnson27"
+      },
+      {
+        "bio": "|| QB || C/O 2028 || 6\u20190 175 || CA || 4.0 GPA || 949-813-1021 || https://t.co/Lp892USbuf || jaxsonv@icloud.com ||",
+        "followers": 85,
+        "id": "1923513672514797568",
+        "location": "Laguna Hills, CA",
+        "name": "Jaxson Vanderbeek",
+        "username": "JaxsonVander8"
+      },
+      {
+        "bio": "6\u20193 188lbs | 77\u201d WS | 10\u2019 \ud83e\udd1a | 4.59 GPA \ud83d\udcda | @mnw_fb | IG Logan.escobedo_ | QB Coach @bozemanqbs",
+        "followers": 463,
+        "id": "1562998519493197832",
+        "location": "Fort Lauderdale, FL",
+        "name": "Logan Escobedo 2028 QB 2 Sport Athlete \ud83c\udfc8 \ud83c\udfc0",
+        "username": "LoganEscobedo9"
+      },
+      {
+        "bio": "c/o 2028 Clay High School | 6\u20192 210lbs | Football QB #5 | Baseball RHP/3B | NCAA 2501490297 | (419) 788-2581 | LandonEchelberry@yahoo.com",
+        "followers": 1032,
+        "id": "1621894145043202051",
+        "location": "Oregon , OH",
+        "name": "Landon Echelberry",
+        "username": "L_Echelberry5"
+      },
+      {
+        "bio": "Girl Dad x3\u2026 Husband... Player Development @MSU_Football Obsessed w/ creating access to opportunity for others. #YouCantStopAGoGetter #MoreIsRequired",
+        "followers": 4385,
+        "id": "199446521",
+        "location": "L-Town SoFlo Motown Nashvegas",
+        "name": "Kurt Richardson",
+        "username": "MotownKurtis"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coachspalding_": {
     "following_count": 1758,
     "id": "1918210237",
     "snapshot": [
-      "381009331",
-      "1924163210011443200",
-      "1541610580636844033",
-      "1828820688435585024",
-      "1858971326725148673",
-      "1454559139439562754",
-      "1251035737300099073",
-      "1667799165730975751",
-      "1797433168993095680",
-      "771124840619180032",
-      "1530652344622452739",
-      "1891632973830635520",
-      "1409523241694212097",
-      "43793603",
-      "1689290616151097344",
-      "1764100194537246722",
-      "1775021775740444672",
-      "1819890492693434368",
-      "1807948671851339776",
-      "2025724660315488256"
+      {
+        "bio": "Tight Ends Coach at Michigan State University #GoGreen",
+        "followers": 24906,
+        "id": "381009331",
+        "location": "East Lansing, MI",
+        "name": "Brian Wozniak",
+        "username": "CoachWozniakTE"
+      },
+      {
+        "bio": "3.5 GPA 180 lbs 3\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f RB/SlotWR/DB/LB/KR /Van Wert, OH/VWHS 28\u2019/2 Sport Athlete/4.5 40YD Dash WBL 2nd TEAM/ALL NW DISTRICT RB/Coach Cell (419) 302-3661",
+        "followers": 262,
+        "id": "1924163210011443200",
+        "location": "Van Wert, OH",
+        "name": "Xavier Kelly",
+        "username": "X_kelly2"
+      },
+      {
+        "bio": "| 6\u20193 210lb RB | 4.55 40yd dash | 3.2 GPA | NCAA ID : 2611235155 | Class of 2029 | Gobles high school, Gobles michigan |",
+        "followers": 56,
+        "id": "1541610580636844033",
+        "location": "",
+        "name": "Case (IV) Lord",
+        "username": "caselord2"
+      },
+      {
+        "bio": "RB, C/O 2028/ 5\u201911\u201d & 195lb Roman Catholic HS Email: tremontgomery33@gmail.com \ud83d\udcf2- 267-328-0608",
+        "followers": 377,
+        "id": "1828820688435585024",
+        "location": "Philadelphia, PA",
+        "name": "Tre Montgomery",
+        "username": "1Tre_Montgomery"
+      },
+      {
+        "bio": "ALL HEART @happydad",
+        "followers": 39306,
+        "id": "1858971326725148673",
+        "location": "",
+        "name": "Big John Golfs",
+        "username": "Bigjohngolf"
+      },
+      {
+        "bio": "6\u20191 200 lbs | RB/DB #5 | 4.48 40 | C/O 2028\u2019 Springside Chestnut Hill Academy Philadelphia, Pa. \ud83d\udcf2: 484-904-9579 Wahoox46@gmail.com",
+        "followers": 441,
+        "id": "1454559139439562754",
+        "location": "",
+        "name": "William Howard",
+        "username": "WillHoward2028"
+      },
+      {
+        "bio": "Business Enthusiast| Sports trading|Man United 4LIFE\ud83d\udd34|Female Basketball tipstar\ud83c\udfc0|Dm for Ads & Promotions| Heavy on winning\ud83d\udcb0 PUNTER\u2019S PRINCESS\ud83d\udc6f\u200d\u2640\ufe0f\ud83e\udd7a",
+        "followers": 231344,
+        "id": "1251035737300099073",
+        "location": "Lagos, Nigeria",
+        "name": "Fine_girlrita",
+        "username": "FGirlrita"
+      },
+      {
+        "bio": "Chillicothe Hs | 6\u2019 - 195 | 4\u2b50\ufe0f #6 ATH in 2028 | 3.8 gpa | 32 D1 offers | @DJRSwework for all recruiting and NIL purposes",
+        "followers": 1620,
+        "id": "1667799165730975751",
+        "location": "",
+        "name": "Cartae Ligon",
+        "username": "CartaeLigon1"
+      },
+      {
+        "bio": "@ToombsFootball1 | NCAA ID : 2505612451 |HC:@CoachBMart | \ud83d\udce7-  DonMincey08@gmail.com",
+        "followers": 834,
+        "id": "1797433168993095680",
+        "location": "Lyons, GA",
+        "name": "Don Mincey 3\u2b50\ufe0f Every-Down Back",
+        "username": "TheDonMincey"
+      },
+      {
+        "bio": "@Mitten_Football purveyor | Journalist, sports writer | @detnews_sports on occasion | prev @on3sports @dailyorange U \ud83c\udf4a| puzzle enjoyer | grahamand23@gmail.com",
+        "followers": 1485,
+        "id": "771124840619180032",
+        "location": "Detroit, MI",
+        "name": "Andrew E. Graham \ud83d\udde3\ufe0f",
+        "username": "AndrewEdGraham"
+      },
+      {
+        "bio": "\u2605 \u2605 \u2605|Princeton High School|C/O 2027|RB/ATH|10.72 100| 4.3 40 \u26a1\ufe0f| 3.6 Gpa\ud83d\udcd6| 200 lbs|6\u20190| 15 D1 \ud83c\udd7e\ufe0f\u2019s|\ud83d\udcf2:513-641-8241| HC:@coachparker99",
+        "followers": 1426,
+        "id": "1530652344622452739",
+        "location": "Cincinnati, OH",
+        "name": "Jordan Hall 3\u2b50\ufe0fRB/ATH",
+        "username": "2k_jlo"
+      },
+      {
+        "bio": "OPOY ('25) '28 RB GPA: 3.94 535lb squat/325lb bench @Northgate_High HC: Casey Smith @coach2250 HC Ph: 770-301-0890 Track: 100m-10.8s NCAA: 2503527752",
+        "followers": 702,
+        "id": "1891632973830635520",
+        "location": "Newnan, GA",
+        "name": "Christian Woody Schettini ~ 4\u2b50\ufe0f RB",
+        "username": "ProfessorWoody"
+      },
+      {
+        "bio": "A new generation of combat sports",
+        "followers": 338474,
+        "id": "1409523241694212097",
+        "location": "",
+        "name": "Happy Punch",
+        "username": "HappyPunch"
+      },
+      {
+        "bio": "Shaping leaders on & off the field \ud83c\udfc6  Public speaking that sparks action and drives change\ud83d\udd25 I Am the Reignmaker\ud83d\udca7  TJD@iamTheReignmaker.com",
+        "followers": 7802,
+        "id": "43793603",
+        "location": "The Heart",
+        "name": "T.J. Duckett",
+        "username": "ToddJDuckett"
+      },
+      {
+        "bio": "4\u2b50\ufe0fQB|@PennStateFball commit|Hopewell high school|6\u20193 225lbs|HC: @jarma72",
+        "followers": 2682,
+        "id": "1689290616151097344",
+        "location": "Aliquippa PA",
+        "name": "James \u201cBooboo\u201d Armstrong 4\ud83c\udf1f",
+        "username": "Armstrong_Qb"
+      },
+      {
+        "bio": "San Antonio Brennan C/O 28\u2019| 4\u2b50\ufe0f | 4.0 GPA | RB/WR/ATH | 5\u201911\u201d 200lbs | 100m 10.8 |40 4.4 | 21.70 MPH | 1st Team All District\ud83e\udd47| Head Coach @basorecoach",
+        "followers": 1705,
+        "id": "1764100194537246722",
+        "location": "San Antonio, TX",
+        "name": "Jayshawn Mitchell / NCAA ID 2512788693",
+        "username": "JAYMITCH_1"
+      },
+      {
+        "bio": "St. John\u2019s College HS @sjcgridiron | C/o \u201828 | 5\u201911 | 210lbs | RB | HC: @coachbyrd75 | #1 Player in DC | #1 RB in DC | Offers and Recruitment link\u2b07\ufe0f",
+        "followers": 871,
+        "id": "1775021775740444672",
+        "location": "Maryland, USA",
+        "name": "Japhya Rouson 3\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
+        "username": "Phyarouson"
+      },
+      {
+        "bio": "Archbishop Spalding High School | 4.1 GPA | RB C/O 28\u2019 | 5\u20199 195 | 4.56 40| Email- gabrieldenius@icloud.com | https://t.co/sqWVaapYyH | Cell: 410-858-2416",
+        "followers": 176,
+        "id": "1819890492693434368",
+        "location": "",
+        "name": "Gabe Denius",
+        "username": "Gabedenius"
+      },
+      {
+        "bio": "5\u20199 195 RB/LB (ATH) Gahanna Lincoln HS  c/o 2028  4.5 40yd Dash",
+        "followers": 446,
+        "id": "1807948671851339776",
+        "location": "Gahanna, OH",
+        "name": "Leon Barack Cummings",
+        "username": "Barack1314"
+      },
+      {
+        "bio": "RB | 5'10 190 | 2029 | @CeltsFootball | 3.8GPA | 1 D1 Offer | elliotcooleyfb@gmail.com | HC email: crabtree_mark@dublinschools.net",
+        "followers": 107,
+        "id": "2025724660315488256",
+        "location": "",
+        "name": "Elliot Cooley",
+        "username": "elliot_cooley4"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coachtabacca": {
     "following_count": 1263,
     "id": "632027832",
     "snapshot": [
-      "1208263483059363840",
-      "1714096887916085248",
-      "2093926034307534848",
-      "1582192827756384257",
-      "1966888053986787329",
-      "1222679690",
-      "1861939170815492096",
-      "1776077194692796417",
-      "8775672",
-      "1816669045195735040",
-      "28109666",
-      "103295124",
-      "26291588",
-      "1499191611594584070",
-      "288003438",
-      "833722804575076355",
-      "762907777521950720",
-      "838310124",
-      "2364701976",
-      "720437028"
+      {
+        "bio": "LAKEWOOD, WA",
+        "followers": 1818,
+        "id": "1208263483059363840",
+        "location": "",
+        "name": "B I G W O R M",
+        "username": "RobertsBen8"
+      },
+      {
+        "bio": "class of 2028 GPA 3.5 defense tackle/De/ offense tackle height, 6\u201d4 weight 275 three star \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f number 313-208-9283 email:Coldeli10@icloud.com",
+        "followers": 746,
+        "id": "1714096887916085248",
+        "location": "",
+        "name": "elijah willis 3\u2b50\ufe0f",
+        "username": "eli5kk_"
+      },
+      {
+        "bio": "6\u20194 280 | OL | C/O 2028| Dowling Catholic HS| Head Coach- @coachtwils| D.O.B 10/20/2009 | Right tackle |",
+        "followers": 427,
+        "id": "2093926034307534848",
+        "location": "West Des Moines, IA",
+        "name": "Finn Day",
+        "username": "FinnDay09"
+      },
+      {
+        "bio": "Regina Catholic HS | C/O 2028 |OL/DL |6'4 265| 4.05GPA |Cell - 319-325-0301 | HC - @Regals_Football |",
+        "followers": 129,
+        "id": "1582192827756384257",
+        "location": "Iowa, USA",
+        "name": "Nathan Parizek",
+        "username": "Nate1350"
+      },
+      {
+        "bio": "New Palestine High School 2028 6'4\" 267 lbs DL Football/Basketball HC: @NPCoachRalph Tape: https://t.co/DusO8nvGeQ",
+        "followers": 724,
+        "id": "1966888053986787329",
+        "location": "",
+        "name": "Sam Hirschy",
+        "username": "Sam_Hirschy75"
+      },
+      {
+        "bio": "Lafayette College - Wide Receivers Coach - Passing Game Coordinator @LafColFootball",
+        "followers": 15851,
+        "id": "1222679690",
+        "location": "Easton, PA",
+        "name": "Ryan Roeder",
+        "username": "CoachRoeder"
+      },
+      {
+        "bio": "6\u201d6 270 class of 2028|Offensive tackle| Phone number 717-925-6566| 4\u2b50\ufe0f",
+        "followers": 472,
+        "id": "1861939170815492096",
+        "location": "Bishop Mcdevitt Harrisburg PA",
+        "name": "Andre Maina",
+        "username": "AndreMaina99435"
+      },
+      {
+        "bio": "Nazareth Academy | Football/Basketball | c/o 2028 | 6\u20193 280 | OL | 5 Power 4 Offers |Email: bmaxwell23@icloud.com.",
+        "followers": 388,
+        "id": "1776077194692796417",
+        "location": "",
+        "name": "Benny Maxwell III",
+        "username": "BennyMaxwell0"
+      },
+      {
+        "bio": "The official account of the United States Army.",
+        "followers": 2264580,
+        "id": "8775672",
+        "location": "Washington, D.C.",
+        "name": "U.S. Army",
+        "username": "USArmy"
+      },
+      {
+        "bio": "Carbondale HS | 6\u20197, 295 | \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0fOT in Class of 2028 | 3.66 GPA | 22 D1 P4 \ud83c\udd7e\ufe0fffers | NCAA: 2602826552 | Cell: 6185599521 | Discus 196\u20195 | IHSA Discus Champ",
+        "followers": 1098,
+        "id": "1816669045195735040",
+        "location": "Carbondale Illinois, USA",
+        "name": "Joseph Frierdich",
+        "username": "JosephFrierdich"
+      },
+      {
+        "bio": "Lauren's personal chef. Dylan and Lily's Dad... Athletic Director at Michigan State University. Loving the adventure ahead \u2026 \ud83d\udeeb\u2026 Life is good!",
+        "followers": 7260,
+        "id": "28109666",
+        "location": "East Lansing, MI",
+        "name": "Dan Bartholomae",
+        "username": "danbart3"
+      },
+      {
+        "bio": "Tweets are mostly about politics & the Vols. Find the good and praise it.",
+        "followers": 1486,
+        "id": "103295124",
+        "location": "Winston-Salem, NC",
+        "name": "Mark Braden",
+        "username": "mebraden"
+      },
+      {
+        "bio": "Home to @BigTen football highlights, interviews & #B1GMediaDays | Powered by @BigTenNetwork | Availability Reports: https://t.co/BRDg2ghI3Q",
+        "followers": 178248,
+        "id": "26291588",
+        "location": "Rosemont, IL",
+        "name": "Big Ten Football",
+        "username": "B1Gfootball"
+      },
+      {
+        "bio": "C/O \u201828|| Marist School || OT || 6\u20195 290 || Email: Coopermartenson28@marist.com || GPA: 3.83 || \u201826 Pre-Season All State; \u201825 All Region O-line || 4\u2b50\ufe0f|| \u271d\ufe0f ||",
+        "followers": 946,
+        "id": "1499191611594584070",
+        "location": "Brookhaven, GA",
+        "name": "Cooper Martenson",
+        "username": "CooperMartenson"
+      },
+      {
+        "bio": "Former ESPN reporter.  Lover of animals, sports, outdoors and TRUTH.  Coach's wife.  Mom to Susie, RIP my angel",
+        "followers": 13853,
+        "id": "288003438",
+        "location": "Red Lodge, MT",
+        "name": "Jeannine Edwards",
+        "username": "jeanninee12"
+      },
+      {
+        "bio": "Good Football.  \ud83d\udcdd https://t.co/4tNoWFWZwG  \ud83c\udfa5 @PlayCallersClub",
+        "followers": 193549,
+        "id": "833722804575076355",
+        "location": "Houston, TX",
+        "name": "Coach Dan Casey",
+        "username": "CoachDanCasey"
+      },
+      {
+        "bio": "@LehighFootball Offensive QC & Assistant OL #THENEST Recruiting Areas: OK, TX, AR, LA, MS, AL Duquesne Alum",
+        "followers": 783,
+        "id": "762907777521950720",
+        "location": "Bethlehem, PA",
+        "name": "Cam McLaurin",
+        "username": "Coach_McLaurin"
+      },
+      {
+        "bio": "22X IVY League Champions // Director of Recruiting",
+        "followers": 55786,
+        "id": "838310124",
+        "location": "Dartmouth College",
+        "name": "Danny O'Dea",
+        "username": "coachirishodea"
+      },
+      {
+        "bio": "Run Game Coordinator / Offensive Line Coach / Recruiting Coordinator @PrincetonFTBL \ud83d\udc05\ud83c\udf3f\u26ab\ufe0f\ud83d\udfe0 Bill Walsh Coaching Fellow 2023 @AtlantaFalcons 2026 @Ravens",
+        "followers": 27925,
+        "id": "2364701976",
+        "location": "Princeton University",
+        "name": "Brandon Cuevas",
+        "username": "CoachCuevas78"
+      },
+      {
+        "bio": "Head Football Coach Lafayette College #RollPards #BEATlehigh",
+        "followers": 32735,
+        "id": "720437028",
+        "location": "",
+        "name": "John Troxell",
+        "username": "Coach__Trox"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "coachwozniakte": {
     "following_count": 1851,
     "id": "381009331",
     "snapshot": [
-      "1843049065141145600",
-      "1748449800264024064",
-      "1775747184866017280",
-      "1909990967639511040",
-      "1443378364933357568",
-      "1931430324845580288",
-      "1770961012612567041",
-      "2083294793484902400",
-      "1536390254386499584",
-      "633517767",
-      "1935827702407479298",
-      "364008296",
-      "1221504271444856832",
-      "2067297590870167553",
-      "1595613248224624641",
-      "1818174336219377664",
-      "1748474058423865344",
-      "1663028876769984513",
-      "1911547979984482304",
-      "1545066758817603588"
+      {
+        "bio": "WVHS 2028 | Basketball/Football | 6\u20197 F | TE/DE | 3.5 gpa | kylerpayne2@icloud.com | Illinois Wolves UAA",
+        "followers": 476,
+        "id": "1843049065141145600",
+        "location": "",
+        "name": "Kyler payne",
+        "username": "Kylerpayne32"
+      },
+      {
+        "bio": "6\u2019 5\u201d 232 lbs. | C/O 2029 | TE / Edge | Poland Seminary H.S. | 4.0 GPA Honors | Lemming Report | 3 Div 1 Offers I (330) 717-9960 email: djpurins@gmail.com",
+        "followers": 380,
+        "id": "1748449800264024064",
+        "location": "",
+        "name": "Maddox Purins",
+        "username": "MaddoxP2029"
+      },
+      {
+        "bio": "|6\u20198 235lbs c/o 2028 \ud83c\udfc0PF/C \ud83c\udfc8WR/DE | Northschuylkill hs Ashland PA | \ud83c\udfc8HC @jTomtishen41 \ud83d\udcf22722242022 https://t.co/4LqvsEEwo0",
+        "followers": 283,
+        "id": "1775747184866017280",
+        "location": "",
+        "name": "Xavier mcnally",
+        "username": "xmcnally0"
+      },
+      {
+        "bio": "TE x @HawkeyeFootball 563-920-1983",
+        "followers": 570,
+        "id": "1909990967639511040",
+        "location": "Greeley IA",
+        "name": "Paul Beswick",
+        "username": "Pauly_Beswick"
+      },
+      {
+        "bio": "QB.Class2028. \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f6\u20192 180 GPA:3.6 De La Salle High School. South Oakland As Baseball \ud83c\udfc8\u26be\ufe0fgraysonthurston@yahoo.com",
+        "followers": 1805,
+        "id": "1443378364933357568",
+        "location": "Shelby, MI",
+        "name": "Grayson Thurston",
+        "username": "GrayThurston1"
+      },
+      {
+        "bio": "6\u20196\u201d | 225 lbs | TE / WR / OLB | Class of 2028 | Laurel High School, New Castle, PA | 3.9 GPA | 2 D1 offers ethanhamilla@gmail.com",
+        "followers": 164,
+        "id": "1931430324845580288",
+        "location": "",
+        "name": "Ethan Hamilla",
+        "username": "ethanhamilla"
+      },
+      {
+        "bio": "C/O 2028 | St Charles North | 6\u20196 230 | TE | 6\u20198 Wingspan | 3.2 GPA/4 | 32 inch vert | 10 inch hands |#630-418-9152 | NCAA#2604877663 |paytonurry44@gmail.com |",
+        "followers": 477,
+        "id": "1770961012612567041",
+        "location": "St.Charles, IL",
+        "name": "Payton Urry",
+        "username": "PaytonUrry8"
+      },
+      {
+        "bio": "Pendleton Heights c/o \u201828 | TE/Edge | 6\u20193.5\u201d 225lbs | 3.89 GPA| NCAA#2606966416 | 3 D1 Offers | recruitment: @naplegend @RandyMFisher",
+        "followers": 286,
+        "id": "2083294793484902400",
+        "location": "Pendleton, IN",
+        "name": "Sam Behrendt",
+        "username": "Sambehrendt87"
+      },
+      {
+        "bio": "\u201cGreatness is not given, it\u2019s created\u2026 decision by decision\u201d. Athletes in Control (AiC) | CEO/GM Faith+Family+Football",
+        "followers": 245,
+        "id": "1536390254386499584",
+        "location": "Irvine, CA",
+        "name": "Rudy Caamano",
+        "username": "RudyCaamano"
+      },
+      {
+        "bio": "Lover of all sports from The University of Alabama... \u271d\ufe0f \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc66 \ud83c\uddfa\ud83c\uddf8 \ud83d\udc18\ud83c\udd70\ufe0f",
+        "followers": 16130,
+        "id": "633517767",
+        "location": "Sweet Home Alabama ",
+        "name": "Roll Tide #18\u2122 \ud83d\udc18",
+        "username": "jerrysandersRTR"
+      },
+      {
+        "bio": "Krum,Tx-Class of 2028-6\u20198 Dual Sport Athlete-Shooting Guard-Wide Receiver/TE-4.5 40yd-4.0 GPA- 9402082745- Business inquiries: @FAMO_Sports",
+        "followers": 637,
+        "id": "1935827702407479298",
+        "location": "Krum, TX",
+        "name": "Aj Criss",
+        "username": "aj_criss10"
+      },
+      {
+        "bio": "Assistant WR Coach @msu_football",
+        "followers": 2977,
+        "id": "364008296",
+        "location": "",
+        "name": "Coach Dom Spalding",
+        "username": "Dom_Spalding"
+      },
+      {
+        "bio": "Assistant QB Coach @ Michigan State University | @MSU_football | UNI Alum",
+        "followers": 2863,
+        "id": "1221504271444856832",
+        "location": "East Lansing, MI",
+        "name": "Morgan Bequeaith",
+        "username": "CoachMBequeaith"
+      },
+      {
+        "bio": "\u2022 NIL Division of @exclusive_sg \u2022 Founded by @esg_baker \u2022 Managing the careers of more than 100+ NIL Athletes \u2022 Please DM for all inquiries",
+        "followers": 199,
+        "id": "2067297590870167553",
+        "location": "Indianapolis, IN",
+        "name": "Exclusive Sports Group Football - NIL",
+        "username": "Exclusive_NIL"
+      },
+      {
+        "bio": "6\u20194 215lbs \u2022 28\u2019 \u2022 Martin Highschool \u2022 Arlington TX \u2022 TE/WR \u2022 4.6 40\u2022tyingram32@icloud.com",
+        "followers": 376,
+        "id": "1595613248224624641",
+        "location": "",
+        "name": "Ty Ingram 2028",
+        "username": "Ty_Ingram17"
+      },
+      {
+        "bio": "Benet Academy \u201927 | LB #56 | 2x CCL all conf | 6\u20191 230 lbs | 6\u20195 wing | 4.0 GPA | 34 ACT | deanmeah3@gmail.com| 6309748410 | NCAAID: 2503534454 |HC: James White",
+        "followers": 241,
+        "id": "1818174336219377664",
+        "location": "Lisle, IL",
+        "name": "Dean Meah",
+        "username": "Dean_Meah13"
+      },
+      {
+        "bio": "3\u2b50\ufe0f South Fayette HS \u201828 \u26be\ufe0f\ud83c\udfc8|#5 TE/DE|6\u20194 235|3.4GPA. |4.7 40 yard dash|NCAA ID# 2605915418",
+        "followers": 668,
+        "id": "1748474058423865344",
+        "location": "Pittsburgh, PA",
+        "name": "Jacob Bostian 3\u2b50\ufe0f",
+        "username": "JacobB79040"
+      },
+      {
+        "bio": "RB \u2022 @MSU_Football  Norwalk, CT\u2022 203 Business inquiries: JLSports- TJ Linta (203)-859-0555",
+        "followers": 1824,
+        "id": "1663028876769984513",
+        "location": "Norwalk, CT",
+        "name": "Cam Edwards",
+        "username": "Camedwards0"
+      },
+      {
+        "bio": "Valley View High School | 6\u20196 |205 | WR/TE | DB | 2028 | gpa 3.0 | 4.56-40 |phone: (937)-716-5642 | Coach- @browns_go @b_millz22 | NCAA ID 2505595523",
+        "followers": 212,
+        "id": "1911547979984482304",
+        "location": "",
+        "name": "Garrett Brewer",
+        "username": "garrettbrew8"
+      },
+      {
+        "bio": "DL \ud83c\udfc8| Moeller HS c/o 2028 | 3.6 GPA | 6\u20195\u201d 260lbs 81\u201dws| Phone: 513-515-5198 Hudl - https://t.co/mGZg1ZzZu0",
+        "followers": 1025,
+        "id": "1545066758817603588",
+        "location": "",
+        "name": "Julian Dwyer",
+        "username": "jjdwyer_91"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "ja_adams06": {
     "following_count": 4454,
     "id": "1265149627",
     "snapshot": [
-      "1293290351516692488",
-      "1964705520671191040",
-      "1744078928304627712",
-      "1486528077089882119",
-      "1773687900430798848",
-      "1765523385616875522",
-      "1419350814037094402",
-      "357624148",
-      "1676708923410194432",
-      "1832824706489032704",
-      "1725751429371928576",
-      "1623161796893736968",
-      "1806793668285861889",
-      "1960161220570345472",
-      "1811901287232897025",
-      "1723954315675537408",
-      "1813697093346979840",
-      "1813617666026041344",
-      "1794382620370874368",
-      "1857787823752974337"
+      {
+        "bio": "Class of 2027 | \u2730\u2730\u2730 Linebacker | Prince Avenue Christian School | @Herdfb Commit  | Joshua 1:9 | @CSETalent",
+        "followers": 925,
+        "id": "1293290351516692488",
+        "location": "Athens, GA",
+        "name": "Colin Durning",
+        "username": "CDurning6"
+      },
+      {
+        "bio": "Class of 2028 | 4.0 GPA\ud83d\udcda | ATH | 6\u2019 185 LBs |11.2 100m | 4.62 40yd | Indian Land HS, SC | \ud83d\udcf2206-939-3061 | Focused on the Process.",
+        "followers": 126,
+        "id": "1964705520671191040",
+        "location": "Fort Mill, SC",
+        "name": "Maxwell Curry",
+        "username": "mcurry_017"
+      },
+      {
+        "bio": "Player Developer and College Football Analyst. DB Specialist + NIL Rep \u2b07\ufe0f  Creator of @Bipslist @Playerslabmgmt",
+        "followers": 7222,
+        "id": "1744078928304627712",
+        "location": "Film Room",
+        "name": "T-Cal",
+        "username": "TCalBIP"
+      },
+      {
+        "bio": "\u201827 ATH| 6'2| 75\u201d WS |190Ibs |Captain|3.7 GPA |# 773-372-2036|https://t.co/l0H9o5Gn0o | 2x CCL All Conference |St. Ignatius Chicago, IL| 7 D1 offers",
+        "followers": 484,
+        "id": "1486528077089882119",
+        "location": "",
+        "name": "Connor Wanzung",
+        "username": "Connor_Wanzung"
+      },
+      {
+        "bio": "\u201828|Football\ud83c\udfc8 ATH|Student Athlete | 6\u20190 182lbs. (CELL) 912-464-5436.   https://t.co/E4eFyQuSjZ",
+        "followers": 324,
+        "id": "1773687900430798848",
+        "location": "Savannah, GA",
+        "name": "Shawn Williams Jr",
+        "username": "_ShawnWilliams8"
+      },
+      {
+        "bio": "Jonathan Alder HS | c/o 2028 | 6'2.5\u201d-200 l 4.13 GPA | ATH l 7 D1 Offers l @DJRSwework for recruiting and NIL purposes l",
+        "followers": 404,
+        "id": "1765523385616875522",
+        "location": "",
+        "name": "Trey Bentley",
+        "username": "btrey3_"
+      },
+      {
+        "bio": "DB @GeorgiaStateFB | NIL: @nilsonsports",
+        "followers": 610,
+        "id": "1419350814037094402",
+        "location": "Durham, NC",
+        "name": "Tre Mittman",
+        "username": "TreMittman"
+      },
+      {
+        "bio": "https://t.co/1QqjgiobNC National Analyst     https://t.co/yThdsV2xl5 ...it's pork roll ... My hobby here https://t.co/btn3X9kDcU",
+        "followers": 69352,
+        "id": "357624148",
+        "location": "New Jersey, USA",
+        "name": "BrianDohn247",
+        "username": "BrianDohn247"
+      },
+      {
+        "bio": "C/O 2028 Archer High school (#1)Dual sport athlete FS,SS,5\u201911 185lbs 6\u20192 wingspan ; 3.0 gpa/ Cell:678-618-7482 /https://t.co/ykJkgSCZDD",
+        "followers": 548,
+        "id": "1676708923410194432",
+        "location": "Georgia, USA",
+        "name": "Joshua Booker 3\u2b50\ufe0f Safety",
+        "username": "Josh_Booker2028"
+      },
+      {
+        "bio": "Asa Burch|class of 2028|6\u20195|220|edge rusher| NCAA ID 2504584778| email: asaburch1222@gmail.com|",
+        "followers": 1179,
+        "id": "1832824706489032704",
+        "location": "Warren, OH",
+        "name": "Asa burch",
+        "username": "asa_burch22"
+      },
+      {
+        "bio": "The #1 Source for Alabama Football News on X \ud83d\udc18",
+        "followers": 12737,
+        "id": "1725751429371928576",
+        "location": "",
+        "name": "Recruits Bama",
+        "username": "RecruitsBama"
+      },
+      {
+        "bio": "6\u20191 | 170 | Football (DB/ATH) |Track | c/o 2029 | 3.89 GPA | Saline High School (MI) | 3 D1 Offers | \ud83d\udcde 734-251-0231 | Head Coach @CoachShort_",
+        "followers": 280,
+        "id": "1623161796893736968",
+        "location": "Saline, MI",
+        "name": "Blair Jones 2029",
+        "username": "blair_h_jones"
+      },
+      {
+        "bio": "Orchard Lake St. Mary\u2019s | C/O 2028 | 4.17 gpa | 6\u20191 195 lbs | Football S, RB, ATH | 248-917-6599 | djtaylor1127@gmail.com | 2 D1 offer",
+        "followers": 179,
+        "id": "1806793668285861889",
+        "location": "",
+        "name": "DJ Taylor",
+        "username": "djtaylor4_"
+      },
+      {
+        "bio": "Class of 2028 | 6\u20192\u201d 185 lbs | 82in Wingspan| S/OLB\ud83c\udfc8 | LS\ud83c\udfc8 | PF \ud83c\udfc0 | 300H\ud83d\udc5f | Indianapolis, IN |North Central HS (6A) | Head Coach: @coachcoffer | 3.2 GPA |",
+        "followers": 298,
+        "id": "1960161220570345472",
+        "location": "Indianapolis, IN",
+        "name": "Braylon Stallings",
+        "username": "BraylonStall_19"
+      },
+      {
+        "bio": "class of 27 ATH safety/qb 6\u20192 180 GPA:3.2 dual sport athlete 1x state qualifying mae c Jemison highschool Huntsville al #2569445874 @TcalBip coach cal",
+        "followers": 710,
+        "id": "1811901287232897025",
+        "location": "Huntsville, AL",
+        "name": "3\u2b50\ufe0f Xavier teague",
+        "username": "xavierteague27"
+      },
+      {
+        "bio": "c/o 2028 | 6\u20192 | 185lbs | DB @ McEachern High School | student athlete | 770-316-0480 | Atlanta, Georgia | coleashtonpollock1@gmail.com.",
+        "followers": 726,
+        "id": "1723954315675537408",
+        "location": "Atlanta, GA",
+        "name": "Cole Pollock",
+        "username": "colepollock_1"
+      },
+      {
+        "bio": "TRUE class of \u201828 |190 lbs | 6\u20192 | 815-999-7322 | @celticsfootball | Head Coach: @CoachNissen5",
+        "followers": 180,
+        "id": "1813697093346979840",
+        "location": "Chicago, IL",
+        "name": "Isaac Patton",
+        "username": "Isaacpatton103"
+      },
+      {
+        "bio": "#1 SAF in OH \u2b50\ufe0f| 2029 | @PCTIGERFOOTBALL | 6\u20191 183 |3.2GPA | 4.6 40 | T&F | CONTACT : Mukanjuemasango5@gmail.com | NCAA ID : 2606962418 | \ud83d\udcf2 (614)-342-1757",
+        "followers": 144,
+        "id": "1813617666026041344",
+        "location": "Pickerington, OH",
+        "name": "MUKANJUE (MK) KOGGEMASANGO",
+        "username": "MukanjueMasango"
+      },
+      {
+        "bio": "5 \u2b50LS | Class of 2027 | Age 17 (2008)|4.9 GPA  6 ft | 197 lbs | 40yd: 4.6 | Bench: 246 x3 |Christ school | Christian \u271d\ufe0f | Nickel/LS",
+        "followers": 283,
+        "id": "1794382620370874368",
+        "location": "London, England",
+        "name": "5 \u2b50 Ethan Christie",
+        "username": "EthanChris25012"
+      },
+      {
+        "bio": "C/O 2029 | #2/FS/PR/KR \ud83c\udfc8 | SG \ud83c\udfc0 | Brighton HS (MI) | 3.84 GPA | 6\u20192\u201d/180lbs | \ud83d\udcf2 248-468-5587 | IG: lmoore2029 | Moore.logan0522@gmail.com",
+        "followers": 164,
+        "id": "1857787823752974337",
+        "location": "Brighton, MI",
+        "name": "Logan Moore",
+        "username": "LoganM2029"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "joes_rossi": {
     "following_count": 1800,
     "id": "595164057",
     "snapshot": [
-      "1843049065141145600",
-      "2014423660342210560",
-      "1743181430073573376",
-      "2102895921671393280",
-      "2060102869701775361",
-      "1393277748475416577",
-      "1986562414285058048",
-      "1744365618684403712",
-      "1962497785674215424",
-      "489965345",
-      "1916285533694959616",
-      "1667601751",
-      "1657395756515336193",
-      "1498405931213893639",
-      "1678810590695784455",
-      "1560259733730230273",
-      "1595560561592377344",
-      "1365006203043123200",
-      "764535401080127490",
-      "1747825012529053696"
+      {
+        "bio": "WVHS 2028 | Basketball/Football | 6\u20197 F | TE/DE | 3.5 gpa | kylerpayne2@icloud.com | Illinois Wolves UAA",
+        "followers": 476,
+        "id": "1843049065141145600",
+        "location": "",
+        "name": "Kyler payne",
+        "username": "Kylerpayne32"
+      },
+      {
+        "bio": "2x SWSC All Conference | Safety | C/o 2028 | 2 D1 offers | 3.97 GPA | 180lbs | 4.5 40 | 6\u20191 | 7.08m(23.2.75ft) Long jump | zencambric@gmail.com | 708-515-3247",
+        "followers": 236,
+        "id": "2014423660342210560",
+        "location": "Homewood, IL",
+        "name": "Zen Cambric",
+        "username": "Zencambric"
+      },
+      {
+        "bio": "6'5 245lbs  Class 2028 3.66 GPA QB/DE/TE \ud83c\udfc8  RHP \u26be  567-241-1277 treyremy4610@gmail.com Agent: @AgentMattR https://t.co/fet6rmD4AB",
+        "followers": 567,
+        "id": "1743181430073573376",
+        "location": "Mansfield, OH",
+        "name": "Trey Remy",
+        "username": "TreyRemy"
+      },
+      {
+        "bio": "My new account (old one got weirdly hacked outta existence unfortunately), Will return to normal posting in Spring 2027",
+        "followers": 856,
+        "id": "2102895921671393280",
+        "location": "Ohio",
+        "name": "RationalBuckeye",
+        "username": "rbuckeyeosufan"
+      },
+      {
+        "bio": "Class of 2029 ||DT||270lbs || 6\u20184 ||WS 7\u20181 || 10.2 ||@NFLAcademy|| NCAA ID#2608132340||email obinnaesiogu2@gmail.com||IG obinna.bln",
+        "followers": 255,
+        "id": "2060102869701775361",
+        "location": "Loughborough,UK",
+        "name": "Obinna Emmanuel Esiogu \ud83c\uddf3\ud83c\uddecDT'29",
+        "username": "Obinna_94"
+      },
+      {
+        "bio": "@msu_football creative",
+        "followers": 1040,
+        "id": "1393277748475416577",
+        "location": "",
+        "name": "allen bernard",
+        "username": "allengbernard"
+      },
+      {
+        "bio": "College Football Insights - a sharper look at Saturdays in the fall. Welcome to The Fourth Quarter.",
+        "followers": 39382,
+        "id": "1986562414285058048",
+        "location": "",
+        "name": "The Fourth Quarter",
+        "username": "4thQuarterCFB00"
+      },
+      {
+        "bio": "2028. 6'4-251lbs 3\u2b50\ufe0f DE Prairie Ridge HS (IL) Academic All State (2X). Hmosolino2028@gmail.com. NCAA ID: 2601811296.",
+        "followers": 582,
+        "id": "1744365618684403712",
+        "location": "Crystal Lake, IL",
+        "name": "Hunter Mosolino",
+        "username": "Hmosolino2028"
+      },
+      {
+        "bio": "Content Creator | Athlete | Boston Sports Fan | Fitness, mindset & life. Keep showing up. No Days Off.",
+        "followers": 129,
+        "id": "1962497785674215424",
+        "location": "Boca Raton, FL",
+        "name": "Derek Pratt",
+        "username": "derektpratt_"
+      },
+      {
+        "bio": "The official twitter account of Mark Dantonio.  https://t.co/2IP3RCrsdq",
+        "followers": 132337,
+        "id": "489965345",
+        "location": "East Lansing MI",
+        "name": "Mark Dantonio",
+        "username": "DantonioMark"
+      },
+      {
+        "bio": "28\u2019 6\u20194 250 6\u201911 WS 3\u2b50\ufe0f Defensive End/DT Mount Carmel High school  224-470-9344 emcmoore2028@gmail.com 15 D1 offers Business inquiries: @VicEnwere1",
+        "followers": 503,
+        "id": "1916285533694959616",
+        "location": "Chicago, IL",
+        "name": "Emmanuel McMoore",
+        "username": "mannymcmoore"
+      },
+      {
+        "bio": "A God fearing Husband, Father and Head Football Coach at Roseville High School",
+        "followers": 3600,
+        "id": "1667601751",
+        "location": "Michigan, USA",
+        "name": "Vernard Snowden",
+        "username": "CoachSnowden"
+      },
+      {
+        "bio": "C/O 2028 \u2022 3-Sport Ath \u2022 Portage Central HS \u2022 Ht 6\u20194\u201d \u2022 Wt 220 \u2022 40yd 4.57 \u2022 17 D1 Offers \u2022 \ud83d\udcde269-400-1200 \u2022 Agent - Mike Storm: \ud83d\udcde315-651-2473 \u2022 @_AgentStorm",
+        "followers": 1227,
+        "id": "1657395756515336193",
+        "location": "Portage, MI",
+        "name": "Camden Noe 4\u2b50\ufe0f",
+        "username": "camdenjnoe"
+      },
+      {
+        "bio": "(Mylan\"GoBall\"Griggs) 6'2FT 180|  4 STAR\u2b50\ufe0f WR/DB |39 OFFERS  4.4 40 Verified BY UA /3132827095/ instagram: justgoatyy Email: mgriggs0211@icloud.com",
+        "followers": 1302,
+        "id": "1498405931213893639",
+        "location": "Detroit, MI",
+        "name": "Mylan \"GoBall\" Griggs",
+        "username": "MylanGriggs3"
+      },
+      {
+        "bio": "Noblesville HS |4 \u2b50\ufe0f | 2027 OT/C| 6\u20195 275| Captain| 1st Team All Conference HCC|Junior All State Team|#(614)-398-6369 | HC John Hebert (317) 372-8797",
+        "followers": 1405,
+        "id": "1678810590695784455",
+        "location": "Noblesville, IN",
+        "name": "Caleb Johnson 4 \u2b50\ufe0f",
+        "username": "CTJohnson27"
+      },
+      {
+        "bio": "Captain | Hun School of Princeton | LB/RB/DE | 6\u20193 225 | 21.5 mph catapult verified | 2027 | 609-225-2717 | 3.7 GPA | | | @PennFB",
+        "followers": 273,
+        "id": "1560259733730230273",
+        "location": "New Jersey, USA",
+        "name": "Zain Majeed",
+        "username": "zainmajeed21"
+      },
+      {
+        "bio": "Class of 2030 Hight 6\u20192 Weight 180 ATH @ Central Catholic  Wingspan 6\u20196",
+        "followers": 224,
+        "id": "1595560561592377344",
+        "location": "Toledo, OH",
+        "name": "TroyYharbrough",
+        "username": "Troyyharbough"
+      },
+      {
+        "bio": "Ashland University Football Alum | Head Football Coach @ Whitehall-Yearling HS | Be The Difference",
+        "followers": 435,
+        "id": "1365006203043123200",
+        "location": "Columbus, OH",
+        "name": "Coach Barker",
+        "username": "CoachBarkerr"
+      },
+      {
+        "bio": "Assistant Director of Football Operations - Michigan State University",
+        "followers": 764,
+        "id": "764535401080127490",
+        "location": "East Lansing, MI",
+        "name": "Sam Verne",
+        "username": "verne_sam"
+      },
+      {
+        "bio": "\u271d\ufe0f(DE/TE) 3\ud83c\udf1f | 6\u20196 260 | 85 inch wingspan | C/O 2027 | Rabun Gap (GA) | Coach: @coachdtwhite | +1 (864) 444-3498 |",
+        "followers": 855,
+        "id": "1747825012529053696",
+        "location": "Georgia, USA",
+        "name": "Marcellus Young Casario",
+        "username": "marcellus_yc"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "levarwoods": {
     "following_count": 1823,
     "id": "26148765",
     "snapshot": [
-      "826500938315739138",
-      "20022678",
-      "1760475133452451840",
-      "1834393130776317952",
-      "1741864770318602240",
-      "778532809",
-      "1644162314721959936",
-      "1671162294582267910",
-      "2093926034307534848",
-      "1682247590",
-      "1208263483059363840",
-      "489965345",
-      "388025020",
-      "1459608288824332296",
-      "1924607281733185537",
-      "1035655886386225152",
-      "1731393052718280704",
-      "1865202477760397312",
-      "1498851949218775040",
-      "1980414444292464640"
+      {
+        "bio": "Rush Ends Coach at Michigan State University | #GoGreen",
+        "followers": 6802,
+        "id": "826500938315739138",
+        "location": "",
+        "name": "Andrew Bindelglass \ud83c\uddee\ud83c\uddf1",
+        "username": "Coach_Bindel"
+      },
+      {
+        "bio": "Publisher @Spartans_Illo (covering MSU Athletics). PR for MI-CRA. 4 sons (16, 19, 22, 24). Married to their mom for 28+ yrs. #MSU class/1999. Romans 1:16 #COYS",
+        "followers": 28418,
+        "id": "20022678",
+        "location": "Mid-Michigan",
+        "name": "David Harns",
+        "username": "DavidHarns"
+      },
+      {
+        "bio": "West Lyon c/o 28 | 5\u201910 160 | \ud83c\udfc8 QB| WR| DB| ATH|\u26be\ufe0f RHP/IF | \ud83c\udfc0 PG |",
+        "followers": 231,
+        "id": "1760475133452451840",
+        "location": "Inwood, IA",
+        "name": "River Kramer",
+        "username": "River_Kramer"
+      },
+      {
+        "bio": "Iowa City High '28 | Freshman Starter | LB/RB/TE | 6'1 205 Lbs | 3.93 GPA | NCAA #2610209062 | 3x Team MVP-Defense | \ud83d\udcde 319-930-9015 |",
+        "followers": 281,
+        "id": "1834393130776317952",
+        "location": "Iowa City, IA",
+        "name": "Marshall Sheldon 2028",
+        "username": "MarshallSheld0n"
+      },
+      {
+        "bio": "| DB| NCAA# 2504580818 I 5\u201911 | 175 LBS I Class of 2027 I East Kentwood I 3.73 GPA | (616) 406-8293 | major.barnes.27@stu.Kentwoodps.org",
+        "followers": 357,
+        "id": "1741864770318602240",
+        "location": "Grand Rapids, MI",
+        "name": "Major Barnes",
+        "username": "major_barnes1"
+      },
+      {
+        "bio": "Home of Back-2\ufe0f\u20e3-Back BIG TEN CHAMPIONS\ud83c\udfc6\ud83c\udfc6 NCAA Tournament ELITE 8 in 2025 - NCAA Sweet 16 in 2023 & 2024",
+        "followers": 18311,
+        "id": "778532809",
+        "location": "East Lansing, MI",
+        "name": "Michigan State Women's Soccer",
+        "username": "MSU_wsoccer"
+      },
+      {
+        "bio": "Aisaiah Bollen #1 CB in NE || Lincoln Southeast High School || 6\u20192 180 || Phone number 402-212-2401 || 11 inch hand || size 14 shoe || 8 D1 \ud83c\udd7e\ufe0fs || JR SZN\u2199\ufe0f\u2199\ufe0f",
+        "followers": 742,
+        "id": "1644162314721959936",
+        "location": "Lincoln, NE",
+        "name": "Aisaiah \u201cZay\u201d Bollen 3\u2b50\ufe0fCB",
+        "username": "BollenAisaiah"
+      },
+      {
+        "bio": "C/O 2028 I Carmel Catholic HS (IL) I 6\u20195\u201d 230 lbs I 81\" Wingspan I Defensive End I Phone: 224-571-6568 | 10 Division 1 Offers",
+        "followers": 718,
+        "id": "1671162294582267910",
+        "location": "Lindenhurst, IL",
+        "name": "Kristian Chadick",
+        "username": "KristianChadick"
+      },
+      {
+        "bio": "6\u20194 280 | OL | C/O 2028| Dowling Catholic HS| Head Coach- @coachtwils| D.O.B 10/20/2009 | Right tackle |",
+        "followers": 427,
+        "id": "2093926034307534848",
+        "location": "West Des Moines, IA",
+        "name": "Finn Day",
+        "username": "FinnDay09"
+      },
+      {
+        "bio": "Husband & proud father of 3. Head Coach - Women's Soccer @ Michigan State University, the BACK-TO-BACK BIG TEN CHAMPIONS of 2022 & 2023!! #GoGreen",
+        "followers": 5094,
+        "id": "1682247590",
+        "location": "",
+        "name": "Jeff Hosler",
+        "username": "JKHosler"
+      },
+      {
+        "bio": "LAKEWOOD, WA",
+        "followers": 1818,
+        "id": "1208263483059363840",
+        "location": "",
+        "name": "B I G W O R M",
+        "username": "RobertsBen8"
+      },
+      {
+        "bio": "The official twitter account of Mark Dantonio.  https://t.co/2IP3RCrsdq",
+        "followers": 132337,
+        "id": "489965345",
+        "location": "East Lansing MI",
+        "name": "Mark Dantonio",
+        "username": "DantonioMark"
+      },
+      {
+        "bio": "HBC @chandler_wolves \u2014 @SOC_CHSWOLVES \u2014 For player inquiries please email: chandlerfbfamily@gmail.com",
+        "followers": 3206,
+        "id": "388025020",
+        "location": "",
+        "name": "Ty Wisdom",
+        "username": "Coach_Wiz3"
+      },
+      {
+        "bio": "C/O 2027 Central Lyon HS - NW Iowa - 6\u2019 179 lbs - K/P \ud83c\udfc8 - GPA 3.99 - National Honor Society - 4\u2b50\ufe0f Kicker (Kohls) - NCAA ID #2410423033 \ud83d\udcde712-578-2380",
+        "followers": 341,
+        "id": "1459608288824332296",
+        "location": "Rock Rapids, Iowa",
+        "name": "Logan Koob",
+        "username": "LoganKoob62"
+      },
+      {
+        "bio": "Clear lake HS| Class of 29|6\u20194\u201d219lbs|641-231-6332|#72EDGE/OT/TE|40yd 4.76|34.2\u201d Vertical| 30\u20196\u201d triple broad jump|follower of Jesus Christ\u271d\ufe0f | 3 sport athlete",
+        "followers": 79,
+        "id": "1924607281733185537",
+        "location": "Clear Lake, IA",
+        "name": "Austin Limbaugh",
+        "username": "Austin_Limbaugh"
+      },
+      {
+        "bio": "One-of-a-kind media focused on Nebraska High School Sports. A @hurrdatsports company.",
+        "followers": 21405,
+        "id": "1035655886386225152",
+        "location": "Nebraska, USA",
+        "name": "nebpreps",
+        "username": "THEnebpreps"
+      },
+      {
+        "bio": "Pine Creek High School C/O 2028 | 4.5 \u2b50\ufe0f LS | Varsity TE #44 | 6\u20192\u201d 225lbs | 4.51 GPA | \ud83d\udcde 719-246-9037 | All-League Honorable Mention | NCAA ID: 2504557423",
+        "followers": 267,
+        "id": "1731393052718280704",
+        "location": "Colorado Springs, CO",
+        "name": "Alex Kramer",
+        "username": "AlexKramer2009"
+      },
+      {
+        "bio": "2028 | Walsh Jesuit High school | 3.9 gpa | 5\u2b50\ufe0f| #3 in \ud83c\uddfa\ud83c\uddf8| #1 in Ohio| 5,10 162 pounds| email: oliver@louisandpartners.com phone: 234 901 7440",
+        "followers": 354,
+        "id": "1865202477760397312",
+        "location": "",
+        "name": "Oliver Nonno",
+        "username": "OliverNonno28"
+      },
+      {
+        "bio": "\u201828 @WHS_WarriorFB Cell #5317723854 Benningmicah@gmail.com Safety/Nickel 1 D1 offer Team captain",
+        "followers": 786,
+        "id": "1498851949218775040",
+        "location": "Omaha, NE",
+        "name": "Micah Benning",
+        "username": "MicahBenning1"
+      },
+      {
+        "bio": "6'5 | 235 | Khs 28 | multi sport | Kennedy HS | Cedar Rapids | D-line | 319 280 5924| zachstuefen511@gmail.com",
+        "followers": 144,
+        "id": "1980414444292464640",
+        "location": "Iowa, USA",
+        "name": "Zach stuefen",
+        "username": "StuefenZach"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "malikgill5": {
     "following_count": 6467,
     "id": "867514285152509953",
     "snapshot": [
-      "1856341961449373696",
-      "1617608598011449359",
-      "1865500662622048257",
-      "1761213921024004097",
-      "1459387954430889993",
-      "1872867360362684416",
-      "854768538",
-      "1256822840407601153",
-      "1595560561592377344",
-      "2070695742054801408",
-      "1371544619637477382",
-      "1808163505331130368",
-      "2016584907577827328",
-      "1991275216845303810",
-      "1485276018281693187",
-      "1679877724087697408",
-      "1754838432319250432",
-      "1971256499847524353",
-      "1755078348047290368",
-      "1790185742922121216"
+      {
+        "bio": "#18 Football/Baseball | Hill-Murray High School | 6'3 220lbs | 79\u201d wingspan | 3.8 GPA",
+        "followers": 577,
+        "id": "1856341961449373696",
+        "location": "Cottage Grove, MN",
+        "name": "Brady Reeves Class of 2028 | Tight End | D-End",
+        "username": "Brady_Reeves18"
+      },
+      {
+        "bio": "HT: 6\u20191\u201d | WS: 6\u20197\u201d | 186 lbs | CB | C/O 2028 | Lift for Life Academy | Head Coach: @tony_woolfolk | NCAA ID: 2603855413 | Cell: (314) 598 - 5353",
+        "followers": 695,
+        "id": "1617608598011449359",
+        "location": "St Louis, MO",
+        "name": "Tyrell Johnson Jr.",
+        "username": "TyrellJohnsonJr"
+      },
+      {
+        "bio": "Lawrence Diggs III Bishop McNamara High School Class of 2028 6\u20193 185 DB Instagram: boogie7kk Cell: 240 305 1961 Email: lawrence.diggs@student.bmhs.org 3\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
+        "followers": 548,
+        "id": "1865500662622048257",
+        "location": "Clinton, MD",
+        "name": "Lawrence Diggs \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
+        "username": "lawrence_diggs4"
+      },
+      {
+        "bio": "\ud83c\udf93\u201927 || Football || 3.7 GPA || Olympus HS || Holladay, UT || OLB, TE || @oregonfootball \ud83e\udd86 Commit || 6\u20194 || 215 lbs ||",
+        "followers": 4376,
+        "id": "1761213921024004097",
+        "location": "Salt Lake City, UT",
+        "name": "Sam Ngata",
+        "username": "Ngata_Sam"
+      },
+      {
+        "bio": "Rainier Beach HS|2027|6\u20196 240|TE/EDGE\ud83c\udfc8|3.3 GPA|wesarmstrong206@gmail.com|206-503-4891|Film: https://t.co/890vVhy2Uh| HC:@Coach_MackJr",
+        "followers": 573,
+        "id": "1459387954430889993",
+        "location": "",
+        "name": "3\u2b50\ufe0fTE Wesley Armstrong",
+        "username": "Wes_Armstrong24"
+      },
+      {
+        "bio": "C/O 29| 6'2 178lbs|DB/ATH|2 D1 \ud83c\udd7e\ufe0f|West Haven HighSchool\ud83c\udfc8|3.3 GPA| nraines.pop@gmail.com| NCAA ID# 2505588928 |Head Coach: \ud83d\udcf2Tom Unger 2032464864",
+        "followers": 4220,
+        "id": "1872867360362684416",
+        "location": "West Haven, CT",
+        "name": "Nathaniel Raines Jr",
+        "username": "N_Raines6"
+      },
+      {
+        "bio": "God first. Ohio State Alumni. All-American. Captain. Director of Player Devlopment for Ohio State football Instagram- Barnett004",
+        "followers": 6800,
+        "id": "854768538",
+        "location": "Columbus, OH",
+        "name": "CJ Barnett",
+        "username": "Barnett_OSU"
+      },
+      {
+        "bio": "@GWUfootball.     business inquiries: @bdnluu",
+        "followers": 849,
+        "id": "1256822840407601153",
+        "location": "Durham, NC",
+        "name": "Anthony Mebane jr.",
+        "username": "anthony_mebane"
+      },
+      {
+        "bio": "Class of 2030 Hight 6\u20192 Weight 180 ATH @ Central Catholic  Wingspan 6\u20196",
+        "followers": 224,
+        "id": "1595560561592377344",
+        "location": "Toledo, OH",
+        "name": "TroyYharbrough",
+        "username": "Troyyharbough"
+      },
+      {
+        "bio": "2031 OL/DL | DeWitt Football | 6'4\" 245 lbs | 4.0 GPA | Honor Society.",
+        "followers": 177,
+        "id": "2070695742054801408",
+        "location": "DeWitt, MI",
+        "name": "Gavin Wethy",
+        "username": "GavinWethy"
+      },
+      {
+        "bio": "Bishop McDevitt 28\u2019 | Football & Basketball | 6\u20196\u201d 215lbs | Tight End & Receiver / Forward | 3.8 GPA | #814-603-4771 | 3 D1 \ud83c\udd7e\ufe0f",
+        "followers": 239,
+        "id": "1371544619637477382",
+        "location": "DuBois, PA",
+        "name": "Thacher Hanzely",
+        "username": "ThacherHanzely"
+      },
+      {
+        "bio": "Aiden Garrett, Class of 2029 | Slot WR At Martin Luther King Jr. Senior High child of God aidengar81510@gmail.com",
+        "followers": 58,
+        "id": "1808163505331130368",
+        "location": "Southfield, MI",
+        "name": "Aiden Garrett",
+        "username": "Aiden_Garrett14"
+      },
+      {
+        "bio": "||class of 2029 LB/RB||3.6 gpa||6\u20191, 200lbs||Logan elm braves, Circleville Ohio||#8|| kyler.gummoe@icloud.com phone#740-542-1023",
+        "followers": 13,
+        "id": "2016584907577827328",
+        "location": "",
+        "name": "Kyler Gummoe",
+        "username": "kylergummoe"
+      },
+      {
+        "bio": "Columbus East High C/O '28 | WR, 6\u20191 170 | 3.0 GPA | szn stats: 46 Rec/ 775 Yds/ 16.8 YPC | Contacts: jacksonmill2009@gmail.com | 930-220-8434 @CoachTCampbell",
+        "followers": 5,
+        "id": "1991275216845303810",
+        "location": "",
+        "name": "Jackson Miller",
+        "username": "JacksonMilij"
+      },
+      {
+        "bio": "Oak Glen Bears 2027 \ud83c\udfc8. \ud83c\udfc0. \u26bd\ufe0f. \u26be\ufe0f. 6\u20195 190Lbs. WR, CB, K. TE 4.1 GPA 1st Team All-OVAC \u26bd\ufe0f. Striker/Mid- Fielder. \ud83c\udfc8MaxPreps player of the year K Jeremiah 29:11",
+        "followers": 215,
+        "id": "1485276018281693187",
+        "location": "New Cumberland, WV ",
+        "name": "Chasehartung_3",
+        "username": "Chasehartung43"
+      },
+      {
+        "bio": "class of 2028 || 5\u201910|160| CB/FREE SAF ||3.2 GPA|| WITHROW UNIVERSITY HIGH School(OH) #AGTG || HC:@CoachBerry3211 || 513-356-1807",
+        "followers": 194,
+        "id": "1679877724087697408",
+        "location": "Cincinnati, OH",
+        "name": "DMaurie Riley",
+        "username": "__maurieriley6"
+      },
+      {
+        "bio": "FAIRFIELD HIGH SCHOOL| QB,S| 5\u20199 160lbs| C/O 2030| jacksondavenport123@gmail.com|4.0gpa",
+        "followers": 6,
+        "id": "1754838432319250432",
+        "location": "",
+        "name": "Jackson Davenport",
+        "username": "Jackson32573156"
+      },
+      {
+        "bio": "28\u2019 | 5\u201911 170lbs | cornerback | Waubonsie Valley High School (8A) (IL) 2 sport athlete| 40 4.55| cell phone: 219-407-4136 | email: 4xghosty@gmail.com",
+        "followers": 41,
+        "id": "1971256499847524353",
+        "location": "",
+        "name": "AARON \u201cSLIM\u201d MILLER JR",
+        "username": "AaronJrCB"
+      },
+      {
+        "bio": "NHS CO'29|| Athlete CB/Wr || 6'3 175 Ibs || 219-201-9397|| josiah_bass@yahoo.com|| HC John Hebert 317-372-8797|| https://t.co/RnkWbbcP4l",
+        "followers": 78,
+        "id": "1755078348047290368",
+        "location": "Noblesville, IN",
+        "name": "Josiah Bass",
+        "username": "bass_josiah"
+      },
+      {
+        "bio": "#1 DB in New England co28 Suffield Academy (CT)| 6\u20192 180| 81 inch wingspan| 405 squat| | cell #5714719993 | 6 Division 1 offers \ud83c\udd7e\ufe0f|",
+        "followers": 393,
+        "id": "1790185742922121216",
+        "location": "",
+        "name": "Ryan sims",
+        "username": "Simsryans"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "motownkurtis": {
     "following_count": 1899,
     "id": "199446521",
     "snapshot": [
-      "1188645608804016128",
-      "1326184255110705157",
-      "1022085001310023681",
-      "2089481706562785280",
-      "36468073",
-      "1843049065141145600",
-      "1744078928304627712",
-      "1811901287232897025",
-      "1617608598011449359",
-      "1162770389321302016",
-      "1305610945683533824",
-      "1405948050930122754",
-      "2093926034307534848",
-      "1794930162707922944",
-      "1169770672207355904",
-      "1549443235680059393",
-      "1288928458781990917",
-      "1803487209787424769",
-      "1583617860974399489",
-      "1376011189499662343"
+      {
+        "bio": "ALL AMERICAN DB #LLCY99\u2764\ufe0f\u200d\ud83e\ude79 #LLT",
+        "followers": 2561,
+        "id": "1188645608804016128",
+        "location": "East Orange, NJ",
+        "name": "\ud835\udc00\ud835\udc2f\ud835\udc1e\ud835\udc2b\ud835\udc32 \ud835\udc0f\ud835\udc28\ud835\udc30\ud835\udc1e\ud835\udc25\ud835\udc25",
+        "username": "Averypow_29"
+      },
+      {
+        "bio": "Stats-based NIL valuations for college football.   Production & Talent \u2192 Value & Role. Math to show estimated value  BUSINESS CONTACT: nilbythenumbers@gmail.com",
+        "followers": 65139,
+        "id": "1326184255110705157",
+        "location": "United States",
+        "name": "NIL By The Numbers",
+        "username": "NILByTheNumbers"
+      },
+      {
+        "bio": "Ballplayer @ Central Michigan / Chicago, IL",
+        "followers": 4398,
+        "id": "1022085001310023681",
+        "location": "",
+        "name": "JT",
+        "username": "___JT25"
+      },
+      {
+        "bio": "AGENT - BRICK ATHLETE ENTERPRISES",
+        "followers": 313,
+        "id": "2089481706562785280",
+        "location": "Oakland, CA",
+        "name": "Bobby Luu",
+        "username": "bdnluu"
+      },
+      {
+        "bio": "NFL & NIL Agent @lvrgfootball",
+        "followers": 1360,
+        "id": "36468073",
+        "location": "Las Vegas, NV",
+        "name": "Darian Yahyavi",
+        "username": "darian_leverage"
+      },
+      {
+        "bio": "WVHS 2028 | Basketball/Football | 6\u20197 F | TE/DE | 3.5 gpa | kylerpayne2@icloud.com | Illinois Wolves UAA",
+        "followers": 476,
+        "id": "1843049065141145600",
+        "location": "",
+        "name": "Kyler payne",
+        "username": "Kylerpayne32"
+      },
+      {
+        "bio": "Player Developer and College Football Analyst. DB Specialist + NIL Rep \u2b07\ufe0f  Creator of @Bipslist @Playerslabmgmt",
+        "followers": 7222,
+        "id": "1744078928304627712",
+        "location": "Film Room",
+        "name": "T-Cal",
+        "username": "TCalBIP"
+      },
+      {
+        "bio": "class of 27 ATH safety/qb 6\u20192 180 GPA:3.2 dual sport athlete 1x state qualifying mae c Jemison highschool Huntsville al #2569445874 @TcalBip coach cal",
+        "followers": 710,
+        "id": "1811901287232897025",
+        "location": "Huntsville, AL",
+        "name": "3\u2b50\ufe0f Xavier teague",
+        "username": "xavierteague27"
+      },
+      {
+        "bio": "HT: 6\u20191\u201d | WS: 6\u20197\u201d | 186 lbs | CB | C/O 2028 | Lift for Life Academy | Head Coach: @tony_woolfolk | NCAA ID: 2603855413 | Cell: (314) 598 - 5353",
+        "followers": 695,
+        "id": "1617608598011449359",
+        "location": "St Louis, MO",
+        "name": "Tyrell Johnson Jr.",
+        "username": "TyrellJohnsonJr"
+      },
+      {
+        "bio": "Gibraltar Carlson \u201823 | DE/TE |6\u20194 250 lbs | 4 sport ATH | GPA 3.8 | (734-353-8585) @bigbentodd@gmail.com",
+        "followers": 452,
+        "id": "1162770389321302016",
+        "location": "Gibraltar, MI",
+        "name": "Benjamin Todd Przytula",
+        "username": "PrzytulaBen"
+      },
+      {
+        "bio": "LB | San Jose State",
+        "followers": 255,
+        "id": "1305610945683533824",
+        "location": "",
+        "name": "dylan lee",
+        "username": "_LeeDylan"
+      },
+      {
+        "bio": "\ud83c\uddec\ud83c\udded\ud83c\uddf8\ud83c\uddf16\u20197 Edge C/O 2027 Business inquiries:Teamjbc@6pointsgroup.com",
+        "followers": 896,
+        "id": "1405948050930122754",
+        "location": "New Jersey, USA",
+        "name": "Joshua Benka-Coker",
+        "username": "jbenkacoker1"
+      },
+      {
+        "bio": "6\u20194 280 | OL | C/O 2028| Dowling Catholic HS| Head Coach- @coachtwils| D.O.B 10/20/2009 | Right tackle |",
+        "followers": 427,
+        "id": "2093926034307534848",
+        "location": "West Des Moines, IA",
+        "name": "Finn Day",
+        "username": "FinnDay09"
+      },
+      {
+        "bio": "| East Lansing High School | Michigan | CO 2027 | 5\u201911 190 | ATH | 3.88 GPA |",
+        "followers": 203,
+        "id": "1794930162707922944",
+        "location": "East Lansing, MI",
+        "name": "Baylor Schanski",
+        "username": "BaylorSchanski"
+      },
+      {
+        "bio": "DB for @msu_football",
+        "followers": 405,
+        "id": "1169770672207355904",
+        "location": "East Lansing, MI",
+        "name": "Caleb Gash",
+        "username": "gash_caleb"
+      },
+      {
+        "bio": "2028 | LHP | FB 88 | S/ATH | 6'1 | 190lbs | 78 inch wingspan | Episcopal High School | 3.87 GPA | NCAA ID# - 2511771663 | HC - @CoachMoynahan",
+        "followers": 905,
+        "id": "1549443235680059393",
+        "location": "",
+        "name": "Reed Fowler",
+        "username": "ReedFowler_"
+      },
+      {
+        "bio": "Business inquires : @Chris14081751",
+        "followers": 1412,
+        "id": "1288928458781990917",
+        "location": "",
+        "name": "Chris \u201cThe Reaper\u201d Durr Jr \ud83e\udd77\ud83c\udffd",
+        "username": "ChrisdurrJR1"
+      },
+      {
+        "bio": "Cass Tech Football \ud83d\udc9a\ud83e\udd0d |c/o 2028 |OLB|5\u201911| 4.0 GPA| Contact at: 313-978-5260",
+        "followers": 143,
+        "id": "1803487209787424769",
+        "location": "",
+        "name": "Isaih Leggett Jr",
+        "username": "IsaihLegge45112"
+      },
+      {
+        "bio": "3 \u2b50\ufe0f c/o 2028 WR | UA All American | Navy All American | St. John\u2019s Prep | Coach: Brian St. Pierre | GPA 4.3 | 10 D1 offers |",
+        "followers": 1500,
+        "id": "1583617860974399489",
+        "location": "",
+        "name": "Riley Selvais 3\u2b50\ufe0f 28\u2019 WR",
+        "username": "RileySelvais2"
+      },
+      {
+        "bio": "Quarterback @BCFootball | Xaverian \u201827 Business Inquiries @jeffreylweiner",
+        "followers": 3668,
+        "id": "1376011189499662343",
+        "location": "Natick, MA",
+        "name": "Will Wood 4\u2b50\ufe0f 27\u2019 QB",
+        "username": "willwood11_"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "msu_football": {
     "following_count": 1209,
     "id": "33587536",
     "snapshot": [
-      "1811901287232897025",
-      "961742693322936320",
-      "1593036325267152896",
-      "1683582376977334274",
-      "33583496",
-      "28109666",
-      "1564409273794314240",
-      "258483959",
-      "2360234198",
-      "541162190",
-      "183330212",
-      "935371513754259457",
-      "1715048524788731904",
-      "162056322",
-      "1830839777794400256",
-      "1623203936717926402",
-      "1767940447945592832",
-      "1953994612445458432",
-      "1500578916695687172",
-      "1616295492551417862"
+      {
+        "bio": "class of 27 ATH safety/qb 6\u20192 180 GPA:3.2 dual sport athlete 1x state qualifying mae c Jemison highschool Huntsville al #2569445874 @TcalBip coach cal",
+        "followers": 710,
+        "id": "1811901287232897025",
+        "location": "Huntsville, AL",
+        "name": "3\u2b50\ufe0f Xavier teague",
+        "username": "xavierteague27"
+      },
+      {
+        "bio": "Playmaker @MSU_Football",
+        "followers": 1342,
+        "id": "961742693322936320",
+        "location": "Frisco, TX",
+        "name": "Kaleb \u201cKK\u201d Smith\ud83e\udd39\ud83c\udffd",
+        "username": "__KalebSmith"
+      },
+      {
+        "bio": "Detroit Catholic Central 6\u20194 210- 26D1 offers 5 SEC/8 BIG 10/4 big 12/ 5\u2b50\ufe0f DB- 3 sport athlete-football basketball and lacrosse. 3.3 cumulative GPA",
+        "followers": 2026,
+        "id": "1593036325267152896",
+        "location": "Michigan, USA",
+        "name": "Gideon Gash 5 \u2b50\ufe0f ath",
+        "username": "gideongash"
+      },
+      {
+        "bio": "@DMA_FB | Defensive Tackle \u2022 CO\u2018 27 | 6\u20190 260| wingspan(6\u20193)| 3.0 gpa| Personal email- remystaylor6@gmail.com |HC- @coachcarre",
+        "followers": 248,
+        "id": "1683582376977334274",
+        "location": "Delaware ",
+        "name": "\ud835\udc79\ud835\udc86\ud835\udc8e\ud835\udc9a \ud835\udc7b\ud835\udc82\ud835\udc9a\ud835\udc8d\ud835\udc90\ud835\udc93 \u271e",
+        "username": "RemyTaylor75"
+      },
+      {
+        "bio": "Home of the Super Bowl IV, LIV, LVII, and LVIII Champion Kansas City Chiefs \ud83c\udfc6",
+        "followers": 2607744,
+        "id": "33583496",
+        "location": "1 Arrowhead Drive",
+        "name": "Kansas City Chiefs",
+        "username": "Chiefs"
+      },
+      {
+        "bio": "Lauren's personal chef. Dylan and Lily's Dad... Athletic Director at Michigan State University. Loving the adventure ahead \u2026 \ud83d\udeeb\u2026 Life is good!",
+        "followers": 7260,
+        "id": "28109666",
+        "location": "East Lansing, MI",
+        "name": "Dan Bartholomae",
+        "username": "danbart3"
+      },
+      {
+        "bio": "WR x @MSU_football",
+        "followers": 235,
+        "id": "1564409273794314240",
+        "location": "",
+        "name": "Darelle \u201cRell\u201d Cochran",
+        "username": "DarelleCochran"
+      },
+      {
+        "bio": "Since Notre Dame's George Connor in 1946, the Outland Trophy has been awarded by @TheFWAA to college football's best interior lineman on offense or defense.",
+        "followers": 5794,
+        "id": "258483959",
+        "location": "Dallas, TX",
+        "name": "Outland Trophy",
+        "username": "outlandtrophy"
+      },
+      {
+        "bio": "Player Personnel Assistant @MSU_football  \u2022Princeton University Alumni",
+        "followers": 2452,
+        "id": "2360234198",
+        "location": "California, USA",
+        "name": "Josiah Hawkins",
+        "username": "jojohawkins26"
+      },
+      {
+        "bio": "Catholic, husband, uncle, dog dad. Executive Deputy AD, Kentucky Athletics/Deputy CEO, Champions Blue. La Salle alum.",
+        "followers": 2072,
+        "id": "541162190",
+        "location": "Lexington, KY",
+        "name": "Jon Palumbo",
+        "username": "jonpalumbo"
+      },
+      {
+        "bio": "The official college football podcast of @CBSSports. Hosted by @Chip_Patterson, @BudElliott3, @TomFornelli, and @DannyKanell \ud83c\udfc8",
+        "followers": 121966,
+        "id": "183330212",
+        "location": "CBSSports.com",
+        "name": "Cover 3 Podcast",
+        "username": "Cover3Podcast"
+      },
+      {
+        "bio": "EDGE @msu_football | \u0398 NUPE | IG: @kennysoaresjr | Business Inquiries: @Agentchance_",
+        "followers": 2090,
+        "id": "935371513754259457",
+        "location": "Connecticut, USA",
+        "name": "Kenny Soares Jr",
+        "username": "kennysoaresjr"
+      },
+      {
+        "bio": "DON SPILLERS III / C/O 2027 ATH 195 /DETROIT MLK HS /DONSPILLERS23@GAMIL.COM / GPA 3.2 /https://t.co/eH9JTT1ooo.",
+        "followers": 999,
+        "id": "1715048524788731904",
+        "location": "Detroit, MI",
+        "name": "Don Spillers lll 4\u2b50\ufe0f",
+        "username": "DonSpillers14"
+      },
+      {
+        "bio": "Chief of Staff - Michigan State Football. GO GREEN!",
+        "followers": 2230,
+        "id": "162056322",
+        "location": "East Lansing, MI",
+        "name": "Jacob Schmidt",
+        "username": "jschmidt39"
+      },
+      {
+        "bio": "3\u2b50\ufe0f Michigan State Football Commit 6\u20196\u201d | 235 lbs | 82\u201d Wingspan 2025 CHSAA 4A First Team All-State | Team Captain TE | Montrose HS (CO) | Class of 2027",
+        "followers": 880,
+        "id": "1830839777794400256",
+        "location": "MONTROSE, CO",
+        "name": "RYAN PANKEY \u201827",
+        "username": "ryanpankey44"
+      },
+      {
+        "bio": "3\u2b50\ufe0f 6\u20193 193lb Wide Receiver Lone star High School Frisco TX C/O 2027 NCAA ID: 2605909415 100m time: 10.95  https://t.co/m2pe2swmSO",
+        "followers": 752,
+        "id": "1623203936717926402",
+        "location": "Frisco, TX",
+        "name": "Zach Forbish",
+        "username": "zachforbish4"
+      },
+      {
+        "bio": "2027 | 6\u20193 225 | Edge | Whitehall Yearling High (OH) | 10 D1 Offers | 3 \u2b50\ufe0f",
+        "followers": 458,
+        "id": "1767940447945592832",
+        "location": "Whitehall, OH",
+        "name": "Lawrence Kanneh",
+        "username": "KannehLawrence"
+      },
+      {
+        "bio": "\ud83d\udc9a\ud83e\udd0dcommitted to Michigan state!",
+        "followers": 531,
+        "id": "1953994612445458432",
+        "location": "Atlanta, GA",
+        "name": "Cordaro shyne Parham (pops)",
+        "username": "CordaroParham1"
+      },
+      {
+        "bio": "Nazareth Academy Illinois c/o 2027, Captain, 195lbs 6\u20194 Safety/Nickel /LB 5A State Champion \ud83d\udc8d| Email: henrysakalas@icloud.com | @FootballNaz \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
+        "followers": 985,
+        "id": "1500578916695687172",
+        "location": "",
+        "name": "Henry Sakalas",
+        "username": "HenrySakalas"
+      },
+      {
+        "bio": "4\u2b50\ufe0f LB | 6\u20194 220 | @MSU_Football commit Business Inquiries: @tpovs",
+        "followers": 2681,
+        "id": "1616295492551417862",
+        "location": "Bloomington, IL",
+        "name": "Matthew Brady",
+        "username": "MatthewBrady007"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   },
   "poteatcoach": {
     "following_count": 1065,
     "id": "4048167623",
     "snapshot": [
-      "1797703275577315328",
-      "629791914",
-      "29458001",
-      "1773687900430798848",
-      "1936494848321736704",
-      "1644162314721959936",
-      "1617608598011449359",
-      "167086230",
-      "1454559139439562754",
-      "1702279627237150720",
-      "1731542749571174400",
-      "1701428060325605376",
-      "1481271576284864521",
-      "1569679657796255744",
-      "1494146902652293124",
-      "1794801971322380288",
-      "2071580470203084801",
-      "1773032414249431040",
-      "1664975626120445953",
-      "1615605097118957568"
+      {
+        "bio": "RC/WR Coach @SFCHAWKS_FBALL DB Coach @TeamRockOut_a1 7v7 15u DC 18u Lakeland Lumberjacks 14u Head Coach God,Family,Football LongLiveMama\ud83d\udd4a\ufe0f",
+        "followers": 1699,
+        "id": "1797703275577315328",
+        "location": "Lakeland, FL",
+        "name": "Coach Trell",
+        "username": "coachtrending"
+      },
+      {
+        "bio": "Father & Mentor | Special Teams Coordinator \u2022 Recruiting Coordinator \u2022 Linebackers | @Wittfootball | 2022 FB Scoop Rising Star - Minority List",
+        "followers": 14539,
+        "id": "629791914",
+        "location": "Springfield, OH",
+        "name": "D'Gary Wallace",
+        "username": "CoachWallaceDC"
+      },
+      {
+        "bio": "meme your destiny",
+        "followers": 1540,
+        "id": "29458001",
+        "location": "Gods Greatest Casino",
+        "name": "Dr. Mantis Toboggan MD",
+        "username": "MrPowers23"
+      },
+      {
+        "bio": "\u201828|Football\ud83c\udfc8 ATH|Student Athlete | 6\u20190 182lbs. (CELL) 912-464-5436.   https://t.co/E4eFyQuSjZ",
+        "followers": 324,
+        "id": "1773687900430798848",
+        "location": "Savannah, GA",
+        "name": "Shawn Williams Jr",
+        "username": "_ShawnWilliams8"
+      },
+      {
+        "bio": "Lakota West High SchoolCB| 6\u20190 |172|Philippians 4:13| 16 yr old |\ud83e\udd47IN PBU\u2019S\ud83e\udd48 IN INT\u2019S 1st Team GMC |Multiple D1 offers |#5136930355|Email:karson825@icloud.com",
+        "followers": 249,
+        "id": "1936494848321736704",
+        "location": "West Chester, OH",
+        "name": "Karson Jordan 28\u2019 CB",
+        "username": "Karson_Jordan3"
+      },
+      {
+        "bio": "Aisaiah Bollen #1 CB in NE || Lincoln Southeast High School || 6\u20192 180 || Phone number 402-212-2401 || 11 inch hand || size 14 shoe || 8 D1 \ud83c\udd7e\ufe0fs || JR SZN\u2199\ufe0f\u2199\ufe0f",
+        "followers": 742,
+        "id": "1644162314721959936",
+        "location": "Lincoln, NE",
+        "name": "Aisaiah \u201cZay\u201d Bollen 3\u2b50\ufe0fCB",
+        "username": "BollenAisaiah"
+      },
+      {
+        "bio": "HT: 6\u20191\u201d | WS: 6\u20197\u201d | 186 lbs | CB | C/O 2028 | Lift for Life Academy | Head Coach: @tony_woolfolk | NCAA ID: 2603855413 | Cell: (314) 598 - 5353",
+        "followers": 695,
+        "id": "1617608598011449359",
+        "location": "St Louis, MO",
+        "name": "Tyrell Johnson Jr.",
+        "username": "TyrellJohnsonJr"
+      },
+      {
+        "bio": "FATHER 1st \ud83d\udc68\u200d\ud83d\udc67\u200d\ud83d\udc66|PRO TRAINER|  ATHLETIC DIRECTOR @ Susquehanna  Township HS |Instagram : Lance717",
+        "followers": 3940,
+        "id": "167086230",
+        "location": "Harrisburg,PA",
+        "name": "Coach Lance Deane",
+        "username": "LanceDeane"
+      },
+      {
+        "bio": "6\u20191 200 lbs | RB/DB #5 | 4.48 40 | C/O 2028\u2019 Springside Chestnut Hill Academy Philadelphia, Pa. \ud83d\udcf2: 484-904-9579 Wahoox46@gmail.com",
+        "followers": 441,
+        "id": "1454559139439562754",
+        "location": "",
+        "name": "William Howard",
+        "username": "WillHoward2028"
+      },
+      {
+        "bio": "Cricket, Memes, Fun, Sarcasm ,Humour   Certified Cringe Poster \ud83d\ude09  Hollywood Actress Devotee \ud83d\udc9d  BIG FAN OF #ELONMUSK",
+        "followers": 26858,
+        "id": "1702279627237150720",
+        "location": "",
+        "name": "\ud835\ude49\ud835\ude64\ud835\ude6b\ud835\ude56 \ud835\ude3e\ud835\ude67\ud835\ude56\ud835\ude6f\ud835\ude5a",
+        "username": "sonuujjawal26"
+      },
+      {
+        "bio": "3\u2b50\ufe0f | Class of 2028 DB | 4.3 GPA | 6\u20193 180lbs | Contact phone: 954-461-6596 | @Carrollton_High",
+        "followers": 488,
+        "id": "1731542749571174400",
+        "location": "",
+        "name": "Jeremiah Arnoux",
+        "username": "JeremiahArnoux"
+      },
+      {
+        "bio": "AGTG \ud83d\ude4f | 6\u20190 l \ud83c\udfc8CB l C/O \u201828 l #5 ranked CB in \u201828| Providence Day School | 3.7 GPA IG: Nateee3._ Email- Nate3Dollard@gmail.com",
+        "followers": 1334,
+        "id": "1701428060325605376",
+        "location": "Charlotte, NC",
+        "name": "Nate Dollard 4\u2605 \ud835\udc9e\ud835\udc35",
+        "username": "NateDollard3"
+      },
+      {
+        "bio": "Adrian @twinghost2k | Amiir @amiirwoodward22|2028 DB\u2019s| All American Sprinters |40 D1 Offers| \u2605 \u2605 \u2605 \u2605 @uanextfootball All Americans",
+        "followers": 1926,
+        "id": "1481271576284864521",
+        "location": "Toms River, NJ",
+        "name": "Adrian & Amiir Woodward",
+        "username": "Twin_Ghost09"
+      },
+      {
+        "bio": "Safety Corner Nickel QB,WR /2028 |6\u20192| 185|4.40 40 at camp| | 78inch wingspan | D1 offers insta - Kiajonesjr4_ agent @alexguminski",
+        "followers": 1370,
+        "id": "1569679657796255744",
+        "location": "Pittsburgh, PA",
+        "name": "4\u2b50\ufe0fKia jones jr",
+        "username": "Kiajonesjr4_"
+      },
+      {
+        "bio": "|db| |class of 28| |6\u20192| | 16 years old | | 185 |GPA 3.0 East Laurens High School, Coach Jesse Hicks Email: brysonhazley102@gmail.com  Personal Cell: 4785950253",
+        "followers": 575,
+        "id": "1494146902652293124",
+        "location": "Dublin, GA",
+        "name": "4\u2b50\ufe0fBryson Hazley",
+        "username": "in3wetrustt"
+      },
+      {
+        "bio": "4 \u2b50\ufe0f DB #2 Lee high 28\u2019 |5\u201911 174 traviousclay11@yahoo.com @domoathletics \ud83c\udfc8229-564-8420",
+        "followers": 743,
+        "id": "1794801971322380288",
+        "location": "Leesburg Georgia",
+        "name": "Montravious Clay",
+        "username": "Its_TraClay"
+      },
+      {
+        "bio": "co 28\u2019 ATH| 6\u20192 175lbs| student athlete 4.4 GPA \ud83e\uddd1\ud83c\udffe\u200d\ud83c\udf93| Track 100-10.7 200-21.63| Twin Brother",
+        "followers": 352,
+        "id": "2071580470203084801",
+        "location": "",
+        "name": "Jeremiah Taylor",
+        "username": "JeremiahT97953"
+      },
+      {
+        "bio": "Plainview High School| (4\u2b50\ufe0f)C\u2019O 2028| 5\u201910 175lbs| 3 Sport Student Athlete| WR/DB| |GPA 3.8||256-441-1681 NCAA ID#2608143770",
+        "followers": 830,
+        "id": "1773032414249431040",
+        "location": "Gadsden, AL",
+        "name": "Kylen Johnson",
+        "username": "KylenJohnson01"
+      },
+      {
+        "bio": "@baylorschoolFB | 3.7 GPA | 4\u2b50\ufe0fDB #3 | Class of 28 | BTG ATH | \ud83c\udfc8\ud83c\udfc3\ud83c\udffe\u200d\u2642\ufe0f | 5\u201911 175lbs | 2025 1st Team All-State | #12 DB \ud83c\udf0e | IG: x_bowman5 | (865)804-6064",
+        "followers": 1302,
+        "id": "1664975626120445953",
+        "location": "Knoxville,TN",
+        "name": "4\u2b50\ufe0fDB Xavier Bowman",
+        "username": "xavier_bowman09"
+      },
+      {
+        "bio": "Class of 2028 | DB | S | ATH | 6\u20192 | 170lbs | 3.3 GPA | Hightower High School | 400-48.14 | HJ-6\u201910.75",
+        "followers": 504,
+        "id": "1615605097118957568",
+        "location": "",
+        "name": "Dailon Denkins 4\u2b50\ufe0f",
+        "username": "_DDenkins"
+      }
     ],
-    "snapshot_at": "2026-12-03 23:02"
+    "snapshot_at": "2026-12-03 23:46"
   }
 }
