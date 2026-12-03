@@ -12,8 +12,15 @@ Each run:
 
 Reads are never more than 20 follows per account.
 
+  refresh: re-reads the newest 20 for every account (paid: 20 per account), reports any new
+  follows the normal way, and replaces each snapshot with the fresh 20.
+
+Writes data/latest.json + data/latest_20.md (current newest 20 per account) and
+data/feed.json (every new follow detected) for the web page.
+
 Usage:
   python tracker.py --tier all     # every account (daily run)
+  python tracker.py --tier refresh # every account, full 20 re-read
   python tracker.py --tier high    # only tier "high" accounts (extra runs)
   python tracker.py --tier all --dry-run   # show what would be read, no paid calls
 
@@ -37,6 +44,9 @@ ACCOUNTS_FILE = os.path.join(ROOT, "accounts.json")
 STATE_FILE = os.path.join(ROOT, "data", "state.json")
 LOG_FILE = os.path.join(ROOT, "data", "new_follows.csv")
 SUMMARY_FILE = os.path.join(ROOT, "data", "last_run_summary.md")
+LATEST_JSON = os.path.join(ROOT, "data", "latest.json")
+LATEST_MD = os.path.join(ROOT, "data", "latest_20.md")
+FEED_JSON = os.path.join(ROOT, "data", "feed.json")
 
 API = "https://api.x.com/2"
 MAX_READ = 20      # hard cap on follows read per account, per run
@@ -127,24 +137,36 @@ def post_discord(text):
 
 
 # ---------------------------------------------------------------- main
+def slim(f):
+    """The fields kept for each followed account."""
+    pm = f.get("public_metrics", {})
+    return {"id": f["id"], "username": f.get("username", ""), "name": f.get("name", ""),
+            "bio": (f.get("description") or "").replace("\n", " "),
+            "location": f.get("location", ""), "followers": pm.get("followers_count")}
+
+
+def snapshot_ids(s):
+    # older snapshots stored bare ids; newer ones store dicts
+    return [x if isinstance(x, str) else x["id"] for x in s.get("snapshot", [])]
+
+
 def run(tier, dry_run=False, token=None):
-    accounts = load_json(ACCOUNTS_FILE, {})["accounts"]
-    if tier != "all":
-        accounts = [a for a in accounts if a["tier"] == tier]
+    all_accounts = load_json(ACCOUNTS_FILE, {})["accounts"]
+    refresh = tier == "refresh"
+    accounts = all_accounts if tier in ("all", "refresh") else [a for a in all_accounts if a["tier"] == tier]
     state = load_json(STATE_FILE, {})
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M")
 
     if dry_run:
-        print(f"[dry run] tier={tier}: {len(accounts)} count lookups "
-              f"(${len(accounts) * 0.01:.2f}); new accounts get a 20-follow snapshot "
-              f"(${MAX_READ * 0.01:.2f} each)")
+        print(f"[dry run] tier={tier}: {len(accounts)} count lookups (${len(accounts) * 0.01:.2f})")
         for a in accounts:
             s = state.get(a["handle"].lower())
-            print(f"  @{a['handle']:<16} {'snapshot exists' if s else 'FIRST READ (20)'}")
+            what = "REFRESH (20)" if refresh else ("snapshot exists" if s else "FIRST READ (20)")
+            print(f"  @{a['handle']:<16} {what}")
         return []
 
     users = lookup_users([a["handle"] for a in accounts], token)
-    alerts, log_rows, reads = [], [], 0
+    alerts, log_rows, feed_items, reads = [], [], [], 0
 
     for a in accounts:
         key = a["handle"].lower()
@@ -157,71 +179,109 @@ def run(tier, dry_run=False, token=None):
             print(f"@{a['handle']}: account is private - skipped")
             alerts.append((a, [], "SKIPPED: account is private; its follows can't be read"))
             continue
-        count = u["public_metrics"]["following_count"]
-        s = state.get(key)
         try:
-            reads += process_account(a, u, count, s, state, key, now, token, alerts, log_rows)
+            reads += process_account(a, u, state, key, now, token, refresh,
+                                     alerts, log_rows, feed_items)
         except RuntimeError as e:
             print(f"@{a['handle']}: error - {e}", file=sys.stderr)
             alerts.append((a, [], f"SKIPPED: X API error this run ({str(e)[:120]})"))
 
-    finish(state, log_rows, alerts, accounts, reads, now, tier)
+    finish(state, all_accounts, log_rows, feed_items, alerts, accounts, reads, now, tier)
     return alerts
 
 
-def process_account(a, u, count, s, state, key, now, token, alerts, log_rows):
+def process_account(a, u, state, key, now, token, refresh, alerts, log_rows, feed_items):
     """Returns the number of follows read (for the cost estimate)."""
-    reads = 0
-    if s is None:  # first read -> snapshot only
+    count = u["public_metrics"]["following_count"]
+    s = state.get(key)
+
+    if s is None:  # first read -> snapshot only, no alerts
         follows = newest_following(u["id"], MAX_READ, token)
-        reads += len(follows)
         state[key] = {"id": u["id"], "following_count": count,
-                      "snapshot": [f["id"] for f in follows], "snapshot_at": now}
+                      "snapshot": [slim(f) for f in follows], "snapshot_at": now}
         print(f"@{a['handle']}: snapshot saved ({len(follows)} follows)")
-        return reads
+        return len(follows)
 
     delta = count - s["following_count"]
-    if delta <= 0:
+    if delta <= 0 and not refresh:
         s["following_count"] = count  # track unfollows so the next increase is measured right
         print(f"@{a['handle']}: no increase ({delta:+d})")
-        return reads
+        return 0
 
-    n = min(MAX_READ, delta + BUFFER)
+    n = MAX_READ if refresh else min(MAX_READ, delta + BUFFER)
     follows = newest_following(u["id"], n, token)
-    reads += len(follows)
-    known = set(s["snapshot"])
-    new = [f for f in follows if f["id"] not in known]
+    known = set(snapshot_ids(s))
+    # Only the top (delta + buffer) positions can hold genuinely new follows.
+    window = follows[:min(MAX_READ, delta + BUFFER)] if delta > 0 else []
+    new = [f for f in window if f["id"] not in known]
+
     notes = []
-    if delta > MAX_READ - BUFFER:
-        notes.append(f"count +{delta}; only newest {MAX_READ} checked")
-    if len(new) < min(delta, MAX_READ):
-        # Count rose more than the new follows found in the newest reads: either unfollows
-        # happened alongside, or the API did not return follows newest-first. Flag it.
-        notes.append(f"MISMATCH: count +{delta} but {len(new)} new found in newest {len(follows)}")
+    if delta > 0:
+        if delta > MAX_READ - BUFFER:
+            notes.append(f"count +{delta}; only newest {MAX_READ} checked")
+        if len(new) < min(delta, MAX_READ):
+            # Count rose more than the new follows found: either unfollows happened alongside,
+            # or the API did not return follows newest-first. Flag it.
+            notes.append(f"MISMATCH: count +{delta} but {len(new)} new found in newest {len(window)}")
     note = "; ".join(notes)
 
     for f in new:
-        pm = f.get("public_metrics", {})
-        log_rows.append([now, a["handle"], a["label"], f["username"], f.get("name", ""),
-                         (f.get("description") or "").replace("\n", " "),
-                         f.get("location", ""), pm.get("followers_count", ""),
-                         f"https://x.com/{f['username']}", note])
+        x = slim(f)
+        log_rows.append([now, a["handle"], a["label"], x["username"], x["name"], x["bio"],
+                         x["location"], x["followers"] if x["followers"] is not None else "",
+                         f"https://x.com/{x['username']}", note])
+        feed_items.append({"detected_at": now, "coach": a["handle"], "coach_label": a["label"],
+                           **{k: v for k, v in x.items() if k != "id"}, "note": note})
     if not new and note:
         log_rows.append([now, a["handle"], a["label"], "", "", "", "", "", "", note])
     if new or note:
         alerts.append((a, new, note))
 
-    # snapshot = newest reads first, then older snapshot entries, trimmed to 20
-    merged = [f["id"] for f in follows] + [i for i in s["snapshot"] if i not in {f["id"] for f in follows}]
-    s.update(following_count=count, snapshot=merged[:MAX_READ], snapshot_at=now)
-    print(f"@{a['handle']}: count +{delta}, read {len(follows)}, {len(new)} new")
-    return reads
+    # snapshot = fresh reads first, then older entries not re-read, trimmed to 20
+    fresh = [slim(f) for f in follows]
+    fresh_ids = {f["id"] for f in fresh}
+    older = [x for x in s.get("snapshot", []) if (x if isinstance(x, str) else x["id"]) not in fresh_ids]
+    s.update(following_count=count, snapshot=(fresh + older)[:MAX_READ], snapshot_at=now)
+    print(f"@{a['handle']}: count {delta:+d}, read {len(follows)}, {len(new)} new")
+    return len(follows)
 
 
-def finish(state, log_rows, alerts, accounts, reads, now, tier):
+def write_latest(state, all_accounts, now):
+    out = {"generated_at": now, "accounts": []}
+    md = [f"# Newest 20 follows per account", f"_Updated {now} UTC_", ""]
+    for a in all_accounts:
+        s = state.get(a["handle"].lower())
+        if not s:
+            continue
+        follows = [x for x in s.get("snapshot", []) if isinstance(x, dict)]
+        out["accounts"].append({"handle": a["handle"], "label": a["label"], "tier": a["tier"],
+                                "following_count": s["following_count"],
+                                "snapshot_at": s.get("snapshot_at"),
+                                "names_pending": len(follows) < len(s.get("snapshot", [])),
+                                "follows": [{k: v for k, v in x.items() if k != "id"} for x in follows]})
+        md.append(f"## @{a['handle']} - {a['label']} (following {s['following_count']:,})")
+        if not follows:
+            md.append("_Names not saved yet - run the `refresh` option once._")
+        for i, x in enumerate(follows, 1):
+            loc = f" - {x['location']}" if x.get("location") else ""
+            md.append(f"{i}. [@{x['username']}](https://x.com/{x['username']}) {x['name']}{loc}")
+        md.append("")
+    save_json(LATEST_JSON, out)
+    with open(LATEST_MD, "w") as f:
+        f.write("\n".join(md) + "\n")
+
+
+def finish(state, all_accounts, log_rows, feed_items, alerts, accounts, reads, now, tier):
     save_json(STATE_FILE, state)
     if log_rows:
         append_log(log_rows)
+    feed = load_json(FEED_JSON, [])
+    if feed_items:
+        feed = feed_items + feed  # newest first
+        save_json(FEED_JSON, feed)
+    elif not os.path.exists(FEED_JSON):
+        save_json(FEED_JSON, [])
+    write_latest(state, all_accounts, now)
 
     cost = len(accounts) * 0.01 + reads * 0.01
     lines = [f"**MSU follow tracker** - {now} UTC - tier `{tier}` - est. cost ${cost:.2f}"]
@@ -237,12 +297,11 @@ def finish(state, log_rows, alerts, accounts, reads, now, tier):
     print("\n" + summary)
     if alerts:
         post_discord(summary)
-    return alerts
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser()
-    p.add_argument("--tier", choices=["all", "high", "daily"], default="all")
+    p.add_argument("--tier", choices=["all", "high", "daily", "refresh"], default="all")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
     tok = os.environ.get("X_BEARER_TOKEN")

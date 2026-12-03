@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MSU Follow Tracker</title>
+<style>
+  :root {
+    --bg: #f6f7f5; --card: #ffffff; --ink: #16201b; --muted: #66726b; --line: #e2e6e3;
+    --green: #18453b; --green-soft: #e8f0ed; --warn: #8a5a00; --warn-soft: #fff4dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f1412; --card: #171e1b; --ink: #e8eeea; --muted: #93a29a; --line: #27302c;
+            --green: #7fc4a8; --green-soft: #1c2a25; --warn: #f0c060; --warn-soft: #2b2414; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+  .top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 14px 0 8px; flex-wrap: wrap; }
+  h1 { font-size: 18px; margin: 0; letter-spacing: -0.01em; }
+  .updated { color: var(--muted); font-size: 13px; }
+  .tabs { display: flex; gap: 4px; }
+  .tab { border: 0; background: none; color: var(--muted); font: inherit; font-weight: 600;
+         padding: 10px 12px; border-bottom: 2px solid transparent; cursor: pointer; }
+  .tab.on { color: var(--green); border-bottom-color: var(--green); }
+  .controls { display: flex; gap: 8px; padding: 14px 0; flex-wrap: wrap; }
+  select, input { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line);
+                  border-radius: 8px; padding: 8px 10px; }
+  input { flex: 1; min-width: 180px; }
+  .stat { color: var(--muted); font-size: 13px; margin: 0 0 10px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
+  .row { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  .who { font-weight: 600; }
+  .who a { color: var(--ink); text-decoration: none; }
+  .who a:hover { text-decoration: underline; }
+  .handle { color: var(--muted); font-weight: 400; }
+  .coach { display: inline-block; background: var(--green-soft); color: var(--green); font-size: 12px; font-weight: 600;
+           padding: 2px 8px; border-radius: 99px; margin-bottom: 6px; }
+  .when { color: var(--muted); font-size: 13px; white-space: nowrap; }
+  .bio { margin: 4px 0 0; color: var(--ink); opacity: .85; font-size: 14px; }
+  .meta { color: var(--muted); font-size: 13px; margin-top: 4px; }
+  .note { background: var(--warn-soft); color: var(--warn); font-size: 12px; padding: 4px 8px; border-radius: 6px; margin-top: 6px; display: inline-block; }
+  .acct h2 { font-size: 16px; margin: 0; }
+  .acct ol { margin: 10px 0 0; padding-left: 26px; }
+  .acct li { padding: 6px 0; border-top: 1px solid var(--line); }
+  .acct li:first-child { border-top: 0; }
+  .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+  mark { background: #ffe58a; color: #000; border-radius: 2px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top"><h1>MSU Follow Tracker</h1><span class="updated" id="updated"></span></div>
+    <div class="tabs">
+      <button class="tab on" data-view="feed">New follows</button>
+      <button class="tab" data-view="current">Current 20</button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="controls">
+    <select id="coach"><option value="">All accounts</option></select>
+    <input id="q" type="search" placeholder="Search name, handle, bio, location…">
+  </div>
+  <div id="out"></div>
+</main>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let feed = [], latest = {accounts: []}, view = "feed";
+
+function toDate(utc) { return utc ? new Date(utc.replace(" ", "T") + ":00Z") : null; }
+function fmt(utc) {
+  const d = toDate(utc); if (!d) return "";
+  return d.toLocaleString("en-US", {timeZone: "America/Detroit", month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}) + " ET";
+}
+function ago(utc) {
+  const d = toDate(utc); if (!d) return "";
+  const m = Math.round((Date.now() - d) / 60000);
+  if (m < 60) return m + "m ago"; if (m < 1440) return Math.round(m / 60) + "h ago";
+  return Math.round(m / 1440) + "d ago";
+}
+function hl(text, q) {
+  const t = esc(text); if (!q) return t;
+  const i = t.toLowerCase().indexOf(esc(q).toLowerCase());
+  return i < 0 ? t : t.slice(0, i) + "<mark>" + t.slice(i, i + esc(q).length) + "</mark>" + t.slice(i + esc(q).length);
+}
+function matches(f, q) {
+  if (!q) return true;
+  return [f.username, f.name, f.bio, f.location].join(" ").toLowerCase().includes(q.toLowerCase());
+}
+function person(f, q) {
+  const fol = f.followers != null ? Number(f.followers).toLocaleString() + " followers" : "";
+  const meta = [f.location ? hl(f.location, q) : "", fol].filter(Boolean).join(" · ");
+  return `<div class="who"><a href="https://x.com/${esc(f.username)}" target="_blank" rel="noopener">${hl(f.name || f.username, q)}
+          <span class="handle">@${hl(f.username, q)}</span></a></div>
+          ${f.bio ? `<p class="bio">${hl(f.bio, q)}</p>` : ""}
+          ${meta ? `<div class="meta">${meta}</div>` : ""}`;
+}
+
+function renderFeed(coach, q) {
+  const rows = feed.filter(f => (!coach || f.coach === coach) && matches(f, q));
+  if (!feed.length) return `<p class="empty">No new follows detected yet. They appear here after the next scheduled check finds one.</p>`;
+  if (!rows.length) return `<p class="empty">No matches.</p>`;
+  return `<p class="stat">${rows.length} follow${rows.length === 1 ? "" : "s"}</p>` + rows.map(f => `
+    <div class="card">
+      <div class="row"><span class="coach">${esc(f.coach_label)} · @${esc(f.coach)}</span>
+        <span class="when" title="${esc(fmt(f.detected_at))}">${esc(fmt(f.detected_at))} · ${esc(ago(f.detected_at))}</span></div>
+      ${person(f, q)}
+      ${f.note ? `<div class="note">${esc(f.note)}</div>` : ""}
+    </div>`).join("");
+}
+
+function renderCurrent(coach, q) {
+  const accts = latest.accounts.filter(a => !coach || a.handle === coach);
+  let total = 0;
+  const html = accts.map(a => {
+    const list = a.follows.filter(f => matches(f, q));
+    total += list.length;
+    if (q && !list.length) return "";
+    const body = a.names_pending || !a.follows.length
+      ? `<p class="meta">Names not saved yet — run the <b>refresh</b> option once.</p>`
+      : `<ol>${list.map(f => `<li>${person(f, q)}</li>`).join("")}</ol>`;
+    return `<div class="card acct">
+      <div class="row"><h2>${esc(a.label)} <span class="handle">@${esc(a.handle)}</span></h2>
+        <span class="when">following ${Number(a.following_count).toLocaleString()} · as of ${esc(fmt(a.snapshot_at))}</span></div>
+      ${body}</div>`;
+  }).join("");
+  if (!latest.accounts.length) return `<p class="empty">No snapshot yet.</p>`;
+  return (q ? `<p class="stat">${total} match${total === 1 ? "" : "es"}</p>` : "") + (html || `<p class="empty">No matches.</p>`);
+}
+
+function render() {
+  const coach = $("#coach").value, q = $("#q").value.trim();
+  $("#out").innerHTML = view === "feed" ? renderFeed(coach, q) : renderCurrent(coach, q);
+}
+
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === b));
+  view = b.dataset.view; render();
+});
+$("#coach").onchange = render;
+$("#q").oninput = render;
+
+(async () => {
+  const get = async p => { try { const r = await fetch(p + "?t=" + Date.now()); return r.ok ? r.json() : null; } catch { return null; } };
+  [feed, latest] = [await get("data/feed.json") || [], await get("data/latest.json") || {accounts: []}];
+  $("#coach").innerHTML += latest.accounts.map(a => `<option value="${esc(a.handle)}">${esc(a.label)}</option>`).join("");
+  if (latest.generated_at) $("#updated").textContent = "Last check " + fmt(latest.generated_at);
+  render();
+})();
+</script>
+</body>
+</html>

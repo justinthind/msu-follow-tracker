@@ -22,10 +22,22 @@ Tracks new X follows by 17 MSU football accounts and alerts you when any appear.
 4. **First run:** go to the Actions tab → "Track follows" → Run workflow → tier `all`. This saves the 20-follow snapshots.
 5. After that it runs on schedule.
 
+## Web page
+Turn on once: repo **Settings** → **Pages** → Source: **Deploy from a branch** → Branch: **main**, folder **/ (root)** → **Save**.
+The page is then at `https://justinthind.github.io/msu-follow-tracker/`. It updates a few minutes after each run.
+- **New follows:** every follow detected, newest first, filterable by coach and searchable.
+- **Current 20:** each account's newest 20 follows as of its last read.
+The page is public, like the repo.
+
+## Refresh (current 20 with names)
+Actions → Track follows → Run workflow → tier `refresh`. It re-reads the newest 20 for all 17 accounts (~$3.57), reports any new follows the normal way, and replaces each snapshot.
+
 ## Where results show up
 - **GitHub issue** for each run that finds new follows. GitHub emails you by default.
 - `data/new_follows.csv`: running log (time, coach, account followed, name, bio, location, follower count, link).
 - `data/state.json`: the current 20-follow snapshot for each coach.
+- `data/latest_20.md`: readable list of each account's newest 20.
+- `index.html`: the web page (reads `data/feed.json` and `data/latest.json`).
 
 ## Editing accounts
 Edit `accounts.json`: add or remove handles, and set `"tier": "high"` for 3x/day or `"daily"` for 1x/day. A new account gets a 20-follow snapshot on its first run (~$0.21).

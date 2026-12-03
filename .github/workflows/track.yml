@@ -11,7 +11,7 @@ on:
       tier:
         description: "Which accounts to check"
         type: choice
-        options: [all, high, order-test]
+        options: [all, high, refresh, order-test]
         default: all
       test_handle:
         description: "For order-test only: the X handle you followed 3 accounts from"
