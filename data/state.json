@@ -334,9 +334,17 @@
     "snapshot_at": "2026-12-03 23:46"
   },
   "coach_debo46": {
-    "following_count": 6937,
+    "following_count": 6938,
     "id": "2323125874",
     "snapshot": [
+      {
+        "bio": "Certified NFLPA Agent with 1 of 1 Agency & FBH Basketball Founder",
+        "followers": 1071,
+        "id": "107476184",
+        "location": "Chicago, IL",
+        "name": "Dave Lee",
+        "username": "DIAMONDdavelee"
+      },
       {
         "bio": "Xavier Melvin | Calvert Hall College High School | Class of \u201827 | DL/DE | #3, #8, #26 | 6\u20192\u201d \u2022 245 lbs https://t.co/yfbbqfaWfP",
         "followers": 308,
@@ -347,7 +355,7 @@
       },
       {
         "bio": "DGN \u201828 | TE/DE | 6\u20195| 225 lbs | 4.68 40 yd |7declandavies@gmail.com | 630-337-4642",
-        "followers": 126,
+        "followers": 128,
         "id": "1866594477017796609",
         "location": "Downers Grove, IL",
         "name": "Declan Davies",
@@ -488,20 +496,12 @@
         "location": "",
         "name": "Amy Elkus",
         "username": "amyelk10"
-      },
-      {
-        "bio": "|6\u20197| 280|DE| @thebizofathlete",
-        "followers": 572,
-        "id": "1537823734463184898",
-        "location": "Mesquite, TX",
-        "name": "Geoffrey Ojeh",
-        "username": "3amgeo"
       }
     ],
-    "snapshot_at": "2026-12-03 23:46"
+    "snapshot_at": "2026-12-04 13:44"
   },
   "coachbgasser": {
-    "following_count": 2204,
+    "following_count": 2203,
     "id": "37493847",
     "snapshot": [
       {
@@ -2672,7 +2672,7 @@
     "snapshot_at": "2026-12-03 23:46"
   },
   "poteatcoach": {
-    "following_count": 1065,
+    "following_count": 1066,
     "id": "4048167623",
     "snapshot": [
       {
@@ -2685,7 +2685,7 @@
       },
       {
         "bio": "Father & Mentor | Special Teams Coordinator \u2022 Recruiting Coordinator \u2022 Linebackers | @Wittfootball | 2022 FB Scoop Rising Star - Minority List",
-        "followers": 14539,
+        "followers": 14544,
         "id": "629791914",
         "location": "Springfield, OH",
         "name": "D'Gary Wallace",
@@ -2836,6 +2836,6 @@
         "username": "_DDenkins"
       }
     ],
-    "snapshot_at": "2026-12-03 23:46"
+    "snapshot_at": "2026-12-04 13:44"
   }
 }

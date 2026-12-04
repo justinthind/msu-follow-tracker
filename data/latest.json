@@ -301,7 +301,7 @@
       "tier": "high"
     },
     {
-      "following_count": 2204,
+      "following_count": 2203,
       "follows": [
         {
           "bio": "Big men run the game. We run their business. Trench specialists. 28+ yrs in the room. Better Play = Better Pay. | https://t.co/AU6nfMDphm",
@@ -1501,8 +1501,15 @@
       "tier": "daily"
     },
     {
-      "following_count": 6937,
+      "following_count": 6938,
       "follows": [
+        {
+          "bio": "Certified NFLPA Agent with 1 of 1 Agency & FBH Basketball Founder",
+          "followers": 1071,
+          "location": "Chicago, IL",
+          "name": "Dave Lee",
+          "username": "DIAMONDdavelee"
+        },
         {
           "bio": "Xavier Melvin | Calvert Hall College High School | Class of \u201827 | DL/DE | #3, #8, #26 | 6\u20192\u201d \u2022 245 lbs https://t.co/yfbbqfaWfP",
           "followers": 308,
@@ -1512,7 +1519,7 @@
         },
         {
           "bio": "DGN \u201828 | TE/DE | 6\u20195| 225 lbs | 4.68 40 yd |7declandavies@gmail.com | 630-337-4642",
-          "followers": 126,
+          "followers": 128,
           "location": "Downers Grove, IL",
           "name": "Declan Davies",
           "username": "declandavies01"
@@ -1635,19 +1642,12 @@
           "location": "",
           "name": "Amy Elkus",
           "username": "amyelk10"
-        },
-        {
-          "bio": "|6\u20197| 280|DE| @thebizofathlete",
-          "followers": 572,
-          "location": "Mesquite, TX",
-          "name": "Geoffrey Ojeh",
-          "username": "3amgeo"
         }
       ],
       "handle": "Coach_DeBo46",
       "label": "Winston DeLattiboudere III (DL)",
       "names_pending": false,
-      "snapshot_at": "2026-12-03 23:46",
+      "snapshot_at": "2026-12-04 13:44",
       "tier": "daily"
     },
     {
@@ -1951,7 +1951,7 @@
       "tier": "daily"
     },
     {
-      "following_count": 1065,
+      "following_count": 1066,
       "follows": [
         {
           "bio": "RC/WR Coach @SFCHAWKS_FBALL DB Coach @TeamRockOut_a1 7v7 15u DC 18u Lakeland Lumberjacks 14u Head Coach God,Family,Football LongLiveMama\ud83d\udd4a\ufe0f",
@@ -1962,7 +1962,7 @@
         },
         {
           "bio": "Father & Mentor | Special Teams Coordinator \u2022 Recruiting Coordinator \u2022 Linebackers | @Wittfootball | 2022 FB Scoop Rising Star - Minority List",
-          "followers": 14539,
+          "followers": 14544,
           "location": "Springfield, OH",
           "name": "D'Gary Wallace",
           "username": "CoachWallaceDC"
@@ -2097,7 +2097,7 @@
       "handle": "PoteatCoach",
       "label": "Hank Poteat (CB)",
       "names_pending": false,
-      "snapshot_at": "2026-12-03 23:46",
+      "snapshot_at": "2026-12-04 13:44",
       "tier": "daily"
     },
     {
@@ -2551,5 +2551,5 @@
       "tier": "daily"
     }
   ],
-  "generated_at": "2026-12-04 02:45"
+  "generated_at": "2026-12-04 13:44"
 }

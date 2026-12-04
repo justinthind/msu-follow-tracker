@@ -1,5 +1,5 @@
 # Newest 20 follows per account
-_Updated 2026-12-04 02:45 UTC_
+_Updated 2026-12-04 13:44 UTC_
 
 ## @MSU_Football - Team account (following 1,209)
 1. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
@@ -45,7 +45,7 @@ _Updated 2026-12-04 02:45 UTC_
 19. [@RyanDMcDavis](https://x.com/RyanDMcDavis) Ryan Richmond-McDavis - St. Louis, MO
 20. [@DeclanH2028](https://x.com/DeclanH2028) Declan Heying - Urbandale, IA
 
-## @CoachBGasser - Bryan Gasser (GM) (following 2,204)
+## @CoachBGasser - Bryan Gasser (GM) (following 2,203)
 1. [@Coach_G_Frey](https://x.com/Coach_G_Frey) Greg Frey - Tampa, FL
 2. [@Luke_Anthony_9](https://x.com/Luke_Anthony_9) Luke Anthony
 3. [@johnharrison460](https://x.com/johnharrison460) John Harrison
@@ -221,27 +221,27 @@ _Updated 2026-12-04 02:45 UTC_
 19. [@HalstedB3ll](https://x.com/HalstedB3ll) Halsted Bell 2028 #7 DE in IL - Chicago, IL
 20. [@nolanmiller02](https://x.com/nolanmiller02) Nolan Miller - Upper Arlington, OH
 
-## @Coach_DeBo46 - Winston DeLattiboudere III (DL) (following 6,937)
-1. [@xaviermelvinfb](https://x.com/xaviermelvinfb) Xavier Melvin - Towson, MD
-2. [@declandavies01](https://x.com/declandavies01) Declan Davies - Downers Grove, IL
-3. [@NFLDraft_Westen](https://x.com/NFLDraft_Westen) Newt Westen - Milwaukee, WI
-4. [@xmcnally0](https://x.com/xmcnally0) Xavier mcnally
-5. [@DonovanMoyer_](https://x.com/DonovanMoyer_) Donovan Moyer - Silver Spring, MD
-6. [@CoachingTies](https://x.com/CoachingTies) Coaching Ties
-7. [@Tooch43](https://x.com/Tooch43) Tooch43 - Ellicott City, MD
-8. [@RyanBartow](https://x.com/RyanBartow) RyanBartow - Auburn, AL
-9. [@UAZippedUp](https://x.com/UAZippedUp) Akron Zipped Up - Akron, OH
-10. [@PJFOX8](https://x.com/PJFOX8) P.J. ZIEGLER - Cleveland, OH
-11. [@CFBMaxChadwick](https://x.com/CFBMaxChadwick) Max Chadwick - Cincinnati, OH
-12. [@TylerButlerSim_](https://x.com/TylerButlerSim_) Tyler Butler-Simpson🙃
-13. [@DomataPeko](https://x.com/DomataPeko) domatapeko - Boulder CO
-14. [@NathanC_AD](https://x.com/NathanC_AD) Nathan Christensen - Terre Haute, IN
-15. [@CoachTMunsonBSU](https://x.com/CoachTMunsonBSU) Trevor Munson - Bemidji, MN
-16. [@Nate1350](https://x.com/Nate1350) Nathan Parizek - Iowa, USA
-17. [@Coach_Bennett18](https://x.com/Coach_Bennett18) _Bennett_To_Win_It - Dville 
-18. [@Mcassell2030](https://x.com/Mcassell2030) Micah Cassell - Columbus, OH
-19. [@amyelk10](https://x.com/amyelk10) Amy Elkus
-20. [@3amgeo](https://x.com/3amgeo) Geoffrey Ojeh - Mesquite, TX
+## @Coach_DeBo46 - Winston DeLattiboudere III (DL) (following 6,938)
+1. [@DIAMONDdavelee](https://x.com/DIAMONDdavelee) Dave Lee - Chicago, IL
+2. [@xaviermelvinfb](https://x.com/xaviermelvinfb) Xavier Melvin - Towson, MD
+3. [@declandavies01](https://x.com/declandavies01) Declan Davies - Downers Grove, IL
+4. [@NFLDraft_Westen](https://x.com/NFLDraft_Westen) Newt Westen - Milwaukee, WI
+5. [@xmcnally0](https://x.com/xmcnally0) Xavier mcnally
+6. [@DonovanMoyer_](https://x.com/DonovanMoyer_) Donovan Moyer - Silver Spring, MD
+7. [@CoachingTies](https://x.com/CoachingTies) Coaching Ties
+8. [@Tooch43](https://x.com/Tooch43) Tooch43 - Ellicott City, MD
+9. [@RyanBartow](https://x.com/RyanBartow) RyanBartow - Auburn, AL
+10. [@UAZippedUp](https://x.com/UAZippedUp) Akron Zipped Up - Akron, OH
+11. [@PJFOX8](https://x.com/PJFOX8) P.J. ZIEGLER - Cleveland, OH
+12. [@CFBMaxChadwick](https://x.com/CFBMaxChadwick) Max Chadwick - Cincinnati, OH
+13. [@TylerButlerSim_](https://x.com/TylerButlerSim_) Tyler Butler-Simpson🙃
+14. [@DomataPeko](https://x.com/DomataPeko) domatapeko - Boulder CO
+15. [@NathanC_AD](https://x.com/NathanC_AD) Nathan Christensen - Terre Haute, IN
+16. [@CoachTMunsonBSU](https://x.com/CoachTMunsonBSU) Trevor Munson - Bemidji, MN
+17. [@Nate1350](https://x.com/Nate1350) Nathan Parizek - Iowa, USA
+18. [@Coach_Bennett18](https://x.com/Coach_Bennett18) _Bennett_To_Win_It - Dville 
+19. [@Mcassell2030](https://x.com/Mcassell2030) Micah Cassell - Columbus, OH
+20. [@amyelk10](https://x.com/amyelk10) Amy Elkus
 
 ## @CoachHawk_5 - Courtney Hawkins (WR) (following 1,183)
 1. [@CoachSpalding_](https://x.com/CoachSpalding_) Devon Spalding
@@ -287,7 +287,7 @@ _Updated 2026-12-04 02:45 UTC_
 19. [@L_Echelberry5](https://x.com/L_Echelberry5) Landon Echelberry - Oregon , OH
 20. [@MotownKurtis](https://x.com/MotownKurtis) Kurt Richardson - L-Town SoFlo Motown Nashvegas
 
-## @PoteatCoach - Hank Poteat (CB) (following 1,065)
+## @PoteatCoach - Hank Poteat (CB) (following 1,066)
 1. [@coachtrending](https://x.com/coachtrending) Coach Trell - Lakeland, FL
 2. [@CoachWallaceDC](https://x.com/CoachWallaceDC) D'Gary Wallace - Springfield, OH
 3. [@MrPowers23](https://x.com/MrPowers23) Dr. Mantis Toboggan MD - Gods Greatest Casino
