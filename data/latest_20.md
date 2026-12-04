@@ -1,7 +1,7 @@
 # Newest 20 follows per account
-_Updated 2026-12-04 13:44 UTC_
+_Updated 2026-12-04 19:34 UTC_
 
-## @MSU_Football - Team account (following 1,209)
+## @MSU_Football - Team account (following 1,208)
 1. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
 2. [@__KalebSmith](https://x.com/__KalebSmith) Kaleb “KK” Smith🤹🏽 - Frisco, TX
 3. [@gideongash](https://x.com/gideongash) Gideon Gash 5 ⭐️ ath - Michigan, USA
