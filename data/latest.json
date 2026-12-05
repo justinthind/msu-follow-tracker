@@ -1,11 +1,11 @@
 {
   "accounts": [
     {
-      "following_count": 1208,
+      "following_count": 1209,
       "follows": [
         {
           "bio": "class of 27 ATH safety/qb 6\u20192 180 GPA:3.2 dual sport athlete 1x state qualifying mae c Jemison highschool Huntsville al #2569445874 @TcalBip coach cal",
-          "followers": 710,
+          "followers": 711,
           "location": "Huntsville, AL",
           "name": "3\u2b50\ufe0f Xavier teague",
           "username": "xavierteague27"
@@ -147,7 +147,7 @@
       "handle": "MSU_Football",
       "label": "Team account",
       "names_pending": false,
-      "snapshot_at": "2026-12-03 23:46",
+      "snapshot_at": "2026-12-05 19:22",
       "tier": "high"
     },
     {
@@ -2551,5 +2551,5 @@
       "tier": "daily"
     }
   ],
-  "generated_at": "2026-12-05 13:31"
+  "generated_at": "2026-12-05 19:22"
 }
