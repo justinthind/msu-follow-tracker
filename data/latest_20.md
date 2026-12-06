@@ -1,5 +1,5 @@
 # Newest 20 follows per account
-_Updated 2026-12-06 13:26 UTC_
+_Updated 2026-12-06 19:22 UTC_
 
 ## @MSU_Football - Team account (following 1,209)
 1. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
