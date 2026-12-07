@@ -301,18 +301,25 @@
       "tier": "high"
     },
     {
-      "following_count": 2202,
+      "following_count": 2203,
       "follows": [
         {
+          "bio": "LB @cusefootball Business Inquiries: TeamDappolonia@excelsm.com",
+          "followers": 712,
+          "location": "Pittsburgh, PA",
+          "name": "Chris Dappolonia",
+          "username": "Chris_Dapp05"
+        },
+        {
           "bio": "Big men run the game. We run their business. Trench specialists. 28+ yrs in the room. Better Play = Better Pay. | https://t.co/AU6nfMDphm",
-          "followers": 18315,
+          "followers": 18338,
           "location": "Tampa, FL",
           "name": "Greg Frey",
           "username": "Coach_G_Frey"
         },
         {
           "bio": "Agent @athletesfirst | Fort Worth All Saints OC/QB | Former ACU/LA Tech/Baylor QB",
-          "followers": 2038,
+          "followers": 2041,
           "location": "",
           "name": "Luke Anthony",
           "username": "Luke_Anthony_9"
@@ -435,23 +442,16 @@
           "location": "",
           "name": "Micah Fisher 3\u2b50\ufe0f DB",
           "username": "MicahFisher_"
-        },
-        {
-          "bio": "Assistant Linebackers Coach @ KU #JWEGSTRONG\ud83d\udc9c #RockChalk\ud83c\udf3e\u2764\ufe0f\ud83d\udc99",
-          "followers": 13684,
-          "location": "",
-          "name": "Bobby McMillen",
-          "username": "Coach_MacKU"
         }
       ],
       "handle": "CoachBGasser",
       "label": "Bryan Gasser (GM)",
       "names_pending": false,
-      "snapshot_at": "2026-12-03 23:46",
+      "snapshot_at": "2026-12-07 13:47",
       "tier": "daily"
     },
     {
-      "following_count": 6468,
+      "following_count": 6466,
       "follows": [
         {
           "bio": "Full Tier Sports Agency || NIL & Professional Contract Negotiations with 30+ Years of NFL, NBA, and MLB experience.",
@@ -751,7 +751,7 @@
       "tier": "daily"
     },
     {
-      "following_count": 1823,
+      "following_count": 1822,
       "follows": [
         {
           "bio": "Rush Ends Coach at Michigan State University | #GoGreen",
@@ -1051,8 +1051,22 @@
       "tier": "daily"
     },
     {
-      "following_count": 1214,
+      "following_count": 1216,
       "follows": [
+        {
+          "bio": "THE Ohio State University Safeties",
+          "followers": 41783,
+          "location": "Columbus, OH",
+          "name": "Matt Guerrieri",
+          "username": "MattGuerrieri"
+        },
+        {
+          "bio": "Proud Husband and Father Quarterback Coach @msu_football",
+          "followers": 9450,
+          "location": "East Lansing, MI",
+          "name": "John McNulty",
+          "username": "CoachJ_Mc"
+        },
         {
           "bio": "4\u2b50\ufe0f| | #AGTG | LL30BALL\ud83c\udfe0| One of the best in the nation \u203c\ufe0f|",
           "followers": 8256,
@@ -1178,26 +1192,12 @@
           "location": "Lawrenceburg, IN",
           "name": "Chase McCracken\ud83c\udf1f",
           "username": "_ChaseMcCracken"
-        },
-        {
-          "bio": "28\u2019| Richland high school |MLB/OLB \u2605\u2605\u2605\u2606\u2606 | 4.04 Weighted GPA Honors student | 6\u20192 | 213 | (5-10-5:4.39) Mobile #:817-727-2862 @Royals_FB #C365\u2b55\ufe0f",
-          "followers": 547,
-          "location": "North Richland Hills, TX",
-          "name": "Hunter Yost",
-          "username": "HunterYost24"
-        },
-        {
-          "bio": "6\u20192| 210lbs |c/o 2029 | LB/ATH| Saline Varsity | Rising stars 7v7 | 3.6 GPA | : 734- 356-0914 | #1 LB Mi #6 in Country | 20mph | Multiple D1 offers| 3 sport ath",
-          "followers": 683,
-          "location": "Saline, MI",
-          "name": "Caleb Harris 4\u2b50\ufe0f LB \u201829",
-          "username": "calebharris1290"
         }
       ],
       "handle": "Bullough40",
       "label": "Max Bullough (Co-DC/LB)",
       "names_pending": false,
-      "snapshot_at": "2026-12-06 13:26",
+      "snapshot_at": "2026-12-07 13:47",
       "tier": "daily"
     },
     {
@@ -1351,11 +1351,11 @@
       "tier": "daily"
     },
     {
-      "following_count": 2154,
+      "following_count": 2155,
       "follows": [
         {
           "bio": "Former NFL player & GM Flag Football Enthusiast NFL & Draft Analyst: @CBSSports, @NFLonCBS, @SiriusXMNFL IG: @theadvancereport TikTok: @the.advance.report",
-          "followers": 6051,
+          "followers": 6394,
           "location": "",
           "name": "The Advance Report",
           "username": "advancereport"
@@ -1369,7 +1369,7 @@
         },
         {
           "bio": "@GWUfootball.     business inquiries: @bdnluu",
-          "followers": 848,
+          "followers": 850,
           "location": "Durham, NC",
           "name": "Anthony Mebane jr.",
           "username": "anthony_mebane"
@@ -1497,22 +1497,29 @@
       "handle": "Coach_Bindel",
       "label": "Andrew Bindelglass (Rush Ends)",
       "names_pending": false,
-      "snapshot_at": "2026-12-05 13:31",
+      "snapshot_at": "2026-12-07 13:47",
       "tier": "daily"
     },
     {
-      "following_count": 6943,
+      "following_count": 6944,
       "follows": [
         {
+          "bio": "David Shama is a former sports editor & columnist with local publications. His writing experiences include covering the Vikings, Twins, Timberwolves & Gophers.",
+          "followers": 857,
+          "location": "Minnesota",
+          "name": "David Shama",
+          "username": "DavidShamaMinn"
+        },
+        {
           "bio": "Player Personnel Intern @SanJoseStateFB\u2694\ufe0f | BayArea\ud83c\udf34 | Juco Product\ud83d\udc06 | OSU Rugby Alum\ud83e\uddab |",
-          "followers": 3597,
+          "followers": 3609,
           "location": "Bay Area, CA",
           "name": "KJ",
           "username": "KJSandhu54"
         },
         {
           "bio": "I create best  for you \u2764 Marvel news share",
-          "followers": 24019,
+          "followers": 24016,
           "location": "trun on \ud83d\udd14",
           "name": "Movie Land",
           "username": "Thanx09900"
@@ -1635,19 +1642,12 @@
           "location": "",
           "name": "Tyler Butler-Simpson\ud83d\ude43",
           "username": "TylerButlerSim_"
-        },
-        {
-          "bio": "15 Year NFL Nose Tackle. Faith Family Culture Defensive Line Coach for the Pittsburgh Steelers.",
-          "followers": 58523,
-          "location": "Boulder CO",
-          "name": "domatapeko",
-          "username": "DomataPeko"
         }
       ],
       "handle": "Coach_DeBo46",
       "label": "Winston DeLattiboudere III (DL)",
       "names_pending": false,
-      "snapshot_at": "2026-12-06 13:26",
+      "snapshot_at": "2026-12-07 13:47",
       "tier": "daily"
     },
     {
@@ -1951,25 +1951,25 @@
       "tier": "daily"
     },
     {
-      "following_count": 1066,
+      "following_count": 1067,
       "follows": [
         {
           "bio": "RC/WR Coach @SFCHAWKS_FBALL DB Coach @TeamRockOut_a1 7v7 15u DC 18u Lakeland Lumberjacks 14u Head Coach God,Family,Football LongLiveMama\ud83d\udd4a\ufe0f",
-          "followers": 1699,
+          "followers": 1700,
           "location": "Lakeland, FL",
           "name": "Coach Trell",
           "username": "coachtrending"
         },
         {
           "bio": "Father & Mentor | Special Teams Coordinator \u2022 Recruiting Coordinator \u2022 Linebackers | @Wittfootball | 2022 FB Scoop Rising Star - Minority List",
-          "followers": 14544,
+          "followers": 14635,
           "location": "Springfield, OH",
           "name": "D'Gary Wallace",
           "username": "CoachWallaceDC"
         },
         {
           "bio": "meme your destiny",
-          "followers": 1540,
+          "followers": 1541,
           "location": "Gods Greatest Casino",
           "name": "Dr. Mantis Toboggan MD",
           "username": "MrPowers23"
@@ -2097,11 +2097,11 @@
       "handle": "PoteatCoach",
       "label": "Hank Poteat (CB)",
       "names_pending": false,
-      "snapshot_at": "2026-12-04 13:44",
+      "snapshot_at": "2026-12-07 13:47",
       "tier": "daily"
     },
     {
-      "following_count": 1757,
+      "following_count": 1759,
       "follows": [
         {
           "bio": "Tight Ends Coach at Michigan State University #GoGreen",
@@ -2112,7 +2112,7 @@
         },
         {
           "bio": "3.5 GPA 180 lbs 3\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f RB/SlotWR/DB/LB/KR /Van Wert, OH/VWHS 28\u2019/2 Sport Athlete/4.5 40YD Dash WBL 2nd TEAM/ALL NW DISTRICT RB/Coach Cell (419) 302-3661",
-          "followers": 262,
+          "followers": 261,
           "location": "Van Wert, OH",
           "name": "Xavier Kelly",
           "username": "X_kelly2"
@@ -2126,7 +2126,7 @@
         },
         {
           "bio": "RB, C/O 2028/ 5\u201911\u201d & 195lb Roman Catholic HS Email: tremontgomery33@gmail.com \ud83d\udcf2- 267-328-0608",
-          "followers": 377,
+          "followers": 381,
           "location": "Philadelphia, PA",
           "name": "Tre Montgomery",
           "username": "1Tre_Montgomery"
@@ -2247,22 +2247,29 @@
       "handle": "CoachSpalding_",
       "label": "Devon Spalding (RB)",
       "names_pending": false,
-      "snapshot_at": "2026-12-03 23:46",
+      "snapshot_at": "2026-12-07 13:47",
       "tier": "daily"
     },
     {
-      "following_count": 1263,
+      "following_count": 1264,
       "follows": [
         {
+          "bio": "Official Twitter Account of the Hula Bowl College Football All-Star Game for Myrtle Beach.",
+          "followers": 24817,
+          "location": "",
+          "name": "Hula Bowl",
+          "username": "Hula_Bowl"
+        },
+        {
           "bio": "LAKEWOOD, WA",
-          "followers": 1818,
+          "followers": 1826,
           "location": "",
           "name": "B I G W O R M",
           "username": "RobertsBen8"
         },
         {
           "bio": "class of 2028 GPA 3.5 defense tackle/De/ offense tackle height, 6\u201d4 weight 275 three star \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f number 313-208-9283 email:Coldeli10@icloud.com",
-          "followers": 746,
+          "followers": 745,
           "location": "",
           "name": "elijah willis 3\u2b50\ufe0f",
           "username": "eli5kk_"
@@ -2385,19 +2392,12 @@
           "location": "Princeton University",
           "name": "Brandon Cuevas",
           "username": "CoachCuevas78"
-        },
-        {
-          "bio": "Head Football Coach Lafayette College #RollPards #BEATlehigh",
-          "followers": 32735,
-          "location": "",
-          "name": "John Troxell",
-          "username": "Coach__Trox"
         }
       ],
       "handle": "CoachTabacca",
       "label": "Nick Tabacca (OL)",
       "names_pending": false,
-      "snapshot_at": "2026-12-03 23:46",
+      "snapshot_at": "2026-12-07 13:47",
       "tier": "daily"
     },
     {
@@ -2551,5 +2551,5 @@
       "tier": "daily"
     }
   ],
-  "generated_at": "2026-12-07 01:47"
+  "generated_at": "2026-12-07 13:47"
 }
