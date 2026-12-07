@@ -668,12 +668,20 @@
     "snapshot_at": "2026-12-07 13:47"
   },
   "coachfitz51": {
-    "following_count": 1161,
+    "following_count": 1162,
     "id": "37666026",
     "snapshot": [
       {
+        "bio": "Official Twitter Account of the Hula Bowl College Football All-Star Game for Myrtle Beach.",
+        "followers": 24827,
+        "id": "1167558688208576513",
+        "location": "",
+        "name": "Hula Bowl",
+        "username": "Hula_Bowl"
+      },
+      {
         "bio": "Our Name has Changed. Our Purpose Remains Constant.  A Championship Experience for nearly 600 Student-Athletes.",
-        "followers": 2236,
+        "followers": 2240,
         "id": "33970626",
         "location": "East Lansing, MI",
         "name": "Spartan Athletic Foundation",
@@ -681,7 +689,7 @@
       },
       {
         "bio": "Daily Stock Market Commentary & Charts. Both Long & Short Ideas. Options Writer. Stats, Data, Trends, Streaks, Patterns Recognizer. All Technical Analysis. NFA.",
-        "followers": 636802,
+        "followers": 637222,
         "id": "958217615545049090",
         "location": "",
         "name": "Heisenberg",
@@ -822,17 +830,9 @@
         "location": "St. Louis, MO",
         "name": "Ryan Richmond-McDavis",
         "username": "RyanDMcDavis"
-      },
-      {
-        "bio": "4\u2b50\ufe0f| C/O 2028 | Top 25 OT in the Nation | Des Moines Christian HS | 6\u20196\u201d 285lbs | OT | GPA:3.5 | 23 P4 offers",
-        "followers": 1454,
-        "id": "1819874130692644864",
-        "location": "Urbandale, IA",
-        "name": "Declan Heying",
-        "username": "DeclanH2028"
       }
     ],
-    "snapshot_at": "2026-12-03 23:46"
+    "snapshot_at": "2026-12-07 19:53"
   },
   "coachhawk_5": {
     "following_count": 1182,
