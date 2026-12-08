@@ -1,27 +1,27 @@
 # Newest 20 follows per account
-_Updated 2026-12-08 13:43 UTC_
+_Updated 2026-12-08 19:28 UTC_
 
-## @MSU_Football - Team account (following 1,209)
-1. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
-2. [@__KalebSmith](https://x.com/__KalebSmith) Kaleb “KK” Smith🤹🏽 - Frisco, TX
-3. [@gideongash](https://x.com/gideongash) Gideon Gash 5 ⭐️ ath - Michigan, USA
-4. [@RemyTaylor75](https://x.com/RemyTaylor75) 𝑹𝒆𝒎𝒚 𝑻𝒂𝒚𝒍𝒐𝒓 ✞ - Delaware 
-5. [@Chiefs](https://x.com/Chiefs) Kansas City Chiefs - 1 Arrowhead Drive
-6. [@danbart3](https://x.com/danbart3) Dan Bartholomae - East Lansing, MI
-7. [@DarelleCochran](https://x.com/DarelleCochran) Darelle “Rell” Cochran
-8. [@outlandtrophy](https://x.com/outlandtrophy) Outland Trophy - Dallas, TX
-9. [@jojohawkins26](https://x.com/jojohawkins26) Josiah Hawkins - California, USA
-10. [@jonpalumbo](https://x.com/jonpalumbo) Jon Palumbo - Lexington, KY
-11. [@Cover3Podcast](https://x.com/Cover3Podcast) Cover 3 Podcast - CBSSports.com
-12. [@kennysoaresjr](https://x.com/kennysoaresjr) Kenny Soares Jr - Connecticut, USA
-13. [@DonSpillers14](https://x.com/DonSpillers14) Don Spillers lll 4⭐️ - Detroit, MI
-14. [@jschmidt39](https://x.com/jschmidt39) Jacob Schmidt - East Lansing, MI
-15. [@ryanpankey44](https://x.com/ryanpankey44) RYAN PANKEY ‘27 - MONTROSE, CO
-16. [@zachforbish4](https://x.com/zachforbish4) Zach Forbish - Frisco, TX
-17. [@KannehLawrence](https://x.com/KannehLawrence) Lawrence Kanneh - Whitehall, OH
-18. [@CordaroParham1](https://x.com/CordaroParham1) Cordaro shyne Parham (pops) - Atlanta, GA
-19. [@HenrySakalas](https://x.com/HenrySakalas) Henry Sakalas
-20. [@MatthewBrady007](https://x.com/MatthewBrady007) Matthew Brady - Bloomington, IL
+## @MSU_Football - Team account (following 1,210)
+1. [@CedWilliamsjr_](https://x.com/CedWilliamsjr_) Cedric Williams Jr. - Canton,MI
+2. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
+3. [@__KalebSmith](https://x.com/__KalebSmith) Kaleb “KK” Smith🤹🏽 - Frisco, TX
+4. [@gideongash](https://x.com/gideongash) Gideon Gash 5 ⭐️ ath - Michigan, USA
+5. [@RemyTaylor75](https://x.com/RemyTaylor75) 𝑹𝒆𝒎𝒚 𝑻𝒂𝒚𝒍𝒐𝒓 ✞ - Delaware 
+6. [@Chiefs](https://x.com/Chiefs) Kansas City Chiefs - 1 Arrowhead Drive
+7. [@danbart3](https://x.com/danbart3) Dan Bartholomae - East Lansing, MI
+8. [@DarelleCochran](https://x.com/DarelleCochran) Darelle “Rell” Cochran
+9. [@outlandtrophy](https://x.com/outlandtrophy) Outland Trophy - Dallas, TX
+10. [@jojohawkins26](https://x.com/jojohawkins26) Josiah Hawkins - California, USA
+11. [@jonpalumbo](https://x.com/jonpalumbo) Jon Palumbo - Lexington, KY
+12. [@Cover3Podcast](https://x.com/Cover3Podcast) Cover 3 Podcast - CBSSports.com
+13. [@kennysoaresjr](https://x.com/kennysoaresjr) Kenny Soares Jr - Connecticut, USA
+14. [@DonSpillers14](https://x.com/DonSpillers14) Don Spillers lll 4⭐️ - Detroit, MI
+15. [@jschmidt39](https://x.com/jschmidt39) Jacob Schmidt - East Lansing, MI
+16. [@ryanpankey44](https://x.com/ryanpankey44) RYAN PANKEY ‘27 - MONTROSE, CO
+17. [@zachforbish4](https://x.com/zachforbish4) Zach Forbish - Frisco, TX
+18. [@KannehLawrence](https://x.com/KannehLawrence) Lawrence Kanneh - Whitehall, OH
+19. [@CordaroParham1](https://x.com/CordaroParham1) Cordaro shyne Parham (pops) - Atlanta, GA
+20. [@HenrySakalas](https://x.com/HenrySakalas) Henry Sakalas
 
 ## @coachfitz51 - Pat Fitzgerald (HC) (following 1,162)
 1. [@Hula_Bowl](https://x.com/Hula_Bowl) Hula Bowl

@@ -2505,12 +2505,20 @@
     "snapshot_at": "2026-12-03 23:46"
   },
   "msu_football": {
-    "following_count": 1209,
+    "following_count": 1210,
     "id": "33587536",
     "snapshot": [
       {
-        "bio": "class of 27 ATH safety/qb 6\u20192 180 GPA:3.2 dual sport athlete 1x state qualifying mae c Jemison highschool Huntsville al #2569445874 @TcalBip coach cal",
-        "followers": 711,
+        "bio": "@MSU_football RB",
+        "followers": 642,
+        "id": "1466916305181814788",
+        "location": "Canton,MI",
+        "name": "Cedric Williams Jr.",
+        "username": "CedWilliamsjr_"
+      },
+      {
+        "bio": "class of 27 ATH safety/qb 6\u20192 180 GPA:3.2 dual sport athlete 1x state qualifying mae c Jemison highschool Huntsville al  @TcalBip coach cal",
+        "followers": 707,
         "id": "1811901287232897025",
         "location": "Huntsville, AL",
         "name": "3\u2b50\ufe0f Xavier teague",
@@ -2518,7 +2526,7 @@
       },
       {
         "bio": "Playmaker @MSU_Football",
-        "followers": 1342,
+        "followers": 1341,
         "id": "961742693322936320",
         "location": "Frisco, TX",
         "name": "Kaleb \u201cKK\u201d Smith\ud83e\udd39\ud83c\udffd",
@@ -2659,17 +2667,9 @@
         "location": "",
         "name": "Henry Sakalas",
         "username": "HenrySakalas"
-      },
-      {
-        "bio": "4\u2b50\ufe0f LB | 6\u20194 220 | @MSU_Football commit Business Inquiries: @tpovs",
-        "followers": 2681,
-        "id": "1616295492551417862",
-        "location": "Bloomington, IL",
-        "name": "Matthew Brady",
-        "username": "MatthewBrady007"
       }
     ],
-    "snapshot_at": "2026-12-05 19:22"
+    "snapshot_at": "2026-12-08 19:28"
   },
   "poteatcoach": {
     "following_count": 1066,
