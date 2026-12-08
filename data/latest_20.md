@@ -1,5 +1,5 @@
 # Newest 20 follows per account
-_Updated 2026-12-08 01:46 UTC_
+_Updated 2026-12-08 13:43 UTC_
 
 ## @MSU_Football - Team account (following 1,209)
 1. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
@@ -67,7 +67,7 @@ _Updated 2026-12-08 01:46 UTC_
 19. [@JustinThind](https://x.com/JustinThind) Justin Thind - Metro Detroit
 20. [@MicahFisher_](https://x.com/MicahFisher_) Micah Fisher 3⭐️ DB
 
-## @MalikGill5 - Malik Gill (Dir. Recruiting Comms) (following 6,466)
+## @MalikGill5 - Malik Gill (Dir. Recruiting Comms) (following 6,463)
 1. [@youngbucksport](https://x.com/youngbucksport) Young Buck Sports Management - Miami, FL & Scottsdale, AZ 
 2. [@Brady_Reeves18](https://x.com/Brady_Reeves18) Brady Reeves Class of 2028 | Tight End | D-End - Cottage Grove, MN
 3. [@TyrellJohnsonJr](https://x.com/TyrellJohnsonJr) Tyrell Johnson Jr. - St Louis, MO
@@ -221,7 +221,7 @@ _Updated 2026-12-08 01:46 UTC_
 19. [@CoachBizz](https://x.com/CoachBizz) Nick Bizzieri - Chicago, IL
 20. [@HalstedB3ll](https://x.com/HalstedB3ll) Halsted Bell 2028 #7 DE in IL - Chicago, IL
 
-## @Coach_DeBo46 - Winston DeLattiboudere III (DL) (following 6,944)
+## @Coach_DeBo46 - Winston DeLattiboudere III (DL) (following 6,943)
 1. [@DavidShamaMinn](https://x.com/DavidShamaMinn) David Shama - Minnesota
 2. [@KJSandhu54](https://x.com/KJSandhu54) KJ - Bay Area, CA
 3. [@Thanx09900](https://x.com/Thanx09900) Movie Land - trun on 🔔
@@ -287,7 +287,7 @@ _Updated 2026-12-08 01:46 UTC_
 19. [@L_Echelberry5](https://x.com/L_Echelberry5) Landon Echelberry - Oregon , OH
 20. [@MotownKurtis](https://x.com/MotownKurtis) Kurt Richardson - L-Town SoFlo Motown Nashvegas
 
-## @PoteatCoach - Hank Poteat (CB) (following 1,067)
+## @PoteatCoach - Hank Poteat (CB) (following 1,066)
 1. [@coachtrending](https://x.com/coachtrending) Coach Trell - Lakeland, FL
 2. [@CoachWallaceDC](https://x.com/CoachWallaceDC) D'Gary Wallace - Springfield, OH
 3. [@MrPowers23](https://x.com/MrPowers23) Dr. Mantis Toboggan MD - Gods Greatest Casino
@@ -309,7 +309,7 @@ _Updated 2026-12-08 01:46 UTC_
 19. [@xavier_bowman09](https://x.com/xavier_bowman09) 4⭐️DB Xavier Bowman - Knoxville,TN
 20. [@_DDenkins](https://x.com/_DDenkins) Dailon Denkins 4⭐️
 
-## @CoachSpalding_ - Devon Spalding (RB) (following 1,759)
+## @CoachSpalding_ - Devon Spalding (RB) (following 1,758)
 1. [@CoachWozniakTE](https://x.com/CoachWozniakTE) Brian Wozniak - East Lansing, MI
 2. [@X_kelly2](https://x.com/X_kelly2) Xavier Kelly - Van Wert, OH
 3. [@caselord2](https://x.com/caselord2) Case (IV) Lord
