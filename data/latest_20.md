@@ -1,5 +1,5 @@
 # Newest 20 follows per account
-_Updated 2026-12-09 14:11 UTC_
+_Updated 2026-12-09 19:30 UTC_
 
 ## @MSU_Football - Team account (following 1,209)
 1. [@CedWilliamsjr_](https://x.com/CedWilliamsjr_) Cedric Williams Jr. - Canton,MI
