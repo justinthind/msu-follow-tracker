@@ -835,7 +835,7 @@
     "snapshot_at": "2026-12-07 19:53"
   },
   "coachhawk_5": {
-    "following_count": 1182,
+    "following_count": 1181,
     "id": "1219078643001020417",
     "snapshot": [
       {
@@ -1169,7 +1169,7 @@
     "snapshot_at": "2026-12-03 23:46"
   },
   "coachspalding_": {
-    "following_count": 1758,
+    "following_count": 1757,
     "id": "1918210237",
     "snapshot": [
       {
@@ -1670,12 +1670,20 @@
     "snapshot_at": "2026-12-05 13:31"
   },
   "ja_adams06": {
-    "following_count": 4452,
+    "following_count": 4453,
     "id": "1265149627",
     "snapshot": [
       {
+        "bio": "DB @ North Carolina Central University 6\u20192 210 Business Inquiries: @agent_leeyard @_mavericksports",
+        "followers": 617,
+        "id": "1139969969679212545",
+        "location": "York, SC",
+        "name": "Ayden Davis",
+        "username": "AydenDavis03"
+      },
+      {
         "bio": "Class of 2027 | \u2730\u2730\u2730 Linebacker | Prince Avenue Christian School | @Herdfb Commit  | Joshua 1:9 | @CSETalent",
-        "followers": 925,
+        "followers": 926,
         "id": "1293290351516692488",
         "location": "Athens, GA",
         "name": "Colin Durning",
@@ -1683,7 +1691,7 @@
       },
       {
         "bio": "Class of 2028 | 4.0 GPA\ud83d\udcda | ATH | 6\u2019 185 LBs |11.2 100m | 4.62 40yd | Indian Land HS, SC | \ud83d\udcf2206-939-3061 | Focused on the Process.",
-        "followers": 126,
+        "followers": 127,
         "id": "1964705520671191040",
         "location": "Fort Mill, SC",
         "name": "Maxwell Curry",
@@ -1824,17 +1832,9 @@
         "location": "London, England",
         "name": "5 \u2b50 Ethan Christie",
         "username": "EthanChris25012"
-      },
-      {
-        "bio": "C/O 2029 | #2/FS/PR/KR \ud83c\udfc8 | SG \ud83c\udfc0 | Brighton HS (MI) | 3.84 GPA | 6\u20192\u201d/180lbs | \ud83d\udcf2 248-468-5587 | IG: lmoore2029 | Moore.logan0522@gmail.com",
-        "followers": 164,
-        "id": "1857787823752974337",
-        "location": "Brighton, MI",
-        "name": "Logan Moore",
-        "username": "LoganM2029"
       }
     ],
-    "snapshot_at": "2026-12-03 23:46"
+    "snapshot_at": "2026-12-09 14:11"
   },
   "joes_rossi": {
     "following_count": 1799,
@@ -2004,7 +2004,7 @@
     "snapshot_at": "2026-12-03 23:46"
   },
   "levarwoods": {
-    "following_count": 1822,
+    "following_count": 1821,
     "id": "26148765",
     "snapshot": [
       {
@@ -2171,9 +2171,105 @@
     "snapshot_at": "2026-12-03 23:46"
   },
   "malikgill5": {
-    "following_count": 6463,
+    "following_count": 6473,
     "id": "867514285152509953",
     "snapshot": [
+      {
+        "bio": "God First!! Family Forever!! | Owner of Agency 1 Sports | NFL Agent | Built on Faith. Driven by Purpose. | #AutismDad \ud83d\udc99 #HeatNation",
+        "followers": 2490,
+        "id": "313427823",
+        "location": "Miami",
+        "name": "Ron Butler",
+        "username": "Agentbutler1"
+      },
+      {
+        "bio": "Director of Recruiting @OleMissFB #ComeToTheSip",
+        "followers": 8591,
+        "id": "1067153511723470859",
+        "location": "",
+        "name": "Mackenzie Ray",
+        "username": "mackenzie_ray6"
+      },
+      {
+        "bio": "Director of Recruiting Operations @vol_football \ud83c\udf4a",
+        "followers": 6057,
+        "id": "1356249144399167492",
+        "location": "Knoxville, TN",
+        "name": "Janae Simmonds",
+        "username": "JanaeSimmonds"
+      },
+      {
+        "bio": "Director of Player Personnel / NFL Liaison @OleMissFB | USC Alum",
+        "followers": 5490,
+        "id": "1401974023563603969",
+        "location": "",
+        "name": "Jai Choudhary",
+        "username": "Jai_Choudhary1"
+      },
+      {
+        "bio": "General Manager @gatorsfb\ud83d\udc0a",
+        "followers": 5047,
+        "id": "2012969360764100608",
+        "location": "",
+        "name": "Dave Caldwell",
+        "username": "GM_DaveCaldwell"
+      },
+      {
+        "bio": "General Manager of Football University of Wisconsin",
+        "followers": 179,
+        "id": "2083304720886640640",
+        "location": "Madison, Wisconsin",
+        "name": "Morocco Brown",
+        "username": "MoroccoBrown48"
+      },
+      {
+        "bio": "Director of Player Personnel & Scouting @AuburnFootball",
+        "followers": 23589,
+        "id": "2746793782",
+        "location": "Auburn, AL",
+        "name": "Alex Fagan",
+        "username": "alexmfagan"
+      },
+      {
+        "bio": "Associate General Manager @Temple_FB | A product of God\u2019s grace | 2023 @Rivals B1G Up Next",
+        "followers": 70877,
+        "id": "871196759095205888",
+        "location": "City of Brotherly Love",
+        "name": "Khalil Ahmad",
+        "username": "CoachAhmadTUFF"
+      },
+      {
+        "bio": "Michigan born (616) to the 734, now 517. Avid MSU Fan. est. 95. #SpartanDwags Go GREEN",
+        "followers": 100,
+        "id": "879762284993761282",
+        "location": "Eaton Rapids, MI",
+        "name": "CFC",
+        "username": "CaseyFCarruthe1"
+      },
+      {
+        "bio": "Co-Founder Ecos Group l God is so awesome \ud83d\ude4f\ud83c\udfff",
+        "followers": 10250,
+        "id": "450209872",
+        "location": "Dallas, TX",
+        "name": "Rawleigh III",
+        "username": "The3rdRawleigh"
+      },
+      {
+        "bio": "Sports Representation, Management & Marketing | Licensed Sports Agents | @DanLaForestFB | @JohnGarcia_Jr | @tylerlaberis | @RonnieBitman | #TeamCounsel",
+        "followers": 1450,
+        "id": "1677631864150917121",
+        "location": "Lake Mary, FL",
+        "name": "Influencer Counsel",
+        "username": "TeamCounsel"
+      },
+      {
+        "bio": "NIL Agent @_AthleteFactory | Indiana University",
+        "followers": 358,
+        "id": "2060449098851893250",
+        "location": "",
+        "name": "Matt Novello",
+        "username": "_MattNovello"
+      },
       {
         "bio": "Full Tier Sports Agency || NIL & Professional Contract Negotiations with 30+ Years of NFL, NBA, and MLB experience.",
         "followers": 1178,
@@ -2237,108 +2333,12 @@
         "location": "Columbus, OH",
         "name": "CJ Barnett",
         "username": "Barnett_OSU"
-      },
-      {
-        "bio": "@GWUfootball.     business inquiries: @bdnluu",
-        "followers": 849,
-        "id": "1256822840407601153",
-        "location": "Durham, NC",
-        "name": "Anthony Mebane jr.",
-        "username": "anthony_mebane"
-      },
-      {
-        "bio": "Class of 2030 Hight 6\u20192 Weight 180 ATH @ Central Catholic  Wingspan 6\u20196",
-        "followers": 224,
-        "id": "1595560561592377344",
-        "location": "Toledo, OH",
-        "name": "TroyYharbrough",
-        "username": "Troyyharbough"
-      },
-      {
-        "bio": "2031 OL/DL | DeWitt Football | 6'4\" 245 lbs | 4.0 GPA | Honor Society.",
-        "followers": 177,
-        "id": "2070695742054801408",
-        "location": "DeWitt, MI",
-        "name": "Gavin Wethy",
-        "username": "GavinWethy"
-      },
-      {
-        "bio": "Bishop McDevitt 28\u2019 | Football & Basketball | 6\u20196\u201d 215lbs | Tight End & Receiver / Forward | 3.8 GPA | #814-603-4771 | 3 D1 \ud83c\udd7e\ufe0f",
-        "followers": 239,
-        "id": "1371544619637477382",
-        "location": "DuBois, PA",
-        "name": "Thacher Hanzely",
-        "username": "ThacherHanzely"
-      },
-      {
-        "bio": "Aiden Garrett, Class of 2029 | Slot WR At Martin Luther King Jr. Senior High child of God aidengar81510@gmail.com",
-        "followers": 58,
-        "id": "1808163505331130368",
-        "location": "Southfield, MI",
-        "name": "Aiden Garrett",
-        "username": "Aiden_Garrett14"
-      },
-      {
-        "bio": "||class of 2029 LB/RB||3.6 gpa||6\u20191, 200lbs||Logan elm braves, Circleville Ohio||#8|| kyler.gummoe@icloud.com phone#740-542-1023",
-        "followers": 13,
-        "id": "2016584907577827328",
-        "location": "",
-        "name": "Kyler Gummoe",
-        "username": "kylergummoe"
-      },
-      {
-        "bio": "Columbus East High C/O '28 | WR, 6\u20191 170 | 3.0 GPA | szn stats: 46 Rec/ 775 Yds/ 16.8 YPC | Contacts: jacksonmill2009@gmail.com | 930-220-8434 @CoachTCampbell",
-        "followers": 5,
-        "id": "1991275216845303810",
-        "location": "",
-        "name": "Jackson Miller",
-        "username": "JacksonMilij"
-      },
-      {
-        "bio": "Oak Glen Bears 2027 \ud83c\udfc8. \ud83c\udfc0. \u26bd\ufe0f. \u26be\ufe0f. 6\u20195 190Lbs. WR, CB, K. TE 4.1 GPA 1st Team All-OVAC \u26bd\ufe0f. Striker/Mid- Fielder. \ud83c\udfc8MaxPreps player of the year K Jeremiah 29:11",
-        "followers": 215,
-        "id": "1485276018281693187",
-        "location": "New Cumberland, WV ",
-        "name": "Chasehartung_3",
-        "username": "Chasehartung43"
-      },
-      {
-        "bio": "class of 2028 || 5\u201910|160| CB/FREE SAF ||3.2 GPA|| WITHROW UNIVERSITY HIGH School(OH) #AGTG || HC:@CoachBerry3211 || 513-356-1807",
-        "followers": 194,
-        "id": "1679877724087697408",
-        "location": "Cincinnati, OH",
-        "name": "DMaurie Riley",
-        "username": "__maurieriley6"
-      },
-      {
-        "bio": "FAIRFIELD HIGH SCHOOL| QB,S| 5\u20199 160lbs| C/O 2030| jacksondavenport123@gmail.com|4.0gpa",
-        "followers": 6,
-        "id": "1754838432319250432",
-        "location": "",
-        "name": "Jackson Davenport",
-        "username": "Jackson32573156"
-      },
-      {
-        "bio": "28\u2019 | 5\u201911 170lbs | cornerback | Waubonsie Valley High School (8A) (IL) 2 sport athlete| 40 4.55| cell phone: 219-407-4136 | email: 4xghosty@gmail.com",
-        "followers": 41,
-        "id": "1971256499847524353",
-        "location": "",
-        "name": "AARON \u201cSLIM\u201d MILLER JR",
-        "username": "AaronJrCB"
-      },
-      {
-        "bio": "NHS CO'29|| Athlete CB/Wr || 6'3 175 Ibs || 219-201-9397|| josiah_bass@yahoo.com|| HC John Hebert 317-372-8797|| https://t.co/RnkWbbcP4l",
-        "followers": 78,
-        "id": "1755078348047290368",
-        "location": "Noblesville, IN",
-        "name": "Josiah Bass",
-        "username": "bass_josiah"
       }
     ],
-    "snapshot_at": "2026-12-06 13:26"
+    "snapshot_at": "2026-12-09 14:11"
   },
   "motownkurtis": {
-    "following_count": 1899,
+    "following_count": 1898,
     "id": "199446521",
     "snapshot": [
       {
@@ -2505,7 +2505,7 @@
     "snapshot_at": "2026-12-03 23:46"
   },
   "msu_football": {
-    "following_count": 1210,
+    "following_count": 1209,
     "id": "33587536",
     "snapshot": [
       {
