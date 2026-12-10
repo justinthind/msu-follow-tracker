@@ -1,11 +1,11 @@
 {
   "accounts": [
     {
-      "following_count": 1208,
+      "following_count": 1209,
       "follows": [
         {
           "bio": "@MSU_football RB",
-          "followers": 642,
+          "followers": 644,
           "location": "Canton,MI",
           "name": "Cedric Williams Jr.",
           "username": "CedWilliamsjr_"
@@ -147,7 +147,7 @@
       "handle": "MSU_Football",
       "label": "Team account",
       "names_pending": false,
-      "snapshot_at": "2026-12-08 19:28",
+      "snapshot_at": "2026-12-10 19:54",
       "tier": "high"
     },
     {
@@ -2551,5 +2551,5 @@
       "tier": "daily"
     }
   ],
-  "generated_at": "2026-12-10 14:17"
+  "generated_at": "2026-12-10 19:54"
 }
