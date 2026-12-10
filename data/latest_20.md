@@ -1,7 +1,7 @@
 # Newest 20 follows per account
-_Updated 2026-12-09 19:30 UTC_
+_Updated 2026-12-10 02:13 UTC_
 
-## @MSU_Football - Team account (following 1,209)
+## @MSU_Football - Team account (following 1,208)
 1. [@CedWilliamsjr_](https://x.com/CedWilliamsjr_) Cedric Williams Jr. - Canton,MI
 2. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
 3. [@__KalebSmith](https://x.com/__KalebSmith) Kaleb “KK” Smith🤹🏽 - Frisco, TX
