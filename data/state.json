@@ -1,19 +1,27 @@
 {
   "bullough40": {
-    "following_count": 1218,
+    "following_count": 1219,
     "id": "384125928",
     "snapshot": [
       {
+        "bio": "LB @UAlbanyFootball | First Team All-CAA \ud835\udc01\ud835\udc2e\ud835\udc2c\ud835\udc22\ud835\udc27\ud835\udc1e\ud835\udc2c\ud835\udc2c \ud835\udc08\ud835\udc27\ud835\udc2a\ud835\udc2e\ud835\udc22\ud835\udc2b\ud835\udc1e\ud835\udc2c \ud835\udc02\ud835\udc28\ud835\udc27\ud835\udc2d\ud835\udc1a\ud835\udc1c\ud835\udc2d: \ud835\udc23\ud835\udc1e\ud835\udc2b\ud835\udc1e\ud835\udc26\ud835\udc32@\ud835\udc23\ud835\udc25\ud835\udc2c\ud835\udc29\ud835\udc28\ud835\udc2b\ud835\udc2d\ud835\udc2c\ud835\udc1a\ud835\udc20\ud835\udc1e\ud835\udc27\ud835\udc1c\ud835\udc32.\ud835\udc1c\ud835\udc28\ud835\udc26",
+        "followers": 610,
+        "id": "796001398651518976",
+        "location": "",
+        "name": "Dillon Dunathan",
+        "username": "Dillon_Dunathan"
+      },
+      {
         "bio": "Owner of @DraftDiamonds LLC and https://t.co/jxLEJNRenA #TeamJesus Author of #Prevailed #BillsMafia",
-        "followers": 10427,
+        "followers": 10426,
         "id": "60217242",
         "location": "Leesburg, Florida",
         "name": "Damond Talbot",
         "username": "DamondTalbot"
       },
       {
-        "bio": "#1 2029 Linebacker in DMV | 4 \u2b50\ufe0f | SJC | DM(V) |  Mark 9:23",
-        "followers": 1184,
+        "bio": "#1 2029 Linebacker in DMV | 4 \u2b50\ufe0f | SJC | 6\u20192 |215  Mark 9:23",
+        "followers": 1189,
         "id": "1405695300312969220",
         "location": "Fredericksburg, VA",
         "name": "DJ Butler",
@@ -154,17 +162,9 @@
         "location": "",
         "name": "Ortege Jenkins",
         "username": "OrtegeJenkins16"
-      },
-      {
-        "bio": "4\u2b50\ufe0f Phs C/O 2028 6\u20192 205 EDGE/LB B/315 S/500 Number: (224) 349-2202 Email: Eliazegbe80@gmail.com",
-        "followers": 586,
-        "id": "1899252387530821632",
-        "location": "Palatine, IL",
-        "name": "EliazEgbe 4\u2b50\ufe0f",
-        "username": "EliazEgbe"
       }
     ],
-    "snapshot_at": "2026-12-10 14:17"
+    "snapshot_at": "2026-12-12 13:45"
   },
   "coach_bindel": {
     "following_count": 2159,
@@ -334,9 +334,33 @@
     "snapshot_at": "2026-12-11 14:04"
   },
   "coach_debo46": {
-    "following_count": 6943,
+    "following_count": 6944,
     "id": "2323125874",
     "snapshot": [
+      {
+        "bio": "Defensive Coordinator @ Charleston Southern University - Opinions are my own",
+        "followers": 8511,
+        "id": "993840681859911681",
+        "location": "Charleston, SC",
+        "name": "Antonio Rodriguez",
+        "username": "Coach_AntRod"
+      },
+      {
+        "bio": "@laasportsent",
+        "followers": 39,
+        "id": "2008058469635735552",
+        "location": "",
+        "name": "niccovocaturo",
+        "username": "niccovocaturo"
+      },
+      {
+        "bio": "#10 \u2022 C/o 2028 \u2022 ATH \u2022 6\u20195\u201d 210 lbs \u2022 Suitland High School (MD) #FTR",
+        "followers": 380,
+        "id": "2001115883230404609",
+        "location": "",
+        "name": "Dominic Johnson",
+        "username": "Heyynoww10"
+      },
       {
         "bio": "LSCHS | 6\u20196 220lbs | Defensive End/Tight End |\u201828 | PA | ig: larry_brown | 3\u2b50\ufe0f Number: 267-746-1841 Personal Email: lbrownjr342@gmail.com",
         "followers": 263,
@@ -472,36 +496,12 @@
         "location": "Silver Spring, MD",
         "name": "Donovan Moyer",
         "username": "DonovanMoyer_"
-      },
-      {
-        "bio": "Every coach has connections. Find out how they all tie together. Created by @MikeBbent",
-        "followers": 1350,
-        "id": "2030839283771129856",
-        "location": "",
-        "name": "Coaching Ties",
-        "username": "CoachingTies"
-      },
-      {
-        "bio": "Father of Anthony, Bella, & Nicky; Husband; Son; Brother; Physical Therapist; retired HS Football Coach; & Terp 4 Life!",
-        "followers": 774,
-        "id": "235696776",
-        "location": "Ellicott City, MD",
-        "name": "Tooch43",
-        "username": "Tooch43"
-      },
-      {
-        "bio": "Recruiting Reporter @Auundercover  2018-26: @SacHornetsFB @FSUfootball, @cusefootball & @oregonfootball  2005-17: @247Sports & @rivals",
-        "followers": 37783,
-        "id": "1021808393403678721",
-        "location": "Auburn, AL",
-        "name": "RyanBartow",
-        "username": "RyanBartow"
       }
     ],
-    "snapshot_at": "2026-12-10 14:17"
+    "snapshot_at": "2026-12-12 13:45"
   },
   "coachbgasser": {
-    "following_count": 2202,
+    "following_count": 2201,
     "id": "37493847",
     "snapshot": [
       {
@@ -1336,7 +1336,7 @@
     "snapshot_at": "2026-12-07 13:47"
   },
   "coachtabacca": {
-    "following_count": 1265,
+    "following_count": 1264,
     "id": "632027832",
     "snapshot": [
       {
@@ -1503,7 +1503,7 @@
     "snapshot_at": "2026-12-11 14:04"
   },
   "coachwozniakte": {
-    "following_count": 1853,
+    "following_count": 1852,
     "id": "381009331",
     "snapshot": [
       {
@@ -1670,7 +1670,7 @@
     "snapshot_at": "2026-12-10 14:17"
   },
   "ja_adams06": {
-    "following_count": 4453,
+    "following_count": 4452,
     "id": "1265149627",
     "snapshot": [
       {
@@ -2004,7 +2004,7 @@
     "snapshot_at": "2026-12-11 14:04"
   },
   "levarwoods": {
-    "following_count": 1823,
+    "following_count": 1822,
     "id": "26148765",
     "snapshot": [
       {
@@ -2171,12 +2171,28 @@
     "snapshot_at": "2026-12-11 14:04"
   },
   "malikgill5": {
-    "following_count": 6478,
+    "following_count": 6480,
     "id": "867514285152509953",
     "snapshot": [
       {
+        "bio": "Assistant HC/RB Coach Detroit Lions",
+        "followers": 10624,
+        "id": "1720887493",
+        "location": "Detroit, MI",
+        "name": "Scottie Montgomery",
+        "username": "ScottieMo_Coach"
+      },
+      {
+        "bio": "NFLPA Agent - WIN Sports  jvanfulpen@winsg.com",
+        "followers": 1384,
+        "id": "24889566",
+        "location": "N 42\u00b056' 0'' / W 85\u00b032' 0''",
+        "name": "Justin VanFulpen",
+        "username": "jvanfulpen"
+      },
+      {
         "bio": "Father of three beautiful kids (Britton, Madden, & Baylor), and engaged to Abbey Pett",
-        "followers": 43767,
+        "followers": 43769,
         "id": "3805109413",
         "location": "Detroit, MI",
         "name": "Chris Calley",
@@ -2184,7 +2200,7 @@
       },
       {
         "bio": "BUILT TO WIN. #WINSG",
-        "followers": 1849,
+        "followers": 1852,
         "id": "1914051173264588800",
         "location": "",
         "name": "Win Sports Group",
@@ -2317,25 +2333,9 @@
         "location": "Cottage Grove, MN",
         "name": "Brady Reeves Class of 2028 | Tight End | D-End",
         "username": "Brady_Reeves18"
-      },
-      {
-        "bio": "HT: 6\u20191\u201d | WS: 6\u20197\u201d | 186 lbs | CB | C/O 2028 | Lift for Life Academy | Head Coach: @tony_woolfolk | NCAA ID: 2603855413 | Cell: (314) 598 - 5353",
-        "followers": 703,
-        "id": "1617608598011449359",
-        "location": "St Louis, MO",
-        "name": "Tyrell Johnson Jr.",
-        "username": "TyrellJohnsonJr"
-      },
-      {
-        "bio": "Lawrence Diggs III Bishop McNamara High School Class of 2028 6\u20193 185 DB Instagram: boogie7kk Cell: 240 305 1961 Email: lawrence.diggs@student.bmhs.org 3\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
-        "followers": 548,
-        "id": "1865500662622048257",
-        "location": "Clinton, MD",
-        "name": "Lawrence Diggs \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
-        "username": "lawrence_diggs4"
       }
     ],
-    "snapshot_at": "2026-12-11 14:04"
+    "snapshot_at": "2026-12-12 13:45"
   },
   "motownkurtis": {
     "following_count": 1899,
