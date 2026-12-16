@@ -301,18 +301,25 @@
       "tier": "high"
     },
     {
-      "following_count": 2201,
+      "following_count": 2202,
       "follows": [
         {
+          "bio": "nfl agent @Athletesfirst",
+          "followers": 251,
+          "location": "",
+          "name": "Reza Hesam",
+          "username": "RezaHesam_"
+        },
+        {
           "bio": "LB @cusefootball Business Inquiries: TeamDappolonia@excelsm.com",
-          "followers": 712,
+          "followers": 725,
           "location": "Pittsburgh, PA",
           "name": "Chris Dappolonia",
           "username": "Chris_Dapp05"
         },
         {
           "bio": "Big men run the game. We run their business. Trench specialists. 28+ yrs in the room. Better Play = Better Pay. | https://t.co/AU6nfMDphm",
-          "followers": 18338,
+          "followers": 18410,
           "location": "Tampa, FL",
           "name": "Greg Frey",
           "username": "Coach_G_Frey"
@@ -435,41 +442,48 @@
           "location": "Metro Detroit",
           "name": "Justin Thind",
           "username": "JustinThind"
-        },
-        {
-          "bio": "Hilliard Bradley OH \u201828 | 3 \u2b50\ufe0f Safety/Nickel | 5\u201910 190| GPA-3.4 | 10.75 100m https://t.co/7dE2qPn5Sm | 14 D1 Offers | All State | Cell-380-799-0412",
-          "followers": 529,
-          "location": "",
-          "name": "Micah Fisher 3\u2b50\ufe0f DB",
-          "username": "MicahFisher_"
         }
       ],
       "handle": "CoachBGasser",
       "label": "Bryan Gasser (GM)",
       "names_pending": false,
-      "snapshot_at": "2026-12-07 13:47",
+      "snapshot_at": "2026-12-16 13:24",
       "tier": "daily"
     },
     {
-      "following_count": 6491,
+      "following_count": 6494,
       "follows": [
         {
+          "bio": "6\u20192|170 pounds | ATH Lift for Life Class of 29 | | GPA-3.3 | contact information 314-643-4010 tristenshort9@gmail.com",
+          "followers": 213,
+          "location": "St Louis, MO",
+          "name": "Tristen Short",
+          "username": "TristenSho34694"
+        },
+        {
+          "bio": "class of 2028 .Roseville high school have a 3.2 GPA .6\u20191 185 WR DB https://t.co/QuoAsCMpWH RiccoCrudup@gmail.com contact 5865713424 Hudl https://t.co/0l40JnaYa8",
+          "followers": 164,
+          "location": "Warren, MI",
+          "name": "RiccoCrudup",
+          "username": "RiccoCrudup"
+        },
+        {
           "bio": "2028 DL | Detroit Catholic Central (MI) 6' 3\" 240 lbs | 4.0 GPA | HC @jcessante | NCAA ID 2609178168 | :https://t.co/Uh8JAzNgoH",
-          "followers": 89,
+          "followers": 90,
           "location": "",
           "name": "Kevin Schandevel",
           "username": "KevinSchandy1"
         },
         {
           "bio": "@MSU_Football Video Student",
-          "followers": 139,
+          "followers": 140,
           "location": "",
           "name": "Drew Bandilla",
           "username": "andrew_bandilla"
         },
         {
           "bio": "Mostly on Instagram: @Thebigmadonski GABOS",
-          "followers": 1025,
+          "followers": 1026,
           "location": "",
           "name": "The Big Madonski",
           "username": "BigMadonski"
@@ -578,31 +592,24 @@
           "location": "Miami",
           "name": "Ron Butler",
           "username": "Agentbutler1"
-        },
-        {
-          "bio": "Director of Recruiting @OleMissFB #ComeToTheSip",
-          "followers": 8593,
-          "location": "",
-          "name": "Mackenzie Ray",
-          "username": "mackenzie_ray6"
-        },
-        {
-          "bio": "Director of Recruiting Operations @vol_football \ud83c\udf4a",
-          "followers": 6061,
-          "location": "Knoxville, TN",
-          "name": "Janae Simmonds",
-          "username": "JanaeSimmonds"
         }
       ],
       "handle": "MalikGill5",
       "label": "Malik Gill (Dir. Recruiting Comms)",
       "names_pending": false,
-      "snapshot_at": "2026-12-15 14:09",
+      "snapshot_at": "2026-12-16 13:24",
       "tier": "daily"
     },
     {
-      "following_count": 1898,
+      "following_count": 1899,
       "follows": [
+        {
+          "bio": "LB @WIUFootball Rep: @PetersonSports",
+          "followers": 515,
+          "location": "",
+          "name": "Nick Reinicke",
+          "username": "ReinickeNick"
+        },
         {
           "bio": "Anaylst for @DetriotFreePress Member of the media @KlutchSports #InFitz #Theplan #JordanGoodwinTruther #SWAC #GramblingAlmuni #KhalilMajeedTruther #GreenMafia",
           "followers": 454,
@@ -612,7 +619,7 @@
         },
         {
           "bio": "Mu'min - \u0645\u0624\u0645\u0646 NFLPA Contract Advisor SM Sports",
-          "followers": 1744,
+          "followers": 1750,
           "location": "Montreal, Qc",
           "name": "Scott Macdonell",
           "username": "ScottieMac84"
@@ -735,23 +742,16 @@
           "location": "",
           "name": "Reed Fowler",
           "username": "ReedFowler_"
-        },
-        {
-          "bio": "Business inquires : @Chris14081751",
-          "followers": 1412,
-          "location": "",
-          "name": "Chris \u201cThe Reaper\u201d Durr Jr \ud83e\udd77\ud83c\udffd",
-          "username": "ChrisdurrJR1"
         }
       ],
       "handle": "MotownKurtis",
       "label": "Kurt Richardson (Dir. Player Engagement)",
       "names_pending": false,
-      "snapshot_at": "2026-12-15 14:09",
+      "snapshot_at": "2026-12-16 13:24",
       "tier": "daily"
     },
     {
-      "following_count": 1822,
+      "following_count": 1821,
       "follows": [
         {
           "bio": "Rush Ends Coach at Michigan State University | #GoGreen",
@@ -1201,7 +1201,7 @@
       "tier": "daily"
     },
     {
-      "following_count": 4456,
+      "following_count": 4455,
       "follows": [
         {
           "bio": "Lawrence Diggs III Bishop McNamara High School Class of 2028 6\u20193 185 DB Instagram: boogie7kk Cell: 240 305 1961 Email: lawrence.diggs@student.bmhs.org 3\u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
@@ -1501,11 +1501,46 @@
       "tier": "daily"
     },
     {
-      "following_count": 6953,
+      "following_count": 6957,
       "follows": [
         {
+          "bio": "Defensive Line Assistant @charlotteftbl",
+          "followers": 236,
+          "location": "Charlotte, NC",
+          "name": "David Patterson",
+          "username": "CoachDPatterson"
+        },
+        {
+          "bio": "Your only football job board on X. Aggregating data from every state for both College and HS. Have a job? DM us!   Help us #GrowTheBrotherhood",
+          "followers": 3707,
+          "location": "",
+          "name": "Headset Hunters",
+          "username": "HeadSet_Hunter"
+        },
+        {
+          "bio": "ATH For Gwynn Park Highschool | 3.8 gpa | 6\u20195 225 lbs | C/O 2028 | Email sohnyerremccoy546@gmail.com | Contact #2029978253 | #FTR",
+          "followers": 253,
+          "location": "",
+          "name": "Sohnyerre McCoy",
+          "username": "Sonnybeltboyss"
+        },
+        {
+          "bio": "Teach-Develop-Mentor #HASTE",
+          "followers": 26309,
+          "location": "",
+          "name": "Coach Keith Heyward",
+          "username": "CoachHeyward"
+        },
+        {
+          "bio": "Grand Valley State WR\u2019s Coach \u2022 Cleveland $liders",
+          "followers": 17786,
+          "location": "Allendale, MI",
+          "name": "CJ Germany",
+          "username": "CoachCJGermany"
+        },
+        {
           "bio": "Head Football Coach / Athletic Director",
-          "followers": 46,
+          "followers": 49,
           "location": "Panoarama City, California ",
           "name": "Adrian Beltran",
           "username": "CoachABeltran"
@@ -1607,47 +1642,12 @@
           "location": "Pittsburgh, PA",
           "name": "Jason Makrinos",
           "username": "CoachMakrinos"
-        },
-        {
-          "bio": "David Shama is a former sports editor & columnist with local publications. His writing experiences include covering the Vikings, Twins, Timberwolves & Gophers.",
-          "followers": 857,
-          "location": "Minnesota",
-          "name": "David Shama",
-          "username": "DavidShamaMinn"
-        },
-        {
-          "bio": "Player Personnel Intern @SanJoseStateFB\u2694\ufe0f | BayArea\ud83c\udf34 | Juco Product\ud83d\udc06 | OSU Rugby Alum\ud83e\uddab |",
-          "followers": 3609,
-          "location": "Bay Area, CA",
-          "name": "KJ",
-          "username": "KJSandhu54"
-        },
-        {
-          "bio": "I create best  for you \u2764 Marvel news share",
-          "followers": 24016,
-          "location": "trun on \ud83d\udd14",
-          "name": "Movie Land",
-          "username": "Thanx09900"
-        },
-        {
-          "bio": "Baltimore Maryland |C/O 2027 | 5\u201910 160 lbs | FS  @Randallstown high school",
-          "followers": 14,
-          "location": "Baltimore, MD",
-          "name": "Kollin Sawyer",
-          "username": "iamk8__"
-        },
-        {
-          "bio": "@247Sports & @CBSSportsCFB National College Football Recruiting Analyst / TomLoy247@gmail.com / Signed with @Carmino25",
-          "followers": 116365,
-          "location": "",
-          "name": "Tom Loy",
-          "username": "TomLoy247"
         }
       ],
       "handle": "Coach_DeBo46",
       "label": "Winston DeLattiboudere III (DL)",
       "names_pending": false,
-      "snapshot_at": "2026-12-15 14:09",
+      "snapshot_at": "2026-12-16 13:24",
       "tier": "daily"
     },
     {
@@ -2251,18 +2251,25 @@
       "tier": "daily"
     },
     {
-      "following_count": 1263,
+      "following_count": 1264,
       "follows": [
         {
+          "bio": "Jackson HS, Ohio/ John 3:16/ 6\u20194\u201d 310lbs/3.5GPA/ 81\u201dWS/10\u201d Hands/ 40-5.34/ 8\u20199\u201d Broad Jump/4.79 shuttle/ 295 power clean/530squat NCAA ID# 2606978921",
+          "followers": 666,
+          "location": "Jackson, OH",
+          "name": "Seth Taylor 2028 OL",
+          "username": "sethtaylor2028"
+        },
+        {
           "bio": "The TV network of @BigTen. Our apps: @bigtenplus & FOX Sports App. Our links: https://t.co/3GP3TytxZ6. More: https://t.co/rVnNcXwQMn",
-          "followers": 310749,
+          "followers": 310850,
           "location": "Chicago, IL",
           "name": "Big Ten Network",
           "username": "BigTenNetwork"
         },
         {
           "bio": "Official Twitter Account of the Hula Bowl College Football All-Star Game for Myrtle Beach.",
-          "followers": 24920,
+          "followers": 25000,
           "location": "",
           "name": "Hula Bowl",
           "username": "Hula_Bowl"
@@ -2385,23 +2392,16 @@
           "location": "Bethlehem, PA",
           "name": "Cam McLaurin",
           "username": "Coach_McLaurin"
-        },
-        {
-          "bio": "22X IVY League Champions // Director of Recruiting",
-          "followers": 55786,
-          "location": "Dartmouth College",
-          "name": "Danny O'Dea",
-          "username": "coachirishodea"
         }
       ],
       "handle": "CoachTabacca",
       "label": "Nick Tabacca (OL)",
       "names_pending": false,
-      "snapshot_at": "2026-12-11 14:04",
+      "snapshot_at": "2026-12-16 13:24",
       "tier": "daily"
     },
     {
-      "following_count": 1853,
+      "following_count": 1851,
       "follows": [
         {
           "bio": "LSCHS | 6\u20196 220lbs | Defensive End/Tight End |\u201828 | PA | ig: larry_brown | 3\u2b50\ufe0f Number: 267-746-1841 Personal Email: lbrownjr342@gmail.com",
@@ -2551,5 +2551,5 @@
       "tier": "daily"
     }
   ],
-  "generated_at": "2026-12-16 01:34"
+  "generated_at": "2026-12-16 13:24"
 }
