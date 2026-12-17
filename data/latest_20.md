@@ -1,5 +1,5 @@
 # Newest 20 follows per account
-_Updated 2026-12-17 13:22 UTC_
+_Updated 2026-12-17 19:09 UTC_
 
 ## @MSU_Football - Team account (following 1,209)
 1. [@CedWilliamsjr_](https://x.com/CedWilliamsjr_) Cedric Williams Jr. - Canton,MI
@@ -23,27 +23,27 @@ _Updated 2026-12-17 13:22 UTC_
 19. [@CordaroParham1](https://x.com/CordaroParham1) Cordaro shyne Parham (pops) - Atlanta, GA
 20. [@HenrySakalas](https://x.com/HenrySakalas) Henry Sakalas
 
-## @coachfitz51 - Pat Fitzgerald (HC) (following 1,162)
-1. [@Hula_Bowl](https://x.com/Hula_Bowl) Hula Bowl
-2. [@SpartanATHFDN](https://x.com/SpartanATHFDN) Spartan Athletic Foundation - East Lansing, MI
-3. [@Mr_Derivatives](https://x.com/Mr_Derivatives) Heisenberg
-4. [@JoshuaMedcalf](https://x.com/JoshuaMedcalf) Joshua Medcalf
-5. [@cghendy](https://x.com/cghendy) Caroline Hendershot - NYC
-6. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
-7. [@Kylerpayne32](https://x.com/Kylerpayne32) Kyler payne
-8. [@TyrellJohnsonJr](https://x.com/TyrellJohnsonJr) Tyrell Johnson Jr. - St Louis, MO
-9. [@KristianChadick](https://x.com/KristianChadick) Kristian Chadick - Lindenhurst, IL
-10. [@JoshuaBarzon](https://x.com/JoshuaBarzon) Josh Barzon - Des Moines, IA
-11. [@JehuuCaulcrick](https://x.com/JehuuCaulcrick) Jehuu Caulcrick
-12. [@1Tre_Montgomery](https://x.com/1Tre_Montgomery) Tre Montgomery - Philadelphia, PA
-13. [@FinnDay09](https://x.com/FinnDay09) Finn Day - West Des Moines, IA
-14. [@jbenkacoker1](https://x.com/jbenkacoker1) Joshua Benka-Coker - New Jersey, USA
-15. [@JeremiahArnoux](https://x.com/JeremiahArnoux) Jeremiah Arnoux
-16. [@lawrence_diggs4](https://x.com/lawrence_diggs4) Lawrence Diggs ⭐️⭐️⭐️ - Clinton, MD
-17. [@peytonndavis_](https://x.com/peytonndavis_) Peyton Davis - LaGrange, GA
-18. [@kwoseley1](https://x.com/kwoseley1) 4⭐️ 𝓚𝓪𝓵𝓮𝓫 𝓦𝓸𝓼𝓮𝓵𝓮𝔂
-19. [@_ChaseMcCracken](https://x.com/_ChaseMcCracken) Chase McCracken🌟 - Lawrenceburg, IN
-20. [@RyanDMcDavis](https://x.com/RyanDMcDavis) Ryan Richmond-McDavis - St. Louis, MO
+## @coachfitz51 - Pat Fitzgerald (HC) (following 1,163)
+1. [@ShrinersBowl](https://x.com/ShrinersBowl) Shriners Children's East-West Bowl - Arlington,TX
+2. [@Hula_Bowl](https://x.com/Hula_Bowl) Hula Bowl
+3. [@SpartanATHFDN](https://x.com/SpartanATHFDN) Spartan Athletic Foundation - East Lansing, MI
+4. [@Mr_Derivatives](https://x.com/Mr_Derivatives) Heisenberg
+5. [@JoshuaMedcalf](https://x.com/JoshuaMedcalf) Joshua Medcalf
+6. [@cghendy](https://x.com/cghendy) Caroline Hendershot - NYC
+7. [@xavierteague27](https://x.com/xavierteague27) 3⭐️ Xavier teague - Huntsville, AL
+8. [@Kylerpayne32](https://x.com/Kylerpayne32) Kyler payne
+9. [@TyrellJohnsonJr](https://x.com/TyrellJohnsonJr) Tyrell Johnson Jr. - St Louis, MO
+10. [@KristianChadick](https://x.com/KristianChadick) Kristian Chadick - Lindenhurst, IL
+11. [@JoshuaBarzon](https://x.com/JoshuaBarzon) Josh Barzon - Des Moines, IA
+12. [@JehuuCaulcrick](https://x.com/JehuuCaulcrick) Jehuu Caulcrick
+13. [@1Tre_Montgomery](https://x.com/1Tre_Montgomery) Tre Montgomery - Philadelphia, PA
+14. [@FinnDay09](https://x.com/FinnDay09) Finn Day - West Des Moines, IA
+15. [@jbenkacoker1](https://x.com/jbenkacoker1) Joshua Benka-Coker - New Jersey, USA
+16. [@JeremiahArnoux](https://x.com/JeremiahArnoux) Jeremiah Arnoux
+17. [@lawrence_diggs4](https://x.com/lawrence_diggs4) Lawrence Diggs ⭐️⭐️⭐️ - Clinton, MD
+18. [@peytonndavis_](https://x.com/peytonndavis_) Peyton Davis - LaGrange, GA
+19. [@kwoseley1](https://x.com/kwoseley1) 4⭐️ 𝓚𝓪𝓵𝓮𝓫 𝓦𝓸𝓼𝓮𝓵𝓮𝔂
+20. [@_ChaseMcCracken](https://x.com/_ChaseMcCracken) Chase McCracken🌟 - Lawrenceburg, IN
 
 ## @CoachBGasser - Bryan Gasser (GM) (following 2,201)
 1. [@RezaHesam_](https://x.com/RezaHesam_) Reza Hesam

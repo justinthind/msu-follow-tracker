@@ -668,12 +668,20 @@
     "snapshot_at": "2026-12-16 13:24"
   },
   "coachfitz51": {
-    "following_count": 1162,
+    "following_count": 1163,
     "id": "37666026",
     "snapshot": [
       {
+        "bio": "Where college football\u2019s best become the NFL\u2019s next | Benefiting @shrinershosp",
+        "followers": 34619,
+        "id": "28662702",
+        "location": "Arlington,TX",
+        "name": "Shriners Children's East-West Bowl",
+        "username": "ShrinersBowl"
+      },
+      {
         "bio": "Official Twitter Account of the Hula Bowl College Football All-Star Game for Myrtle Beach.",
-        "followers": 24827,
+        "followers": 25004,
         "id": "1167558688208576513",
         "location": "",
         "name": "Hula Bowl",
@@ -681,7 +689,7 @@
       },
       {
         "bio": "Our Name has Changed. Our Purpose Remains Constant.  A Championship Experience for nearly 600 Student-Athletes.",
-        "followers": 2240,
+        "followers": 2245,
         "id": "33970626",
         "location": "East Lansing, MI",
         "name": "Spartan Athletic Foundation",
@@ -822,17 +830,9 @@
         "location": "Lawrenceburg, IN",
         "name": "Chase McCracken\ud83c\udf1f",
         "username": "_ChaseMcCracken"
-      },
-      {
-        "bio": "Cardinal Ritter College Prep High School 4\u2b50\ufe0f2028 SlideOut Proverbs 18:16",
-        "followers": 1182,
-        "id": "1782393670269870080",
-        "location": "St. Louis, MO",
-        "name": "Ryan Richmond-McDavis",
-        "username": "RyanDMcDavis"
       }
     ],
-    "snapshot_at": "2026-12-07 19:53"
+    "snapshot_at": "2026-12-17 19:09"
   },
   "coachhawk_5": {
     "following_count": 1181,
