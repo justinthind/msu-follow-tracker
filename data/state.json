@@ -167,12 +167,20 @@
     "snapshot_at": "2026-12-18 13:17"
   },
   "coach_bindel": {
-    "following_count": 2155,
+    "following_count": 2156,
     "id": "826500938315739138",
     "snapshot": [
       {
+        "bio": "CEO @21sportsent",
+        "followers": 2526,
+        "id": "608134019",
+        "location": "Cincinnati, OH",
+        "name": "noah reisenfeld",
+        "username": "noahreisenfeld1"
+      },
+      {
         "bio": "Head Football Coach - @KCJagsFootball",
-        "followers": 2019,
+        "followers": 2020,
         "id": "1417314433077030915",
         "location": "Columbus, OH",
         "name": "Tyree Tate",
@@ -180,7 +188,7 @@
       },
       {
         "bio": "America's College Football All-Star Game \ud83c\uddfa\ud83c\uddf8\ud83c\udfc8  Airing Live on NFL Network | \ud83d\udccdMiami, Florida",
-        "followers": 2096,
+        "followers": 2209,
         "id": "1935131338304004096",
         "location": "Miami, FL",
         "name": "The American Bowl",
@@ -321,25 +329,33 @@
         "location": "Prosper, TX",
         "name": "Jack Folkerts",
         "username": "JackFolkerts"
-      },
-      {
-        "bio": "WVHS 2028 | Basketball/Football | 6\u20197 F | TE/DE | 3.5 gpa | kylerpayne2@icloud.com | Illinois Wolves UAA",
-        "followers": 476,
-        "id": "1843049065141145600",
-        "location": "",
-        "name": "Kyler payne",
-        "username": "Kylerpayne32"
       }
     ],
-    "snapshot_at": "2026-12-11 14:04"
+    "snapshot_at": "2026-12-19 13:10"
   },
   "coach_debo46": {
-    "following_count": 6962,
+    "following_count": 6965,
     "id": "2323125874",
     "snapshot": [
       {
+        "bio": "Director of Football Recruiting | @vaynersports Galatians 1:10 | #DoYouLoveFootball CFP National Champion \ud83c\udfc8\ud83c\udfc6",
+        "followers": 26479,
+        "id": "262661303",
+        "location": "The Mitten",
+        "name": "Albert Karschnia",
+        "username": "A__Karschnia"
+      },
+      {
+        "bio": "Old Dominion University Defensive Coordinator & Linebacker Coach",
+        "followers": 29513,
+        "id": "1305613830",
+        "location": "Norfolk, VA",
+        "name": "Blake Seiler",
+        "username": "Coach__Seiler"
+      },
+      {
         "bio": "Thee Allen Robinson, Pro Bowl Wide Receiver | Detroit vs Everybody| YouTube \ud83d\udcfa: https://t.co/VhqVMaxXKW",
-        "followers": 140301,
+        "followers": 140287,
         "id": "1242070536",
         "location": "",
         "name": "Allen Robinson II",
@@ -347,7 +363,7 @@
       },
       {
         "bio": "God won't protect you from what He can perfect you through! Husband, father & MSU Spartan. 14yr NFL Vet. Director of QB Develop. @vaynersports IG:@drewstant10",
-        "followers": 22112,
+        "followers": 22115,
         "id": "29799118",
         "location": "Phoenix",
         "name": "Drew Stanton",
@@ -355,7 +371,7 @@
       },
       {
         "bio": "| @UtahTech_Fball Offensive Line Coach | Father | Mentor | Fianc\u00e9 | NFL Vet \ud83c\udfc8| All-American | Girl Dad \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67\u200d\ud83d\udc67 |OMEGA PSI PHI\ud83d\udc36| MIZ|",
-        "followers": 3243,
+        "followers": 3287,
         "id": "1373688294584823813",
         "location": "West Lafayette, IN",
         "name": "Tre\u2019Vour Wallace-Simms",
@@ -480,28 +496,12 @@
         "location": "",
         "name": "The Ballmanac",
         "username": "The_Ballmanac"
-      },
-      {
-        "bio": "Defensive Coordinator @ Charleston Southern University - Opinions are my own",
-        "followers": 8577,
-        "id": "993840681859911681",
-        "location": "Charleston, SC",
-        "name": "Antonio Rodriguez",
-        "username": "Coach_AntRod"
-      },
-      {
-        "bio": "@laasportsent",
-        "followers": 39,
-        "id": "2008058469635735552",
-        "location": "",
-        "name": "niccovocaturo",
-        "username": "niccovocaturo"
       }
     ],
-    "snapshot_at": "2026-12-18 13:17"
+    "snapshot_at": "2026-12-19 13:10"
   },
   "coachbgasser": {
-    "following_count": 2203,
+    "following_count": 2202,
     "id": "37493847",
     "snapshot": [
       {
@@ -1336,12 +1336,20 @@
     "snapshot_at": "2026-12-07 13:47"
   },
   "coachtabacca": {
-    "following_count": 1265,
+    "following_count": 1266,
     "id": "632027832",
     "snapshot": [
       {
+        "bio": "",
+        "followers": 1,
+        "id": "2131421669596020736",
+        "location": "",
+        "name": "Sophia Tabacca",
+        "username": "SophiaTabacca"
+      },
+      {
         "bio": "Jackson HS, Ohio/ John 3:16/ 6\u20194\u201d 310lbs/3.5GPA/ 81\u201dWS/10\u201d Hands/ 40-5.34/ 8\u20199\u201d Broad Jump/4.79 shuttle/ 295 power clean/530squat NCAA ID# 2606978921",
-        "followers": 677,
+        "followers": 678,
         "id": "1651666127100030977",
         "location": "Jackson, OH",
         "name": "Seth Taylor 2028 OL",
@@ -1349,7 +1357,7 @@
       },
       {
         "bio": "The TV network of @BigTen. Our apps: @bigtenplus & FOX Sports App. Our links: https://t.co/3GP3TytxZ6. More: https://t.co/rVnNcXwQMn",
-        "followers": 310880,
+        "followers": 310898,
         "id": "7768692",
         "location": "Chicago, IL",
         "name": "Big Ten Network",
@@ -1490,17 +1498,9 @@
         "location": "Houston, TX",
         "name": "Coach Dan Casey",
         "username": "CoachDanCasey"
-      },
-      {
-        "bio": "@LehighFootball Offensive QC & Assistant OL #THENEST Recruiting Areas: OK, TX, AR, LA, MS, AL Duquesne Alum",
-        "followers": 783,
-        "id": "762907777521950720",
-        "location": "Bethlehem, PA",
-        "name": "Cam McLaurin",
-        "username": "Coach_McLaurin"
       }
     ],
-    "snapshot_at": "2026-12-18 13:17"
+    "snapshot_at": "2026-12-19 13:10"
   },
   "coachwozniakte": {
     "following_count": 1851,
@@ -1670,7 +1670,7 @@
     "snapshot_at": "2026-12-14 14:20"
   },
   "ja_adams06": {
-    "following_count": 4457,
+    "following_count": 4456,
     "id": "1265149627",
     "snapshot": [
       {
@@ -1837,12 +1837,12 @@
     "snapshot_at": "2026-12-18 13:17"
   },
   "joes_rossi": {
-    "following_count": 1795,
+    "following_count": 1797,
     "id": "595164057",
     "snapshot": [
       {
         "bio": "WVHS 2028 | Basketball/Football | 6\u20197 F | TE/DE | 3.5 gpa | kylerpayne2@icloud.com | Illinois Wolves UAA",
-        "followers": 476,
+        "followers": 481,
         "id": "1843049065141145600",
         "location": "",
         "name": "Kyler payne",
@@ -1850,7 +1850,7 @@
       },
       {
         "bio": "2x SWSC All Conference | Safety | C/o 2028 | 2 D1 offers | 3.97 GPA | 180lbs | 4.5 40 | 6\u20191 | 7.08m(23.2.75ft) Long jump | zencambric@gmail.com",
-        "followers": 243,
+        "followers": 242,
         "id": "2014423660342210560",
         "location": "Homewood, IL",
         "name": "Zen Cambric",
@@ -1858,15 +1858,15 @@
       },
       {
         "bio": "6'5 245lbs  Class 2028 3.66 GPA QB/DE/TE \ud83c\udfc8  RHP \u26be  567-241-1277 treyremy4610@gmail.com Agent: @AgentMattR https://t.co/fet6rmD4AB",
-        "followers": 571,
+        "followers": 579,
         "id": "1743181430073573376",
         "location": "Mansfield, OH",
         "name": "Trey Remy",
         "username": "TreyRemy"
       },
       {
-        "bio": "My new account (old one got weirdly hacked outta existence unfortunately), Will return to normal posting in Spring 2027",
-        "followers": 856,
+        "bio": "Still Ryan Day's biggest defender.",
+        "followers": 945,
         "id": "2102895921671393280",
         "location": "Ohio",
         "name": "RationalBuckeye",
@@ -2001,7 +2001,7 @@
         "username": "marcellus_yc"
       }
     ],
-    "snapshot_at": "2026-12-14 14:20"
+    "snapshot_at": "2026-12-19 13:10"
   },
   "levarwoods": {
     "following_count": 1825,
@@ -2171,12 +2171,36 @@
     "snapshot_at": "2026-12-18 13:17"
   },
   "malikgill5": {
-    "following_count": 6497,
+    "following_count": 6499,
     "id": "867514285152509953",
     "snapshot": [
       {
+        "bio": "Agent @FCProspects_ 140 FBS Signees in 2026",
+        "followers": 1924,
+        "id": "1508261555066056705",
+        "location": "",
+        "name": "Lawrence Hattar",
+        "username": "lawrence_hattar"
+      },
+      {
+        "bio": "Sports Management, Business Advisory, NIL & Legal Representation Firm. Inquires: info@TheAthletesFirm.com (313) 585-8885",
+        "followers": 267,
+        "id": "1216590644",
+        "location": "Michigan, USA",
+        "name": "TheAthletesFirm",
+        "username": "TheAthletesFirm"
+      },
+      {
+        "bio": "6\u20194 280 | OL | C/O 2028| Dowling Catholic HS| Head Coach- @coachtwils| D.O.B 10/20/2009 | Right tackle |",
+        "followers": 579,
+        "id": "2093926034307534848",
+        "location": "West Des Moines, IA",
+        "name": "Finn Day",
+        "username": "FinnDay09"
+      },
+      {
         "bio": "Helping student-athletes turn potential into opportunity through college recruiting, NIL, and exposure, building their future on and off the field.",
-        "followers": 366,
+        "followers": 369,
         "id": "2075944361641033728",
         "location": "Michigan, USA",
         "name": "Rising Stars Sports Group",
@@ -2309,41 +2333,25 @@
         "location": "",
         "name": "Brian Sternberg",
         "username": "bsternberg226"
-      },
-      {
-        "bio": "Football \ud83c\udfc8 C/0 2027 WR 6\u20192 180 pounds Central High School\ud83d\udd34\u26ab\ufe0f  mmmychal.basss@gmail.com route runner @RecruitDevils AGTG\ud83d\uded0 \ud83d\udcf2 334-592-8307 instagram:imdatwr_4",
-        "followers": 749,
-        "id": "1545294041625001986",
-        "location": "",
-        "name": "Mike bass",
-        "username": "MikeBass2027"
-      },
-      {
-        "bio": "Assistant HC/RB Coach Detroit Lions",
-        "followers": 10625,
-        "id": "1720887493",
-        "location": "Detroit, MI",
-        "name": "Scottie Montgomery",
-        "username": "ScottieMo_Coach"
-      },
-      {
-        "bio": "NFLPA Agent - WIN Sports  jvanfulpen@winsg.com",
-        "followers": 1390,
-        "id": "24889566",
-        "location": "N 42\u00b056' 0'' / W 85\u00b032' 0''",
-        "name": "Justin VanFulpen",
-        "username": "jvanfulpen"
       }
     ],
-    "snapshot_at": "2026-12-17 13:22"
+    "snapshot_at": "2026-12-19 13:10"
   },
   "motownkurtis": {
-    "following_count": 1898,
+    "following_count": 1900,
     "id": "199446521",
     "snapshot": [
       {
+        "bio": "@APSportsAgency | Texas Ex",
+        "followers": 5759,
+        "id": "893675152050982912",
+        "location": "Austin, TX",
+        "name": "Will Turboff",
+        "username": "WillTurboff"
+      },
+      {
         "bio": "LB @WIUFootball Rep: @PetersonSports",
-        "followers": 515,
+        "followers": 522,
         "id": "1242215967691870209",
         "location": "",
         "name": "Nick Reinicke",
@@ -2359,7 +2367,7 @@
       },
       {
         "bio": "Mu'min - \u0645\u0624\u0645\u0646 NFLPA Contract Advisor SM Sports",
-        "followers": 1750,
+        "followers": 1760,
         "id": "608598084",
         "location": "Montreal, Qc",
         "name": "Scott Macdonell",
@@ -2492,17 +2500,9 @@
         "location": "East Lansing, MI",
         "name": "Caleb Gash",
         "username": "gash_caleb"
-      },
-      {
-        "bio": "2028 | LHP | FB 88 | S/ATH | 6'1 | 190lbs | 78 inch wingspan | Episcopal High School | 3.87 GPA | NCAA ID# - 2511771663 | HC - @CoachMoynahan",
-        "followers": 905,
-        "id": "1549443235680059393",
-        "location": "",
-        "name": "Reed Fowler",
-        "username": "ReedFowler_"
       }
     ],
-    "snapshot_at": "2026-12-16 13:24"
+    "snapshot_at": "2026-12-19 13:10"
   },
   "msu_football": {
     "following_count": 1209,
@@ -2672,7 +2672,7 @@
     "snapshot_at": "2026-12-19 01:25"
   },
   "poteatcoach": {
-    "following_count": 1064,
+    "following_count": 1063,
     "id": "4048167623",
     "snapshot": [
       {
