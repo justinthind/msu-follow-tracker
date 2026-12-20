@@ -1,5 +1,5 @@
 # Newest 20 follows per account
-_Updated 2026-12-20 01:21 UTC_
+_Updated 2026-12-20 13:14 UTC_
 
 ## @MSU_Football - Team account (following 1,209)
 1. [@CedWilliamsjr_](https://x.com/CedWilliamsjr_) Cedric Williams Jr. - Canton,MI
@@ -45,7 +45,7 @@ _Updated 2026-12-20 01:21 UTC_
 19. [@kwoseley1](https://x.com/kwoseley1) 4⭐️ 𝓚𝓪𝓵𝓮𝓫 𝓦𝓸𝓼𝓮𝓵𝓮𝔂
 20. [@_ChaseMcCracken](https://x.com/_ChaseMcCracken) Chase McCracken🌟 - Lawrenceburg, IN
 
-## @CoachBGasser - Bryan Gasser (GM) (following 2,202)
+## @CoachBGasser - Bryan Gasser (GM) (following 2,201)
 1. [@PrimePickAth](https://x.com/PrimePickAth) Prime Pick Athletes - Houston, TX
 2. [@niladvisor_tony](https://x.com/niladvisor_tony) Tony Storniolo, Esq. - Florida, USA
 3. [@RezaHesam_](https://x.com/RezaHesam_) Reza Hesam
@@ -67,7 +67,7 @@ _Updated 2026-12-20 01:21 UTC_
 19. [@NoahImgLikeness](https://x.com/NoahImgLikeness) Noah Henderson - Chicago, IL
 20. [@CTJohnson27](https://x.com/CTJohnson27) Caleb Johnson 4 ⭐️ - Noblesville, IN
 
-## @MalikGill5 - Malik Gill (Dir. Recruiting Comms) (following 6,499)
+## @MalikGill5 - Malik Gill (Dir. Recruiting Comms) (following 6,498)
 1. [@lawrence_hattar](https://x.com/lawrence_hattar) Lawrence Hattar
 2. [@TheAthletesFirm](https://x.com/TheAthletesFirm) TheAthletesFirm - Michigan, USA
 3. [@FinnDay09](https://x.com/FinnDay09) Finn Day - West Des Moines, IA
@@ -177,7 +177,7 @@ _Updated 2026-12-20 01:21 UTC_
 19. [@8kmikey_](https://x.com/8kmikey_) Michael McQueen 3⭐️ATH - New Jersey, USA
 20. [@lefotuisaiah](https://x.com/lefotuisaiah) Isaiah M. Lefotu - Bakersfield, CA
 
-## @JA_Adams06 - James Adams (S) (following 4,456)
+## @JA_Adams06 - James Adams (S) (following 4,454)
 1. [@CoachSimmons_](https://x.com/CoachSimmons_) Coach Simmons - Charlotte, NC
 2. [@jjashawn10](https://x.com/jjashawn10) jashawn mccalister - Del City, OK
 3. [@lawrence_diggs4](https://x.com/lawrence_diggs4) Lawrence Diggs ⭐️⭐️⭐️ - Clinton, MD
@@ -221,27 +221,27 @@ _Updated 2026-12-20 01:21 UTC_
 19. [@lincmiddlebrook](https://x.com/lincmiddlebrook) Lincoln Middlebrook ⭐️⭐️⭐️ 2029 - Bourbonnais, IL
 20. [@JackFolkerts](https://x.com/JackFolkerts) Jack Folkerts - Prosper, TX
 
-## @Coach_DeBo46 - Winston DeLattiboudere III (DL) (following 6,965)
-1. [@A__Karschnia](https://x.com/A__Karschnia) Albert Karschnia - The Mitten
-2. [@Coach__Seiler](https://x.com/Coach__Seiler) Blake Seiler - Norfolk, VA
-3. [@AllenRobinson](https://x.com/AllenRobinson) Allen Robinson II
-4. [@drewstanton](https://x.com/drewstanton) Drew Stanton - Phoenix
-5. [@Coach_Simms7577](https://x.com/Coach_Simms7577) Tre’Vour Wallace-Simms - West Lafayette, IN
-6. [@cyrus_zuah](https://x.com/cyrus_zuah) Cyrus Zuah - Baltimore, MD
-7. [@PayFLCoaches](https://x.com/PayFLCoaches) Florida Coaches Coalition
-8. [@CoachDPatterson](https://x.com/CoachDPatterson) David Patterson - Charlotte, NC
-9. [@HeadSet_Hunter](https://x.com/HeadSet_Hunter) Headset Hunters
-10. [@Sonnybeltboyss](https://x.com/Sonnybeltboyss) Sohnyerre McCoy
-11. [@CoachHeyward](https://x.com/CoachHeyward) Coach Keith Heyward
-12. [@CoachCJGermany](https://x.com/CoachCJGermany) CJ Germany - Allendale, MI
-13. [@CoachABeltran](https://x.com/CoachABeltran) Adrian Beltran - Panoarama City, California 
-14. [@FletcherNSmith](https://x.com/FletcherNSmith) Fletcher N Smith III | Sports Biz Expert - Chicago, IL
-15. [@HalstedB3ll](https://x.com/HalstedB3ll) Halsted Bell 2028 #7 DE in IL - Chicago, IL
-16. [@coachmorganrchs](https://x.com/coachmorganrchs) Coach Tyler Morgan - Erlanger, KY
-17. [@AlexValles21](https://x.com/AlexValles21) Alex Valles - Tempe, AZ
-18. [@jaesofamous](https://x.com/jaesofamous) Insufferable Ivy 💕💚 💜💛 - New Orleans, LA
-19. [@fachopxt](https://x.com/fachopxt) ㄗastor Ⲧupirani ꝇnsider - 🤍🖤
-20. [@The_Ballmanac](https://x.com/The_Ballmanac) The Ballmanac
+## @Coach_DeBo46 - Winston DeLattiboudere III (DL) (following 6,969)
+1. [@YOmarNelson1](https://x.com/YOmarNelson1) Y. Omar Nelson
+2. [@Coach_B_Lewis](https://x.com/Coach_B_Lewis) Billy Lewis - Delaware
+3. [@GreenRB21](https://x.com/GreenRB21) R.B. Green - email: greenrb21@gmail.com
+4. [@QuentinJones_](https://x.com/QuentinJones_) Quentin Jones - Best On The Field📍
+5. [@A__Karschnia](https://x.com/A__Karschnia) Albert Karschnia - The Mitten
+6. [@Coach__Seiler](https://x.com/Coach__Seiler) Blake Seiler - Norfolk, VA
+7. [@AllenRobinson](https://x.com/AllenRobinson) Allen Robinson II
+8. [@drewstanton](https://x.com/drewstanton) Drew Stanton - Phoenix
+9. [@Coach_Simms7577](https://x.com/Coach_Simms7577) Tre’Vour Wallace-Simms - West Lafayette, IN
+10. [@cyrus_zuah](https://x.com/cyrus_zuah) Cyrus Zuah - Baltimore, MD
+11. [@PayFLCoaches](https://x.com/PayFLCoaches) Florida Coaches Coalition
+12. [@CoachDPatterson](https://x.com/CoachDPatterson) David Patterson - Charlotte, NC
+13. [@HeadSet_Hunter](https://x.com/HeadSet_Hunter) Headset Hunters
+14. [@Sonnybeltboyss](https://x.com/Sonnybeltboyss) Sohnyerre McCoy
+15. [@CoachHeyward](https://x.com/CoachHeyward) Coach Keith Heyward
+16. [@CoachCJGermany](https://x.com/CoachCJGermany) CJ Germany - Allendale, MI
+17. [@CoachABeltran](https://x.com/CoachABeltran) Adrian Beltran - Panoarama City, California 
+18. [@FletcherNSmith](https://x.com/FletcherNSmith) Fletcher N Smith III | Sports Biz Expert - Chicago, IL
+19. [@HalstedB3ll](https://x.com/HalstedB3ll) Halsted Bell 2028 #7 DE in IL - Chicago, IL
+20. [@coachmorganrchs](https://x.com/coachmorganrchs) Coach Tyler Morgan - Erlanger, KY
 
 ## @CoachHawk_5 - Courtney Hawkins (WR) (following 1,181)
 1. [@cobycurtiss5](https://x.com/cobycurtiss5) Coby Curtiss
@@ -287,7 +287,7 @@ _Updated 2026-12-20 01:21 UTC_
 19. [@L_Echelberry5](https://x.com/L_Echelberry5) Landon Echelberry - Oregon , OH
 20. [@MotownKurtis](https://x.com/MotownKurtis) Kurt Richardson - L-Town SoFlo Motown Nashvegas
 
-## @PoteatCoach - Hank Poteat (CB) (following 1,063)
+## @PoteatCoach - Hank Poteat (CB) (following 1,064)
 1. [@coachtrending](https://x.com/coachtrending) Coach Trell - Lakeland, FL
 2. [@CoachWallaceDC](https://x.com/CoachWallaceDC) D'Gary Wallace - Springfield, OH
 3. [@MrPowers23](https://x.com/MrPowers23) Dr. Mantis Toboggan MD - Gods Greatest Casino
