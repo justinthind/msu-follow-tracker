@@ -1,5 +1,71 @@
 [
   {
+    "bio": "B1G | COO | proud father of 2 | @LafayetteHoops Alum | Philly Born",
+    "coach": "LeVarWoods",
+    "coach_label": "LeVar Woods (AHC/ST)",
+    "detected_at": "2026-12-21 13:28",
+    "followers": 1583,
+    "location": "Chicago, IL",
+    "name": "Kerry Kenny",
+    "note": "MISMATCH: count +2 but 1 new found in newest 4",
+    "username": "KerryBKenny"
+  },
+  {
+    "bio": "Hawaii's #1 sports station || Official radio partner of @HawaiiAthletics || Follow us on FB and IG @espnhonolulu",
+    "coach": "Bullough40",
+    "coach_label": "Max Bullough (Co-DC/LB)",
+    "detected_at": "2026-12-21 13:28",
+    "followers": 17592,
+    "location": "Honolulu, HI",
+    "name": "ESPN Honolulu",
+    "note": "",
+    "username": "ESPNHonolulu"
+  },
+  {
+    "bio": "NIL Agent & Marketing Coordinator @Exclusive_sg | Proud Indiana University Graduate",
+    "coach": "Coach_Bindel",
+    "coach_label": "Andrew Bindelglass (Rush Ends)",
+    "detected_at": "2026-12-21 13:28",
+    "followers": 334,
+    "location": "",
+    "name": "Jack Redland",
+    "note": "",
+    "username": "JackRedlandESG"
+  },
+  {
+    "bio": "DL Coach @AF_Football \u26a1\ufe0f | Former NFL Draft Pick | Psalms 37:23 | Author of The Recruit\u2019s Playbook \ud83d\udcd4 | #GTTG | IG: @coachlarryhart",
+    "coach": "Coach_DeBo46",
+    "coach_label": "Winston DeLattiboudere III (DL)",
+    "detected_at": "2026-12-21 13:28",
+    "followers": 19492,
+    "location": "Colorado Springs, CO",
+    "name": "Larry Hart",
+    "note": "",
+    "username": "CoachLarryHart"
+  },
+  {
+    "bio": "6\u20196 225 || I HATE QBS \ud83e\ude78 3 \u2b50\ufe0f SackCha$er \u2620\ufe0f || #1 EDGE In MS || IG: aj1stokes_  9 D1 Offers ||",
+    "coach": "Coach_DeBo46",
+    "coach_label": "Winston DeLattiboudere III (DL)",
+    "detected_at": "2026-12-21 13:28",
+    "followers": 554,
+    "location": "Madison, MS",
+    "name": "AJ Stokes 3\u2b50\ufe0f EDGE",
+    "note": "",
+    "username": "Alfred_Stokes95"
+  },
+  {
+    "bio": "6'7\" 290 OL/DL | Rogers HS (MN) | Class of 2029 | @PrepRedzoneMN: No. 6 OL/DL, No. 43 overall in MN '29 | \ud83d\udce7 isaiahshep29@gmail.com",
+    "coach": "Coach_DeBo46",
+    "coach_label": "Winston DeLattiboudere III (DL)",
+    "detected_at": "2026-12-21 13:28",
+    "followers": 24,
+    "location": "Rogers, MN",
+    "name": "Isaiah Shepard",
+    "note": "",
+    "username": "IsaiahShepard29"
+  },
+  {
     "bio": "",
     "coach": "Coach_DeBo46",
     "coach_label": "Winston DeLattiboudere III (DL)",
