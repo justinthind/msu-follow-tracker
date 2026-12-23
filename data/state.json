@@ -2505,12 +2505,28 @@
     "snapshot_at": "2026-12-22 13:26"
   },
   "msu_football": {
-    "following_count": 1209,
+    "following_count": 1211,
     "id": "33587536",
     "snapshot": [
       {
+        "bio": "",
+        "followers": 3,
+        "id": "2016151825980739584",
+        "location": "",
+        "name": "Leonard Ahyou",
+        "username": "LeonardAhyou12"
+      },
+      {
+        "bio": "Class: 2023 | LAIE BOY _\\,,_ |",
+        "followers": 1304,
+        "id": "1364114911425560581",
+        "location": "Laie, HI",
+        "name": "Leonard Ah You",
+        "username": "LeonardAhYou"
+      },
+      {
         "bio": "@MSU_football RB",
-        "followers": 642,
+        "followers": 644,
         "id": "1466916305181814788",
         "location": "Canton,MI",
         "name": "Cedric Williams Jr.",
@@ -2518,7 +2534,7 @@
       },
       {
         "bio": "class of 27 ATH safety/qb 6\u20192 180 GPA:3.2 dual sport athlete 1x state qualifying mae c Jemison highschool Huntsville al  @TcalBip coach cal",
-        "followers": 706,
+        "followers": 704,
         "id": "1811901287232897025",
         "location": "Huntsville, AL",
         "name": "3\u2b50\ufe0f Xavier teague",
@@ -2651,25 +2667,9 @@
         "location": "Whitehall, OH",
         "name": "Lawrence Kanneh",
         "username": "KannehLawrence"
-      },
-      {
-        "bio": "\ud83d\udc9a\ud83e\udd0dcommitted to Michigan state!",
-        "followers": 531,
-        "id": "1953994612445458432",
-        "location": "Atlanta, GA",
-        "name": "Cordaro shyne Parham (pops)",
-        "username": "CordaroParham1"
-      },
-      {
-        "bio": "Nazareth Academy Illinois c/o 2027, Captain, 195lbs 6\u20194 Safety/Nickel /LB 5A State Champion \ud83d\udc8d| Email: henrysakalas@icloud.com | @FootballNaz \u2b50\ufe0f\u2b50\ufe0f\u2b50\ufe0f",
-        "followers": 985,
-        "id": "1500578916695687172",
-        "location": "",
-        "name": "Henry Sakalas",
-        "username": "HenrySakalas"
       }
     ],
-    "snapshot_at": "2026-12-19 01:25"
+    "snapshot_at": "2026-12-23 01:31"
   },
   "poteatcoach": {
     "following_count": 1064,
