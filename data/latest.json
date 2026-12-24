@@ -451,7 +451,7 @@
       "tier": "daily"
     },
     {
-      "following_count": 6498,
+      "following_count": 6497,
       "follows": [
         {
           "bio": "\ud83d\udccdNashville | John 13:7 \u271d\ufe0f NFL Agent @gradysports Finance + Business Management + Law Tulane \ud83c\udf93",
@@ -1201,18 +1201,25 @@
       "tier": "daily"
     },
     {
-      "following_count": 4453,
+      "following_count": 4454,
       "follows": [
         {
-          "bio": "Proud son. Dad is my favorite job! JCSU Alum \u201807 BALL COACH",
-          "followers": 5734,
+          "bio": "class of 2028 .Roseville high school have a 3.2 GPA .6\u20191 185 WR DB https://t.co/QuoAsCMpWH RiccoCrudup@gmail.com contact 5865713424 Hudl https://t.co/0l40JnaYa8",
+          "followers": 165,
+          "location": "Warren, MI",
+          "name": "RiccoCrudup",
+          "username": "RiccoCrudup"
+        },
+        {
+          "bio": "@PageHighFB   Proud son. Dad is my favorite job! JCSU Alum \u201807 BALL COACH",
+          "followers": 5741,
           "location": "Charlotte, NC",
           "name": "Coach Simmons",
           "username": "CoachSimmons_"
         },
         {
           "bio": "6\u20192 190 safety/nickel 405-473-1284 business inquires:@blacktiemg Manager:@CoachAJbrooks",
-          "followers": 469,
+          "followers": 466,
           "location": "Del City, OK",
           "name": "jashawn mccalister",
           "username": "jjashawn10"
@@ -1335,23 +1342,16 @@
           "location": "Huntsville, AL",
           "name": "3\u2b50\ufe0f Xavier teague",
           "username": "xavierteague27"
-        },
-        {
-          "bio": "c/o 2028 | 6\u20192 | 185lbs | DB @ McEachern High School | student athlete | 770-316-0480 | Atlanta, Georgia | coleashtonpollock1@gmail.com.",
-          "followers": 726,
-          "location": "Atlanta, GA",
-          "name": "Cole Pollock",
-          "username": "colepollock_1"
         }
       ],
       "handle": "JA_Adams06",
       "label": "James Adams (S)",
       "names_pending": false,
-      "snapshot_at": "2026-12-21 13:28",
+      "snapshot_at": "2026-12-24 13:26",
       "tier": "daily"
     },
     {
-      "following_count": 2157,
+      "following_count": 2156,
       "follows": [
         {
           "bio": "NIL Agent & Marketing Coordinator @Exclusive_sg | Proud Indiana University Graduate",
@@ -1951,18 +1951,25 @@
       "tier": "daily"
     },
     {
-      "following_count": 1064,
+      "following_count": 1065,
       "follows": [
         {
+          "bio": "Not impersonating Anyone.",
+          "followers": 115509,
+          "location": "",
+          "name": "flame",
+          "username": "laflame_xq"
+        },
+        {
           "bio": "RC/WR Coach @SFCHAWKS_FBALL @TeamRockOut_a1 7v7 DB Coach 18u Lakeland Lumberjacks 14u Head Coach God,Family,Football LongLiveMama\ud83d\udd4a\ufe0f",
-          "followers": 1712,
+          "followers": 1722,
           "location": "Lakeland, FL",
           "name": "Coach Trell",
           "username": "coachtrending"
         },
         {
           "bio": "Father & Mentor | Special Teams Coordinator \u2022 Recruiting Coordinator \u2022 Linebackers | @Wittfootball | 2022 FB Scoop Rising Star - Minority List",
-          "followers": 14990,
+          "followers": 15028,
           "location": "Springfield, OH",
           "name": "D'Gary Wallace",
           "username": "CoachWallaceDC"
@@ -2085,19 +2092,12 @@
           "location": "Knoxville,TN",
           "name": "4\u2b50\ufe0fDB Xavier Bowman",
           "username": "xavier_bowman09"
-        },
-        {
-          "bio": "Class of 2028 | DB | S | ATH | 6\u20192 | 170lbs | 3.3 GPA | Hightower High School | 400-48.14 | HJ-6\u201910.75",
-          "followers": 504,
-          "location": "",
-          "name": "Dailon Denkins 4\u2b50\ufe0f",
-          "username": "_DDenkins"
         }
       ],
       "handle": "PoteatCoach",
       "label": "Hank Poteat (CB)",
       "names_pending": false,
-      "snapshot_at": "2026-12-21 13:28",
+      "snapshot_at": "2026-12-24 13:26",
       "tier": "daily"
     },
     {
@@ -2251,7 +2251,7 @@
       "tier": "daily"
     },
     {
-      "following_count": 1267,
+      "following_count": 1266,
       "follows": [
         {
           "bio": "",
@@ -2551,5 +2551,5 @@
       "tier": "daily"
     }
   ],
-  "generated_at": "2026-12-24 01:30"
+  "generated_at": "2026-12-24 13:26"
 }
