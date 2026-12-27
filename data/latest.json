@@ -601,11 +601,32 @@
       "tier": "daily"
     },
     {
-      "following_count": 1902,
+      "following_count": 1904,
       "follows": [
         {
+          "bio": "Celebrating College Football through replicas of it's greatest rivalry trophies. Officially licensed by The Big Ten Conference.",
+          "followers": 2926,
+          "location": "Detroit, MI",
+          "name": "Rivalry Trophy",
+          "username": "RivalryTrophy"
+        },
+        {
+          "bio": "Business inquiries- @AiC_Athletes  (516)426-6500",
+          "followers": 1950,
+          "location": "Destrehan, LA",
+          "name": "jhase thomas",
+          "username": "jhasethomas"
+        },
+        {
+          "bio": "Hawai\u2019i | DL Agent @Red_Env_Sports @DannyErvin48",
+          "followers": 63,
+          "location": "",
+          "name": "Kekai Burnett",
+          "username": "Braddahkekss"
+        },
+        {
           "bio": "EDGE/OLB \u2022 6\u20194\u2022 235 \u2022 79 wingspan https://t.co/pBBABJ9h3F my phone number 216-317-0766 grades 3.80 gpa onzaybruce9@gmail.com",
-          "followers": 387,
+          "followers": 396,
           "location": "South Euclid, OH",
           "name": "Onzay Bruce",
           "username": "OnzayB_showem"
@@ -721,33 +742,12 @@
           "location": "Gibraltar, MI",
           "name": "Benjamin Todd Przytula",
           "username": "PrzytulaBen"
-        },
-        {
-          "bio": "LB | San Jose State",
-          "followers": 255,
-          "location": "",
-          "name": "dylan lee",
-          "username": "_LeeDylan"
-        },
-        {
-          "bio": "\ud83c\uddec\ud83c\udded\ud83c\uddf8\ud83c\uddf16\u20197 Edge C/O 2027 Business inquiries:Teamjbc@6pointsgroup.com",
-          "followers": 896,
-          "location": "New Jersey, USA",
-          "name": "Joshua Benka-Coker",
-          "username": "jbenkacoker1"
-        },
-        {
-          "bio": "6\u20194 280 | OL | C/O 2028| Dowling Catholic HS| Head Coach- @coachtwils| D.O.B 10/20/2009 | Right tackle |",
-          "followers": 427,
-          "location": "West Des Moines, IA",
-          "name": "Finn Day",
-          "username": "FinnDay09"
         }
       ],
       "handle": "MotownKurtis",
       "label": "Kurt Richardson (Dir. Player Engagement)",
       "names_pending": false,
-      "snapshot_at": "2026-12-25 13:17",
+      "snapshot_at": "2026-12-27 13:14",
       "tier": "daily"
     },
     {
@@ -1201,7 +1201,7 @@
       "tier": "daily"
     },
     {
-      "following_count": 4455,
+      "following_count": 4454,
       "follows": [
         {
           "bio": "class of 2028 .Roseville high school have a 3.2 GPA .6\u20191 185 WR DB https://t.co/QuoAsCMpWH RiccoCrudup@gmail.com contact 5865713424 Hudl https://t.co/0l40JnaYa8",
@@ -1501,11 +1501,25 @@
       "tier": "daily"
     },
     {
-      "following_count": 6978,
+      "following_count": 6979,
       "follows": [
         {
+          "bio": "Michigan\u2019s Premier OL Training | Est. 2020 50+ Athletes at the Next Level \ud83d\udc17\ud83c\udf0e Serving SE & West MI \u2022 IN \u2022 OH \ud83d\udccd \u201cThe Hog Way or No Way\u201d | @dabosshog_ @18bstank",
+          "followers": 459,
+          "location": "",
+          "name": "Boss Hog Academy",
+          "username": "BossHogAcad"
+        },
+        {
+          "bio": "Ualbany Football #Philly DE/DT 6\u20193 285 lbs",
+          "followers": 430,
+          "location": "",
+          "name": "Isaiah Boyd",
+          "username": "isaiahboyd4777"
+        },
+        {
           "bio": "Full Service sports & NIL agency | Rev Share | Brand partnerships.  Inquiries: Talent@forty1mg.com @agentforty1 https://t.co/haAmBrxmtl",
-          "followers": 532,
+          "followers": 531,
           "location": "Atlanta",
           "name": "Forty1 Sports",
           "username": "Forty1mgSports"
@@ -1628,30 +1642,16 @@
           "location": "Best On The Field\ud83d\udccd",
           "name": "Quentin Jones",
           "username": "QuentinJones_"
-        },
-        {
-          "bio": "Director of Football Recruiting | @vaynersports Galatians 1:10 | #DoYouLoveFootball CFP National Champion \ud83c\udfc8\ud83c\udfc6",
-          "followers": 26481,
-          "location": "The Mitten",
-          "name": "Albert Karschnia",
-          "username": "A__Karschnia"
-        },
-        {
-          "bio": "Old Dominion University Defensive Coordinator & Linebacker Coach",
-          "followers": 29588,
-          "location": "Norfolk, VA",
-          "name": "Blake Seiler",
-          "username": "Coach__Seiler"
         }
       ],
       "handle": "Coach_DeBo46",
       "label": "Winston DeLattiboudere III (DL)",
       "names_pending": false,
-      "snapshot_at": "2026-12-26 13:13",
+      "snapshot_at": "2026-12-27 13:14",
       "tier": "daily"
     },
     {
-      "following_count": 1182,
+      "following_count": 1181,
       "follows": [
         {
           "bio": "Hope 21' || Jeremiah 29:11",
@@ -2251,7 +2251,7 @@
       "tier": "daily"
     },
     {
-      "following_count": 1267,
+      "following_count": 1266,
       "follows": [
         {
           "bio": "",
@@ -2551,5 +2551,5 @@
       "tier": "daily"
     }
   ],
-  "generated_at": "2026-12-27 01:28"
+  "generated_at": "2026-12-27 13:14"
 }
