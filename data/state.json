@@ -334,12 +334,12 @@
     "snapshot_at": "2026-12-21 13:28"
   },
   "coach_debo46": {
-    "following_count": 6979,
+    "following_count": 6980,
     "id": "2323125874",
     "snapshot": [
       {
         "bio": "Michigan\u2019s Premier OL Training | Est. 2020 50+ Athletes at the Next Level \ud83d\udc17\ud83c\udf0e Serving SE & West MI \u2022 IN \u2022 OH \ud83d\udccd \u201cThe Hog Way or No Way\u201d | @dabosshog_ @18bstank",
-        "followers": 459,
+        "followers": 460,
         "id": "1982253480766234625",
         "location": "",
         "name": "Boss Hog Academy",
@@ -347,7 +347,7 @@
       },
       {
         "bio": "Ualbany Football #Philly DE/DT 6\u20193 285 lbs",
-        "followers": 430,
+        "followers": 444,
         "id": "2695633168",
         "location": "",
         "name": "Isaiah Boyd",
@@ -355,7 +355,7 @@
       },
       {
         "bio": "Full Service sports & NIL agency | Rev Share | Brand partnerships.  Inquiries: Talent@forty1mg.com @agentforty1 https://t.co/haAmBrxmtl",
-        "followers": 531,
+        "followers": 532,
         "id": "1621236500711997440",
         "location": "Atlanta",
         "name": "Forty1 Sports",
@@ -498,15 +498,23 @@
         "username": "QuentinJones_"
       }
     ],
-    "snapshot_at": "2026-12-27 13:14"
+    "snapshot_at": "2026-12-28 13:31"
   },
   "coachbgasser": {
-    "following_count": 2200,
+    "following_count": 2201,
     "id": "37493847",
     "snapshot": [
       {
+        "bio": "Curious | Athlete Marketing @AthletesFirst | Past: @PrioritySports @PurdueSports @OhioBobcats | Graduate: @UMNews @OhioUSportsAd",
+        "followers": 601,
+        "id": "939307904",
+        "location": "Atlanta, GA",
+        "name": "Jack Gallagher",
+        "username": "JackGallagherJG"
+      },
+      {
         "bio": "Brand Management | Athlete Representation | Grassroots Recruiting | Player Development  Founder: @HoustonHero713 Lead Scout: @NS67673797",
-        "followers": 2079,
+        "followers": 2208,
         "id": "908747482414374912",
         "location": "Houston, TX",
         "name": "Prime Pick Athletes",
@@ -514,7 +522,7 @@
       },
       {
         "bio": "Senior \ud83c\udfc8 Advisor @Secondwindnil | Florida Attorney \ud83c\udf34 | Email: tony@secondwind.pro | Number: 773-209-1138",
-        "followers": 341,
+        "followers": 371,
         "id": "1506058001983152133",
         "location": "Florida, USA",
         "name": "Tony Storniolo, Esq.",
@@ -655,17 +663,9 @@
         "location": "Chicago, IL",
         "name": "Noah Henderson",
         "username": "NoahImgLikeness"
-      },
-      {
-        "bio": "Noblesville HS |4 \u2b50\ufe0f | 2027 OT/C| 6\u20195 275| Captain| 1st Team All Conference HCC|Junior All State Team|#(614)-398-6369 | HC John Hebert (317) 372-8797",
-        "followers": 1405,
-        "id": "1678810590695784455",
-        "location": "Noblesville, IN",
-        "name": "Caleb Johnson 4 \u2b50\ufe0f",
-        "username": "CTJohnson27"
       }
     ],
-    "snapshot_at": "2026-12-21 13:28"
+    "snapshot_at": "2026-12-28 13:31"
   },
   "coachfitz51": {
     "following_count": 1163,
@@ -1670,7 +1670,7 @@
     "snapshot_at": "2026-12-14 14:20"
   },
   "ja_adams06": {
-    "following_count": 4454,
+    "following_count": 4453,
     "id": "1265149627",
     "snapshot": [
       {
@@ -2338,12 +2338,20 @@
     "snapshot_at": "2026-12-25 13:17"
   },
   "motownkurtis": {
-    "following_count": 1904,
+    "following_count": 1905,
     "id": "199446521",
     "snapshot": [
       {
+        "bio": "God First\ud83d\ude4f\ud83c\udffe\ud83d\udcaf #863\ud83d\udc9a RCHS\u26a1\ufe0f| C/O 2023 | RB/Slot\ud83c\udfc8 | @kstatefb",
+        "followers": 2526,
+        "id": "1081773782027653121",
+        "location": "Haines City, FL",
+        "name": "Joe Jackson",
+        "username": "Joeboy_3"
+      },
+      {
         "bio": "Celebrating College Football through replicas of it's greatest rivalry trophies. Officially licensed by The Big Ten Conference.",
-        "followers": 2926,
+        "followers": 2925,
         "id": "322380051",
         "location": "Detroit, MI",
         "name": "Rivalry Trophy",
@@ -2351,7 +2359,7 @@
       },
       {
         "bio": "Business inquiries- @AiC_Athletes  (516)426-6500",
-        "followers": 1950,
+        "followers": 1949,
         "id": "1293040641635692544",
         "location": "Destrehan, LA",
         "name": "jhase thomas",
@@ -2492,17 +2500,9 @@
         "location": "St Louis, MO",
         "name": "Tyrell Johnson Jr.",
         "username": "TyrellJohnsonJr"
-      },
-      {
-        "bio": "Gibraltar Carlson \u201823 | DE/TE |6\u20194 250 lbs | 4 sport ATH | GPA 3.8 | (734-353-8585) @bigbentodd@gmail.com",
-        "followers": 452,
-        "id": "1162770389321302016",
-        "location": "Gibraltar, MI",
-        "name": "Benjamin Todd Przytula",
-        "username": "PrzytulaBen"
       }
     ],
-    "snapshot_at": "2026-12-27 13:14"
+    "snapshot_at": "2026-12-28 13:31"
   },
   "msu_football": {
     "following_count": 1211,
@@ -2672,12 +2672,12 @@
     "snapshot_at": "2026-12-23 01:31"
   },
   "poteatcoach": {
-    "following_count": 1064,
+    "following_count": 1065,
     "id": "4048167623",
     "snapshot": [
       {
         "bio": "Not impersonating Anyone.",
-        "followers": 115509,
+        "followers": 115733,
         "id": "717678780",
         "location": "",
         "name": "flame",
@@ -2693,7 +2693,7 @@
       },
       {
         "bio": "Father & Mentor | Special Teams Coordinator \u2022 Recruiting Coordinator \u2022 Linebackers | @Wittfootball | 2022 FB Scoop Rising Star - Minority List",
-        "followers": 15028,
+        "followers": 15045,
         "id": "629791914",
         "location": "Springfield, OH",
         "name": "D'Gary Wallace",
@@ -2836,6 +2836,6 @@
         "username": "xavier_bowman09"
       }
     ],
-    "snapshot_at": "2026-12-24 13:26"
+    "snapshot_at": "2026-12-28 13:31"
   }
 }
