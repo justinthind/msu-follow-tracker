@@ -1,5 +1,5 @@
 # Newest 20 follows per account
-_Updated 2026-12-31 01:27 UTC_
+_Updated 2026-12-31 13:21 UTC_
 
 ## @MSU_Football - Team account (following 1,211)
 1. [@LeonardAhyou12](https://x.com/LeonardAhyou12) Leonard Ahyou
@@ -89,29 +89,29 @@ _Updated 2026-12-31 01:27 UTC_
 19. [@andrew_bandilla](https://x.com/andrew_bandilla) Drew Bandilla
 20. [@BigMadonski](https://x.com/BigMadonski) The Big Madonski
 
-## @MotownKurtis - Kurt Richardson (Dir. Player Engagement) (following 1,911)
-1. [@DSchaefer1414](https://x.com/DSchaefer1414) David Schaefer - Birmingham, MI
-2. [@Swillenbring54](https://x.com/Swillenbring54) Shane Willenbring - La Crosse, WI
-3. [@BrandonStoner25](https://x.com/BrandonStoner25) Brandon Stoner - Charlotte, NC
-4. [@curtissevan123](https://x.com/curtissevan123) Evan Curtiss - Fowler, Michigan
-5. [@Hugeshow](https://x.com/Hugeshow) HUGE - Flagship station: 96.1 GR
-6. [@Joeboy_3](https://x.com/Joeboy_3) Joe Jackson - Haines City, FL
-7. [@RivalryTrophy](https://x.com/RivalryTrophy) Rivalry Trophy - Detroit, MI
-8. [@jhasethomas](https://x.com/jhasethomas) jhase thomas - Destrehan, LA
-9. [@Braddahkekss](https://x.com/Braddahkekss) Kekai Burnett
-10. [@OnzayB_showem](https://x.com/OnzayB_showem) Onzay Bruce - South Euclid, OH
-11. [@DavidsonGideon](https://x.com/DavidsonGideon) Gideon Davidson - Forest, VA. 
-12. [@WillTurboff](https://x.com/WillTurboff) Will Turboff - Austin, TX
-13. [@ReinickeNick](https://x.com/ReinickeNick) Nick Reinicke
-14. [@CedricGreeneFP](https://x.com/CedricGreeneFP) Cedric Greene - East Lansing, MI
-15. [@ScottieMac84](https://x.com/ScottieMac84) Scott Macdonell - Montreal, Qc
-16. [@CoachSlade_Cal](https://x.com/CoachSlade_Cal) Slade Calhoun - Atoka, TN
-17. [@Averypow_29](https://x.com/Averypow_29) 𝐀𝐯𝐞𝐫𝐲 𝐏𝐨𝐰𝐞𝐥𝐥 - East Orange, NJ
-18. [@NILByTheNumbers](https://x.com/NILByTheNumbers) NIL By The Numbers - United States
-19. [@___JT25](https://x.com/___JT25) JT
-20. [@bdnluu](https://x.com/bdnluu) Bobby Luu - Oakland, CA
+## @MotownKurtis - Kurt Richardson (Dir. Player Engagement) (following 1,917)
+1. [@Jaymay35](https://x.com/Jaymay35) Jamie Baldwin - East Lansing, Mich. 
+2. [@HutchinsBBQ](https://x.com/HutchinsBBQ) Hutchins BBQ - Frisco & McKinney Texas 
+3. [@scottew](https://x.com/scottew) Scott Wessman - Alpine, UT
+4. [@jason_trusnik](https://x.com/jason_trusnik) Jason Trusnik (official acct.) - Strongsville, Ohio
+5. [@Storm7Miller](https://x.com/Storm7Miller) Storm Miller - Strongsville, OH
+6. [@MoutomeJulien](https://x.com/MoutomeJulien) Julien Moutome 🇨🇲 - Baltimore, MD
+7. [@DSchaefer1414](https://x.com/DSchaefer1414) David Schaefer - Birmingham, MI
+8. [@Swillenbring54](https://x.com/Swillenbring54) Shane Willenbring - La Crosse, WI
+9. [@BrandonStoner25](https://x.com/BrandonStoner25) Brandon Stoner - Charlotte, NC
+10. [@curtissevan123](https://x.com/curtissevan123) Evan Curtiss - Fowler, Michigan
+11. [@Hugeshow](https://x.com/Hugeshow) HUGE - Flagship station: 96.1 GR
+12. [@Joeboy_3](https://x.com/Joeboy_3) Joe Jackson - Haines City, FL
+13. [@RivalryTrophy](https://x.com/RivalryTrophy) Rivalry Trophy - Detroit, MI
+14. [@jhasethomas](https://x.com/jhasethomas) jhase thomas - Destrehan, LA
+15. [@Braddahkekss](https://x.com/Braddahkekss) Kekai Burnett
+16. [@OnzayB_showem](https://x.com/OnzayB_showem) Onzay Bruce - South Euclid, OH
+17. [@DavidsonGideon](https://x.com/DavidsonGideon) Gideon Davidson - Forest, VA. 
+18. [@WillTurboff](https://x.com/WillTurboff) Will Turboff - Austin, TX
+19. [@ReinickeNick](https://x.com/ReinickeNick) Nick Reinicke
+20. [@CedricGreeneFP](https://x.com/CedricGreeneFP) Cedric Greene - East Lansing, MI
 
-## @LeVarWoods - LeVar Woods (AHC/ST) (following 1,827)
+## @LeVarWoods - LeVar Woods (AHC/ST) (following 1,826)
 1. [@KerryBKenny](https://x.com/KerryBKenny) Kerry Kenny - Chicago, IL
 2. [@CoachCliffOdom](https://x.com/CoachCliffOdom) Cliff Odom - Morgantown, WV
 3. [@CoachPetrilli](https://x.com/CoachPetrilli) Coach Chris Petrilli - Seattle, WA
@@ -221,29 +221,29 @@ _Updated 2026-12-31 01:27 UTC_
 19. [@TyKennedy777](https://x.com/TyKennedy777) Ty Kennedy - Chicago, IL, USA
 20. [@lincmiddlebrook](https://x.com/lincmiddlebrook) Lincoln Middlebrook ⭐️⭐️⭐️ 2029 - Bourbonnais, IL
 
-## @Coach_DeBo46 - Winston DeLattiboudere III (DL) (following 6,986)
-1. [@CoachBlack_QB](https://x.com/CoachBlack_QB) K.J. Black - Atlanta, GA
-2. [@jacob_shaked](https://x.com/jacob_shaked) Jacob Shaked - Miami, FL
-3. [@JLove23_](https://x.com/JLove23_) Jirhe Love
-4. [@JaysonAlle65088](https://x.com/JaysonAlle65088) Jayson Allen
-5. [@CoachDexG4WYW](https://x.com/CoachDexG4WYW) Dexter Mccoil Sr.
-6. [@NickBenedetto_](https://x.com/NickBenedetto_) Nick Benedetto - Fresno, CA
-7. [@Coach_Bullough](https://x.com/Coach_Bullough) Chuck Bullough - Michigan, USA
-8. [@CoachJM99](https://x.com/CoachJM99) Jedidiah Morrow - TEXARKANA TX
-9. [@BossHogAcad](https://x.com/BossHogAcad) Boss Hog Academy
-10. [@isaiahboyd4777](https://x.com/isaiahboyd4777) Isaiah Boyd
-11. [@Forty1mgSports](https://x.com/Forty1mgSports) Forty1 Sports - Atlanta
-12. [@Braddahkekss](https://x.com/Braddahkekss) Kekai Burnett
-13. [@CoachIeuter](https://x.com/CoachIeuter) Erik Ieuter
-14. [@DWhoolery](https://x.com/DWhoolery) Derek Whoolery
-15. [@jackyates48](https://x.com/jackyates48) Jack - Hudson, MA
-16. [@JBOYsr](https://x.com/JBOYsr) Jason R. N. Beneby - Lake Worth, FL
-17. [@Abacar120](https://x.com/Abacar120) Aboubacar “Aba-car” Diagouraga - Cincinnati, OH
-18. [@MarcelWind96419](https://x.com/MarcelWind96419) Marcel Winding - McComb Mississippi 
-19. [@buildingceos](https://x.com/buildingceos) CoachKevAiC - Orange County CA
-20. [@Jaylen_full](https://x.com/Jaylen_full) Jaylen Fuller - Waldorf, MD
+## @Coach_DeBo46 - Winston DeLattiboudere III (DL) (following 6,989)
+1. [@MekhiLockhart](https://x.com/MekhiLockhart) Mekhi Lockhart - Altamonte Springs, FL
+2. [@Chyler_Walker](https://x.com/Chyler_Walker) Chyler Walker - Derby, KS
+3. [@CoachBlack_QB](https://x.com/CoachBlack_QB) K.J. Black - Atlanta, GA
+4. [@jacob_shaked](https://x.com/jacob_shaked) Jacob Shaked - Miami, FL
+5. [@JLove23_](https://x.com/JLove23_) Jirhe Love
+6. [@JaysonAlle65088](https://x.com/JaysonAlle65088) Jayson Allen
+7. [@CoachDexG4WYW](https://x.com/CoachDexG4WYW) Dexter Mccoil Sr.
+8. [@NickBenedetto_](https://x.com/NickBenedetto_) Nick Benedetto - Fresno, CA
+9. [@Coach_Bullough](https://x.com/Coach_Bullough) Chuck Bullough - Michigan, USA
+10. [@CoachJM99](https://x.com/CoachJM99) Jedidiah Morrow - TEXARKANA TX
+11. [@BossHogAcad](https://x.com/BossHogAcad) Boss Hog Academy
+12. [@isaiahboyd4777](https://x.com/isaiahboyd4777) Isaiah Boyd
+13. [@Forty1mgSports](https://x.com/Forty1mgSports) Forty1 Sports - Atlanta
+14. [@Braddahkekss](https://x.com/Braddahkekss) Kekai Burnett
+15. [@CoachIeuter](https://x.com/CoachIeuter) Erik Ieuter
+16. [@DWhoolery](https://x.com/DWhoolery) Derek Whoolery
+17. [@jackyates48](https://x.com/jackyates48) Jack - Hudson, MA
+18. [@JBOYsr](https://x.com/JBOYsr) Jason R. N. Beneby - Lake Worth, FL
+19. [@Abacar120](https://x.com/Abacar120) Aboubacar “Aba-car” Diagouraga - Cincinnati, OH
+20. [@MarcelWind96419](https://x.com/MarcelWind96419) Marcel Winding - McComb Mississippi 
 
-## @CoachHawk_5 - Courtney Hawkins (WR) (following 1,181)
+## @CoachHawk_5 - Courtney Hawkins (WR) (following 1,180)
 1. [@cobycurtiss5](https://x.com/cobycurtiss5) Coby Curtiss
 2. [@CoachSpalding_](https://x.com/CoachSpalding_) Devon Spalding
 3. [@CoachTabacca](https://x.com/CoachTabacca) Nick Tabacca - East Lansing, MI
@@ -265,27 +265,27 @@ _Updated 2026-12-31 01:27 UTC_
 19. [@wrightkingston_](https://x.com/wrightkingston_) 𝙠𝙞𝙣𝙜𝙨𝙩𝙤𝙣 “K2” 𝙬𝙧𝙞𝙜𝙝𝙩 3⭐️ 2028 - Saginaw, MI
 20. [@jasiahscar2](https://x.com/jasiahscar2) 𝙅𝙖𝙨𝙞𝙖𝙝 𝙎𝙘𝙖𝙧𝙗𝙤𝙧𝙤𝙪𝙜𝙝 - Tampa, FL
 
-## @CoachJ_Mc - John McNulty (QB) (following 337)
-1. [@JakeRogers2027](https://x.com/JakeRogers2027) Jake Rogers 2027 QB - Chandler, AZ
-2. [@FurianInferrera](https://x.com/FurianInferrera) Furian Inferrera - San Diego, CA
-3. [@danbart3](https://x.com/danbart3) Dan Bartholomae - East Lansing, MI
-4. [@SportsRadioWIP](https://x.com/SportsRadioWIP) SPORTSRADIO 94WIP - Philadelphia, PA
-5. [@FootballIronton](https://x.com/FootballIronton) Ironton Football - Ironton, OH
-6. [@HudsonWest10](https://x.com/HudsonWest10) Hudson West - Bradenton, FL
-7. [@wiwolfe13](https://x.com/wiwolfe13) Wyatt Wolfe - Ironton, OH
-8. [@RomanGarr1](https://x.com/RomanGarr1) Roman Garr
-9. [@RUAthletics](https://x.com/RUAthletics) Rutgers Scarlet Knights - The Birthplace of College Football
-10. [@CoachWozniakTE](https://x.com/CoachWozniakTE) Brian Wozniak - East Lansing, MI
-11. [@CoachTabacca](https://x.com/CoachTabacca) Nick Tabacca - East Lansing, MI
-12. [@ToddJDuckett](https://x.com/ToddJDuckett) T.J. Duckett - The Heart
-13. [@darianpratherr](https://x.com/darianpratherr) Darian Prather - Indianapolis, Indiana 
-14. [@elijah_2119](https://x.com/elijah_2119) Elijah Hickman 3 star ⭐️ - Pittsburgh, PA
-15. [@RutgersOn3](https://x.com/RutgersOn3) Rutgers Scarlet Knights | The Knight Report - New Brunswick, NJ
-16. [@CTJohnson27](https://x.com/CTJohnson27) Caleb Johnson 4 ⭐️ - Noblesville, IN
-17. [@JaxsonVander8](https://x.com/JaxsonVander8) Jaxson Vanderbeek - Laguna Hills, CA
-18. [@LoganEscobedo9](https://x.com/LoganEscobedo9) Logan Escobedo 2028 QB 2 Sport Athlete 🏈 🏀 - Fort Lauderdale, FL
-19. [@L_Echelberry5](https://x.com/L_Echelberry5) Landon Echelberry - Oregon , OH
-20. [@MotownKurtis](https://x.com/MotownKurtis) Kurt Richardson - L-Town SoFlo Motown Nashvegas
+## @CoachJ_Mc - John McNulty (QB) (following 338)
+1. [@CartdogBoyd](https://x.com/CartdogBoyd) Carson Boyd - United States
+2. [@JakeRogers2027](https://x.com/JakeRogers2027) Jake Rogers 2027 QB - Chandler, AZ
+3. [@FurianInferrera](https://x.com/FurianInferrera) Furian Inferrera - San Diego, CA
+4. [@danbart3](https://x.com/danbart3) Dan Bartholomae - East Lansing, MI
+5. [@SportsRadioWIP](https://x.com/SportsRadioWIP) SPORTSRADIO 94WIP - Philadelphia, PA
+6. [@FootballIronton](https://x.com/FootballIronton) Ironton Football - Ironton, OH
+7. [@HudsonWest10](https://x.com/HudsonWest10) Hudson West - Bradenton, FL
+8. [@wiwolfe13](https://x.com/wiwolfe13) Wyatt Wolfe - Ironton, OH
+9. [@RomanGarr1](https://x.com/RomanGarr1) Roman Garr
+10. [@RUAthletics](https://x.com/RUAthletics) Rutgers Scarlet Knights - The Birthplace of College Football
+11. [@CoachWozniakTE](https://x.com/CoachWozniakTE) Brian Wozniak - East Lansing, MI
+12. [@CoachTabacca](https://x.com/CoachTabacca) Nick Tabacca - East Lansing, MI
+13. [@ToddJDuckett](https://x.com/ToddJDuckett) T.J. Duckett - The Heart
+14. [@darianpratherr](https://x.com/darianpratherr) Darian Prather - Indianapolis, Indiana 
+15. [@elijah_2119](https://x.com/elijah_2119) Elijah Hickman 3 star ⭐️ - Pittsburgh, PA
+16. [@RutgersOn3](https://x.com/RutgersOn3) Rutgers Scarlet Knights | The Knight Report - New Brunswick, NJ
+17. [@CTJohnson27](https://x.com/CTJohnson27) Caleb Johnson 4 ⭐️ - Noblesville, IN
+18. [@JaxsonVander8](https://x.com/JaxsonVander8) Jaxson Vanderbeek - Laguna Hills, CA
+19. [@LoganEscobedo9](https://x.com/LoganEscobedo9) Logan Escobedo 2028 QB 2 Sport Athlete 🏈 🏀 - Fort Lauderdale, FL
+20. [@L_Echelberry5](https://x.com/L_Echelberry5) Landon Echelberry - Oregon , OH
 
 ## @PoteatCoach - Hank Poteat (CB) (following 1,065)
 1. [@laflame_xq](https://x.com/laflame_xq) flame
