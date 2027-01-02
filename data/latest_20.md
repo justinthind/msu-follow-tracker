@@ -1,5 +1,5 @@
 # Newest 20 follows per account
-_Updated 2027-01-01 19:14 UTC_
+_Updated 2027-01-02 01:27 UTC_
 
 ## @MSU_Football - Team account (following 1,211)
 1. [@LeonardAhyou12](https://x.com/LeonardAhyou12) Leonard Ahyou
